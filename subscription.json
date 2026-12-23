@@ -8,7 +8,15 @@
    "type": "comic",
    "adult": false,
    "description": "国漫 / 日漫 / 韩漫中文漫画源（多镜像自动回退）",
-   "manifest": "https://raw.githubusercontent.com/my-name-is-alan/idj-plugins/main/packages/baozimh.idjplugin"
+   "manifest": "https://raw.githubusercontent.com/my-name-is-alan/idj-plugins/main/packages/baozimh.idjplugin",
+   "health": {
+    "status": "alive",
+    "http_status": 200,
+    "latency_ms": 1205,
+    "checked_at": "2026-12-23",
+    "fail_streak": 0,
+    "error": null
+   }
   },
   {
    "id": "com.iduanju.comic.mangadex",
@@ -17,7 +25,15 @@
    "type": "comic",
    "adult": false,
    "description": "MangaDex 官方公开 API · 仅全年龄/轻度分级 · 中文与英文章节",
-   "manifest": "https://raw.githubusercontent.com/my-name-is-alan/idj-plugins/main/packages/mangadex.idjplugin"
+   "manifest": "https://raw.githubusercontent.com/my-name-is-alan/idj-plugins/main/packages/mangadex.idjplugin",
+   "health": {
+    "status": "alive",
+    "http_status": 200,
+    "latency_ms": 945,
+    "checked_at": "2026-12-23",
+    "fail_streak": 0,
+    "error": null
+   }
   },
   {
    "id": "com.eric.idj.footballlive",
@@ -26,7 +42,15 @@
    "type": "live",
    "adult": false,
    "description": "足球直播插件：加载提速（JRS 早停+索引缓存）与 mgxl 线路白名单修复。",
-   "manifest": "https://raw.githubusercontent.com/ericto888/iduanju-sources/main/sources/com.eric.idj.footballlive/manifest.json"
+   "manifest": "https://raw.githubusercontent.com/ericto888/iduanju-sources/main/sources/com.eric.idj.footballlive/manifest.json",
+   "health": {
+    "status": "alive",
+    "http_status": 200,
+    "latency_ms": 721,
+    "checked_at": "2026-12-23",
+    "fail_streak": 0,
+    "error": null
+   }
   },
   {
    "id": "com.iduanju.hongguo",
@@ -35,7 +59,15 @@
    "type": "shortdrama",
    "adult": false,
    "description": "红果免费短剧完整版：全维度榜单与筛选、搜索与联想、剧星榜与演员主页、多季切换、官方弹幕、扫码登录与云端同步",
-   "manifest": "https://raw.githubusercontent.com/my-name-is-alan/idj-plugins/main/packages/hongguo.idjplugin"
+   "manifest": "https://raw.githubusercontent.com/my-name-is-alan/idj-plugins/main/packages/hongguo.idjplugin",
+   "health": {
+    "status": "alive",
+    "http_status": 200,
+    "latency_ms": 626,
+    "checked_at": "2026-12-23",
+    "fail_streak": 0,
+    "error": null
+   }
   },
   {
    "id": "com.pojiaai.duanjujui",
@@ -44,7 +76,15 @@
    "type": "shortdrama",
    "adult": false,
    "description": "短剧聚合站：首页/分类/搜索/详情/播放",
-   "manifest": "https://raw.githubusercontent.com/my-name-is-alan/idj-plugins/main/packages/duanjujui.idjplugin"
+   "manifest": "https://raw.githubusercontent.com/my-name-is-alan/idj-plugins/main/packages/duanjujui.idjplugin",
+   "health": {
+    "status": "alive",
+    "http_status": 200,
+    "latency_ms": 1019,
+    "checked_at": "2026-12-23",
+    "fail_streak": 0,
+    "error": null
+   }
   },
   {
    "id": "com.pojiaai.duanjutv",
@@ -53,7 +93,15 @@
    "type": "shortdrama",
    "adult": false,
    "description": "短剧聚合站：分类/搜索/详情/播放",
-   "manifest": "https://raw.githubusercontent.com/my-name-is-alan/idj-plugins/main/packages/duanjutv.idjplugin"
+   "manifest": "https://raw.githubusercontent.com/my-name-is-alan/idj-plugins/main/packages/duanjutv.idjplugin",
+   "health": {
+    "status": "alive",
+    "http_status": 200,
+    "latency_ms": 1551,
+    "checked_at": "2026-12-23",
+    "fail_streak": 0,
+    "error": null
+   }
   },
   {
    "id": "com.pojiaai.subvod",
@@ -62,7 +110,15 @@
    "type": "shortdrama",
    "adult": false,
    "description": "短剧聚合站：首页、分类、搜索、详情、播放",
-   "manifest": "https://raw.githubusercontent.com/my-name-is-alan/idj-plugins/main/packages/subvod.idjplugin"
+   "manifest": "https://raw.githubusercontent.com/my-name-is-alan/idj-plugins/main/packages/subvod.idjplugin",
+   "health": {
+    "status": "alive",
+    "http_status": 200,
+    "latency_ms": 782,
+    "checked_at": "2026-12-23",
+    "fail_streak": 0,
+    "error": null
+   }
   },
   {
    "id": "com.4kvm.muse",
@@ -71,7 +127,15 @@
    "type": "video",
    "adult": false,
    "description": "4KVM（4kvm.org）：4K/1080P 影视站，首页/电影/电视剧/动漫/综艺/片单照网站导航，地区/类型/年份/标签/排序筛选做进分类，多集选集，m3u8 直链播放",
-   "manifest": "https://raw.githubusercontent.com/yuliflora/iduanju-plugins/main/4kvm.idjplugin"
+   "manifest": "https://raw.githubusercontent.com/yuliflora/iduanju-plugins/main/4kvm.idjplugin",
+   "health": {
+    "status": "alive",
+    "http_status": 200,
+    "latency_ms": 750,
+    "checked_at": "2026-12-23",
+    "fail_streak": 0,
+    "error": null
+   }
   },
   {
    "id": "com.aeete.auete",
@@ -80,7 +144,15 @@
    "type": "video",
    "adult": false,
    "description": "Auete影视：高清精品影视，电影/电视剧/综艺/动漫/其他/AI影视照网站原始分类，多线路 m3u8 直链播放，多域名自动切换（站内搜索需验证码，插件内不可用）",
-   "manifest": "https://raw.githubusercontent.com/yuliflora/iduanju-plugins/main/auete.idjplugin"
+   "manifest": "https://raw.githubusercontent.com/yuliflora/iduanju-plugins/main/auete.idjplugin",
+   "health": {
+    "status": "alive",
+    "http_status": 200,
+    "latency_ms": 633,
+    "checked_at": "2026-12-23",
+    "fail_streak": 0,
+    "error": null
+   }
   },
   {
    "id": "com.ddys.muse",
@@ -89,7 +161,15 @@
    "type": "video",
    "adult": false,
    "description": "低端影视（dduanys.lol/.homes/.beauty 多域名自动切换）：首页/电影/剧集/综艺/动漫/片单照网站排，含豆瓣评分/近期热门与分类筛选，多播放源可选，m3u8 直链播放",
-   "manifest": "https://raw.githubusercontent.com/yuliflora/iduanju-plugins/main/ddys.idjplugin"
+   "manifest": "https://raw.githubusercontent.com/yuliflora/iduanju-plugins/main/ddys.idjplugin",
+   "health": {
+    "status": "alive",
+    "http_status": 200,
+    "latency_ms": 604,
+    "checked_at": "2026-12-23",
+    "fail_streak": 0,
+    "error": null
+   }
   },
   {
    "id": "com.eric.idj.4kvm",
@@ -98,7 +178,15 @@
    "type": "video",
    "adult": false,
    "description": "4KVM 网站真实导航：首页、电影、电视剧、动漫、片单、求片、富豪榜；首页限制4条避免宿主海报轮播，筛选入口由新版宿主置于分类栏首位。",
-   "manifest": "https://raw.githubusercontent.com/ericto888/iduanju-sources/main/sources/com.eric.idj.4kvm/manifest.json"
+   "manifest": "https://raw.githubusercontent.com/ericto888/iduanju-sources/main/sources/com.eric.idj.4kvm/manifest.json",
+   "health": {
+    "status": "alive",
+    "http_status": 200,
+    "latency_ms": 550,
+    "checked_at": "2026-12-23",
+    "fail_streak": 0,
+    "error": null
+   }
   },
   {
    "id": "com.eric.ivdy",
@@ -107,7 +195,15 @@
    "type": "video",
    "adult": false,
    "description": "爱电影 m.2bwmv4.com 电影/电视剧/综艺/动漫/体育直播，搜索详情播放；插件管理里登录（手机号验证码）解锁蓝光/高清画质；支持类型/地区/年份/语言/排序筛选，默认优先蓝光",
-   "manifest": "https://raw.githubusercontent.com/ericto888/iduanju-sources/main/sources/com.eric.ivdy/manifest.json"
+   "manifest": "https://raw.githubusercontent.com/ericto888/iduanju-sources/main/sources/com.eric.ivdy/manifest.json",
+   "health": {
+    "status": "alive",
+    "http_status": 200,
+    "latency_ms": 656,
+    "checked_at": "2026-12-23",
+    "fail_streak": 0,
+    "error": null
+   }
   },
   {
    "id": "com.idj.ext.6789ysw",
@@ -116,7 +212,15 @@
    "type": "video",
    "adult": false,
    "description": "6789影视（www.6789ysw.com）。分类与原 py 1:1 写死 5 个：电视剧(2)、电影(1)、综艺(3)、动漫(4)、短剧(5)。HTML 正则解析列表/详情/搜索，详情按 h3 线路名分组（过滤网盘与合集项，照搬原 py），播放页 player_aaaa 等多路现取 m3u8 直链、主列表预解析到子列表。由内置 py 蜘蛛改写。",
-   "manifest": "https://raw.githubusercontent.com/sunjun0621/idj-plugins/main/packages/com.idj.ext.6789ysw.idjplugin"
+   "manifest": "https://raw.githubusercontent.com/sunjun0621/idj-plugins/main/packages/com.idj.ext.6789ysw.idjplugin",
+   "health": {
+    "status": "alive",
+    "http_status": 200,
+    "latency_ms": 425,
+    "checked_at": "2026-12-23",
+    "fail_streak": 0,
+    "error": null
+   }
   },
   {
    "id": "com.idj.ext.6789zz",
@@ -125,7 +229,15 @@
    "type": "video",
    "adult": false,
    "description": "6789影视（www.6789zz.com）。分类与原 py 1:1：电视剧/电影/综艺/动漫/短剧/国产剧 6 类。网页解析（stui 模板），列表/详情/搜索齐全，播放页提取 player_aaaa 等真地址。由内置 py 蜘蛛改写。",
-   "manifest": "https://raw.githubusercontent.com/sunjun0621/idj-plugins/main/packages/com.idj.ext.6789zz.idjplugin"
+   "manifest": "https://raw.githubusercontent.com/sunjun0621/idj-plugins/main/packages/com.idj.ext.6789zz.idjplugin",
+   "health": {
+    "status": "alive",
+    "http_status": 200,
+    "latency_ms": 666,
+    "checked_at": "2026-12-23",
+    "fail_streak": 0,
+    "error": null
+   }
   },
   {
    "id": "com.idj.ext.anet88",
@@ -134,7 +246,15 @@
    "type": "video",
    "adult": false,
    "description": "咕咚影院（anet88.com）。6 个分类（与原 py 完全一致：电影/电视剧/综艺/动漫/短剧/预告），HTML 列表/详情/搜索解析，播放页提取 m3u8/mp4 直链播放。由内置 py 蜘蛛改写。",
-   "manifest": "https://raw.githubusercontent.com/sunjun0621/idj-plugins/main/packages/com.idj.ext.anet88.idjplugin"
+   "manifest": "https://raw.githubusercontent.com/sunjun0621/idj-plugins/main/packages/com.idj.ext.anet88.idjplugin",
+   "health": {
+    "status": "alive",
+    "http_status": 200,
+    "latency_ms": 453,
+    "checked_at": "2026-12-23",
+    "fail_streak": 0,
+    "error": null
+   }
   },
   {
    "id": "com.idj.ext.ddys",
@@ -143,7 +263,15 @@
    "type": "video",
    "adult": false,
    "description": "低端影视（ddys.io，官方备用域名 ddys.cloud/ddys.fyi/ddys.ceo 同站兜底）。5 个分类（首页/电影/剧集/综艺/动漫，与原 py 完全一致），首页走 /api/hot-movies 接口、分类走 HTML 列表页、搜索走 /api/search-suggest，详情页 switchSource 内嵌 m3u8 多源按原 py 探活选源，play 内预解析主清单到子清单。由内置 py 蜘蛛改写。",
-   "manifest": "https://raw.githubusercontent.com/sunjun0621/idj-plugins/main/packages/com.idj.ext.ddys.idjplugin"
+   "manifest": "https://raw.githubusercontent.com/sunjun0621/idj-plugins/main/packages/com.idj.ext.ddys.idjplugin",
+   "health": {
+    "status": "alive",
+    "http_status": 200,
+    "latency_ms": 453,
+    "checked_at": "2026-12-23",
+    "fail_streak": 0,
+    "error": null
+   }
   },
   {
    "id": "com.idj.ext.duanjuhe",
@@ -152,7 +280,15 @@
    "type": "video",
    "adult": false,
    "description": "四个片库聚合的短剧频道（影视天堂 / 量子片库 / 非凡片库 / 如意片库）。首页按更新时间混排最新短剧，也能按片库分开浏览，一次搜遍四个库。播放直取 m3u8 直链，没有年龄确认、没有会员墙；某个片库挂了，其余照常出片。更多片源与插件更新见 TG 频道〖多多纯净软件分享〗@yydsys。",
-   "manifest": "https://raw.githubusercontent.com/sunjun0621/idj-plugins/main/packages/com.idj.ext.duanjuhe.idjplugin"
+   "manifest": "https://raw.githubusercontent.com/sunjun0621/idj-plugins/main/packages/com.idj.ext.duanjuhe.idjplugin",
+   "health": {
+    "status": "alive",
+    "http_status": 200,
+    "latency_ms": 519,
+    "checked_at": "2026-12-23",
+    "fail_streak": 0,
+    "error": null
+   }
   },
   {
    "id": "com.idj.ext.feikuai",
@@ -161,7 +297,15 @@
    "type": "video",
    "adult": false,
    "description": "飞快TV（feikuai.in）。分类与原 py 1:1：写死电影/剧集/综艺/动漫 4 个分类，HTML 正则解析列表/详情/搜索，播放页按原 py 多路顺序现取 m3u8/mp4 直链。由内置 py 蜘蛛改写。",
-   "manifest": "https://raw.githubusercontent.com/sunjun0621/idj-plugins/main/packages/com.idj.ext.feikuai.idjplugin"
+   "manifest": "https://raw.githubusercontent.com/sunjun0621/idj-plugins/main/packages/com.idj.ext.feikuai.idjplugin",
+   "health": {
+    "status": "alive",
+    "http_status": 200,
+    "latency_ms": 580,
+    "checked_at": "2026-12-23",
+    "fail_streak": 0,
+    "error": null
+   }
   },
   {
    "id": "com.idj.ext.ffv1",
@@ -170,7 +314,15 @@
    "type": "video",
    "adult": false,
    "description": "星空影院（www.ffv1.com）。分类与原 py 1:1：电视剧、电影、综艺、动漫。HTML 正则解析列表/详情/搜索，播放页现取 m3u8/mp4 直链。由内置 py 蜘蛛改写。",
-   "manifest": "https://raw.githubusercontent.com/sunjun0621/idj-plugins/main/packages/com.idj.ext.ffv1.idjplugin"
+   "manifest": "https://raw.githubusercontent.com/sunjun0621/idj-plugins/main/packages/com.idj.ext.ffv1.idjplugin",
+   "health": {
+    "status": "alive",
+    "http_status": 200,
+    "latency_ms": 590,
+    "checked_at": "2026-12-23",
+    "fail_streak": 0,
+    "error": null
+   }
   },
   {
    "id": "com.idj.ext.sc123jf",
@@ -179,7 +331,15 @@
    "type": "video",
    "adult": false,
    "description": "老牛影视（www.sc123jf.com）。分类与原 py 1:1：写死的 23 个分类（电影/电视剧/动漫/综艺/各类型片/各地区剧/短剧），原 py 无旗标过滤。HTML 正则解析列表/详情/搜索，播放页现取 m3u8/mp4 直链，详情 8 条线路各有独立 CDN。由内置 py 蜘蛛改写。",
-   "manifest": "https://raw.githubusercontent.com/sunjun0621/idj-plugins/main/packages/com.idj.ext.sc123jf.idjplugin"
+   "manifest": "https://raw.githubusercontent.com/sunjun0621/idj-plugins/main/packages/com.idj.ext.sc123jf.idjplugin",
+   "health": {
+    "status": "alive",
+    "http_status": 200,
+    "latency_ms": 483,
+    "checked_at": "2026-12-23",
+    "fail_streak": 0,
+    "error": null
+   }
   },
   {
    "id": "com.idj.ext.yaguo",
@@ -188,7 +348,15 @@
    "type": "video",
    "adult": false,
    "description": "芽果短剧（app.whjzjx.cn 接口站，设备号登录换令牌）。分类与原 py 一致（接口 classes 解析、兜底剧场/榜单），详情集数自带 mp4 直链播放。由内置 py 蜘蛛改写。",
-   "manifest": "https://raw.githubusercontent.com/sunjun0621/idj-plugins/main/packages/com.idj.ext.yaguo.idjplugin"
+   "manifest": "https://raw.githubusercontent.com/sunjun0621/idj-plugins/main/packages/com.idj.ext.yaguo.idjplugin",
+   "health": {
+    "status": "alive",
+    "http_status": 200,
+    "latency_ms": 647,
+    "checked_at": "2026-12-23",
+    "fail_streak": 0,
+    "error": null
+   }
   },
   {
    "id": "com.idj.ext.youtube",
@@ -197,7 +365,15 @@
    "type": "video",
    "adult": false,
    "description": "YouTube（www.youtube.com，Innertube 接口）。21 个分类与原 py CLASSES 1:1（动漫/短剧/电视剧/电影/战争片/沙雕动漫/新闻/首页/Shorts/音乐/直播/学习/纪录片/综艺/体育/科技/时尚/科普/新闻直播/4K/直播台；原 py 登录三类仅在配 cookie 时出现，插件无登录配置、与原 py 无 cookie 时一致未列），含 91 个直播台直列；列表解析、标题清洗、合集去重与季度分组、筛选转查询、详情（player+oembed 兜底+相关视频线）与播放（VISIONOS HLS/多端回退、主清单预解析到子清单）均与原 py 一致。由内置 py 蜘蛛改写。",
-   "manifest": "https://raw.githubusercontent.com/sunjun0621/idj-plugins/main/packages/com.idj.ext.youtube.idjplugin"
+   "manifest": "https://raw.githubusercontent.com/sunjun0621/idj-plugins/main/packages/com.idj.ext.youtube.idjplugin",
+   "health": {
+    "status": "alive",
+    "http_status": 200,
+    "latency_ms": 419,
+    "checked_at": "2026-12-23",
+    "fail_streak": 0,
+    "error": null
+   }
   },
   {
    "id": "com.iduanju.video.kanju",
@@ -206,7 +382,15 @@
    "type": "video",
    "adult": false,
    "description": "kanju.ai 影视聚合源：推荐/分类/多维筛选/搜索/联想/详情/4K及官方多线路解析播放与分片弹幕。",
-   "manifest": "https://raw.githubusercontent.com/my-name-is-alan/idj-plugins/main/packages/kanju.idjplugin"
+   "manifest": "https://raw.githubusercontent.com/my-name-is-alan/idj-plugins/main/packages/kanju.idjplugin",
+   "health": {
+    "status": "alive",
+    "http_status": 200,
+    "latency_ms": 289,
+    "checked_at": "2026-12-23",
+    "fail_streak": 0,
+    "error": null
+   }
   },
   {
    "id": "com.jianyunys.muse",
@@ -215,7 +399,15 @@
    "type": "video",
    "adult": false,
    "description": "简云影视（jianyunys.com，现名极速追剧 jisuzhuiju.com）：纯净无广告/1080P，电视剧/电影/动漫/综艺/短剧照网站分类排，多线路可切换，m3u8 直链播放",
-   "manifest": "https://raw.githubusercontent.com/yuliflora/iduanju-plugins/main/jianyun.idjplugin"
+   "manifest": "https://raw.githubusercontent.com/yuliflora/iduanju-plugins/main/jianyun.idjplugin",
+   "health": {
+    "status": "alive",
+    "http_status": 200,
+    "latency_ms": 395,
+    "checked_at": "2026-12-23",
+    "fail_streak": 0,
+    "error": null
+   }
   },
   {
    "id": "com.pianku.muse",
@@ -224,7 +416,16 @@
    "type": "video",
    "adult": false,
    "description": "片库（pianku.online）：电影/剧集/动漫/综艺/B站照网站原始分类，多线路（备用直链+腾讯/奇异/优酷/芒果/B站解析），镜像自动切换",
-   "manifest": "https://raw.githubusercontent.com/yuliflora/iduanju-plugins/main/pianku.idjplugin"
+   "manifest": "https://raw.githubusercontent.com/yuliflora/iduanju-plugins/main/pianku.idjplugin",
+   "health": {
+    "status": "alive",
+    "http_status": 200,
+    "latency_ms": 536,
+    "checked_at": "2026-12-23",
+    "fail_streak": 0,
+    "error": null
+   }
   }
- ]
+ ],
+ "removed": []
 }
