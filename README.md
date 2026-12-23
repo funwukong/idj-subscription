@@ -1,4 +1,4 @@
-# idj 订阅自动发现
+# idj 订阅自动发现（已过滤成人）
 
 ## 需求
 GitHub 自动搜索 idj 插件订阅仓 → 过滤成人 → 形成订阅 → 导入 fnStream。
@@ -38,3 +38,6 @@ subscription.json；也可在 Actions 页手动触发（workflow_dispatch）。
 搜索结果为空时脚本报错退出，不覆盖旧清单。
 
 订阅 URL：https://raw.githubusercontent.com/funwukong/idj-subscription/main/subscription.json
+
+## 测活
+每日 discover.py 对每个保留条目的 manifest URL 做存活探测（HEAD，405/501 回退 GET Range，超时 10s，失败重试一次，8 并发），结果写条目 `health` 字段：`status`（alive/degraded/dead/unknown）、`http_status`、`latency_ms`、`checked_at`、`fail_streak`、`error`。连续 3 天失败才剔除（防误杀），剔除条目进顶层 `removed`（带 fail_streak 持久化，防次日重新发现复活；探测恢复自动回到清单）。单日 >=80% 条目同时失败判定网络/上游整体故障，当日不计数标 `unknown`。
