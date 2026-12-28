@@ -12,8 +12,8 @@
    "health": {
     "status": "alive",
     "http_status": 200,
-    "latency_ms": 71,
-    "checked_at": "2026-12-27",
+    "latency_ms": 148,
+    "checked_at": "2026-12-28",
     "fail_streak": 0,
     "error": null
    }
@@ -29,8 +29,8 @@
    "health": {
     "status": "alive",
     "http_status": 200,
-    "latency_ms": 202,
-    "checked_at": "2026-12-27",
+    "latency_ms": 152,
+    "checked_at": "2026-12-28",
     "fail_streak": 0,
     "error": null
    }
@@ -46,8 +46,8 @@
    "health": {
     "status": "alive",
     "http_status": 200,
-    "latency_ms": 92,
-    "checked_at": "2026-12-27",
+    "latency_ms": 163,
+    "checked_at": "2026-12-28",
     "fail_streak": 0,
     "error": null
    }
@@ -55,16 +55,16 @@
   {
    "id": "com.eric.idj.footballlive",
    "name": "足球直播",
-   "version": "0.9.32",
+   "version": "0.9.35",
    "type": "live",
    "adult": false,
-   "description": "足球直播插件：加载提速（JRS 早停+索引缓存）与 mgxl 线路白名单修复。",
+   "description": "足球直播插件：回放索引支持强制刷新，完赛后三小时内重新发现赛后直播线路，宽限期结束后加载点播回放。",
    "manifest": "https://raw.githubusercontent.com/ericto888/iduanju-sources/main/sources/com.eric.idj.footballlive/manifest.json",
    "health": {
     "status": "alive",
     "http_status": 200,
-    "latency_ms": 64,
-    "checked_at": "2026-12-27",
+    "latency_ms": 126,
+    "checked_at": "2026-12-28",
     "fail_streak": 0,
     "error": null
    }
@@ -80,8 +80,8 @@
    "health": {
     "status": "alive",
     "http_status": 200,
-    "latency_ms": 75,
-    "checked_at": "2026-12-27",
+    "latency_ms": 236,
+    "checked_at": "2026-12-28",
     "fail_streak": 0,
     "error": null
    }
@@ -97,8 +97,8 @@
    "health": {
     "status": "alive",
     "http_status": 200,
-    "latency_ms": 83,
-    "checked_at": "2026-12-27",
+    "latency_ms": 149,
+    "checked_at": "2026-12-28",
     "fail_streak": 0,
     "error": null
    }
@@ -114,8 +114,8 @@
    "health": {
     "status": "alive",
     "http_status": 200,
-    "latency_ms": 70,
-    "checked_at": "2026-12-27",
+    "latency_ms": 164,
+    "checked_at": "2026-12-28",
     "fail_streak": 0,
     "error": null
    }
@@ -131,8 +131,8 @@
    "health": {
     "status": "alive",
     "http_status": 200,
-    "latency_ms": 69,
-    "checked_at": "2026-12-27",
+    "latency_ms": 155,
+    "checked_at": "2026-12-28",
     "fail_streak": 0,
     "error": null
    }
@@ -148,8 +148,8 @@
    "health": {
     "status": "alive",
     "http_status": 200,
-    "latency_ms": 72,
-    "checked_at": "2026-12-27",
+    "latency_ms": 125,
+    "checked_at": "2026-12-28",
     "fail_streak": 0,
     "error": null
    }
@@ -165,8 +165,8 @@
    "health": {
     "status": "alive",
     "http_status": 200,
-    "latency_ms": 71,
-    "checked_at": "2026-12-27",
+    "latency_ms": 138,
+    "checked_at": "2026-12-28",
     "fail_streak": 0,
     "error": null
    }
@@ -182,8 +182,8 @@
    "health": {
     "status": "alive",
     "http_status": 200,
-    "latency_ms": 76,
-    "checked_at": "2026-12-27",
+    "latency_ms": 125,
+    "checked_at": "2026-12-28",
     "fail_streak": 0,
     "error": null
    }
@@ -199,8 +199,25 @@
    "health": {
     "status": "alive",
     "http_status": 200,
-    "latency_ms": 71,
-    "checked_at": "2026-12-27",
+    "latency_ms": 113,
+    "checked_at": "2026-12-28",
+    "fail_streak": 0,
+    "error": null
+   }
+  },
+  {
+   "id": "com.eric.idj.kafeizhibo",
+   "name": "咖啡直播",
+   "version": "1.0.0",
+   "type": "video",
+   "adult": false,
+   "description": "咖啡直播（kafeizhibo.cc）体育赛事直播+录像回放：足球/篮球直播、NBA 回放、足球回放，一条信号一条线路（中文在前、原声在后）。",
+   "manifest": "https://raw.githubusercontent.com/ericto888/iduanju-sources/main/sources/com.eric.idj.kafeizhibo/manifest.json",
+   "health": {
+    "status": "alive",
+    "http_status": 200,
+    "latency_ms": 118,
+    "checked_at": "2026-12-28",
     "fail_streak": 0,
     "error": null
    }
@@ -216,8 +233,8 @@
    "health": {
     "status": "alive",
     "http_status": 200,
-    "latency_ms": 42,
-    "checked_at": "2026-12-27",
+    "latency_ms": 105,
+    "checked_at": "2026-12-28",
     "fail_streak": 0,
     "error": null
    }
@@ -233,8 +250,25 @@
    "health": {
     "status": "alive",
     "http_status": 200,
-    "latency_ms": 66,
-    "checked_at": "2026-12-27",
+    "latency_ms": 123,
+    "checked_at": "2026-12-28",
+    "fail_streak": 0,
+    "error": null
+   }
+  },
+  {
+   "id": "com.idj.alicesw.new",
+   "name": "爱丽丝书屋",
+   "version": "1.0.3",
+   "type": "video",
+   "adult": false,
+   "description": "爱丽丝书屋",
+   "manifest": "https://raw.githubusercontent.com/zhuge555/idj-plugins/main/%E7%88%B1%E4%B8%BD%E4%B8%9D%E4%B9%A6%E5%B1%8B-com.idj.alicesw.new-1.0.3.idjplugin",
+   "health": {
+    "status": "alive",
+    "http_status": 200,
+    "latency_ms": 164,
+    "checked_at": "2026-12-28",
     "fail_streak": 0,
     "error": null
    }
@@ -242,16 +276,33 @@
   {
    "id": "com.idj.anime1",
    "name": "Anime1.cc 動畫線上看",
-   "version": "1.0.2",
+   "version": "1.0.3",
    "type": "video",
    "adult": false,
-   "description": "Anime1.cc（anime1.cc 公开站）：全部动漫/历年新番，列表实时拉取天天更新，多集选集，搜索。只播公开内容。播放内核保持自动；详情线路名带 v1.0.2 才是新版。",
+   "description": "Anime1.cc（anime1.cc 公开站）：全部动漫/历年新番，列表实时拉取天天更新，多集选集，搜索。只播公开内容。播放内核保持自动；详情线路名带 v1.0.3 才是新版。",
    "manifest": "https://raw.githubusercontent.com/zhangxiansheng9531/iduanju-plugins/main/src-anime1/manifest.json",
    "health": {
     "status": "alive",
     "http_status": 200,
-    "latency_ms": 77,
-    "checked_at": "2026-12-27",
+    "latency_ms": 142,
+    "checked_at": "2026-12-28",
+    "fail_streak": 0,
+    "error": null
+   }
+  },
+  {
+   "id": "com.idj.au325",
+   "name": "Auete影视",
+   "version": "1.0.0",
+   "type": "video",
+   "adult": false,
+   "description": "Auete影视（www.au325.com 公开站）：首页最新/电影/电视剧/综艺/动漫/AI影视/其他、搜索、多线路选集 HLS，列表实时拉取天天更新。详情线路名带 v1.0.0 才是新版；播放内核保持自动。",
+   "manifest": "https://raw.githubusercontent.com/zhangxiansheng9531/iduanju-plugins/main/src-au325/manifest.json",
+   "health": {
+    "status": "alive",
+    "http_status": 200,
+    "latency_ms": 142,
+    "checked_at": "2026-12-28",
     "fail_streak": 0,
     "error": null
    }
@@ -259,16 +310,254 @@
   {
    "id": "com.idj.bilibili",
    "name": "哔哩哔哩",
-   "version": "1.0.2",
+   "version": "1.0.3",
    "type": "video",
    "adult": false,
-   "description": "哔哩哔哩（bilibili.com 公开接口）：热门及全部分区，列表实时拉取，分P选集，搜索，免登录公开清晰度 MP4 播放（不解锁会员画质）。播放内核保持自动；详情线路名带 v1.0.2 才是新版。",
+   "description": "哔哩哔哩（bilibili.com 公开接口）：热门及全部分区，列表实时拉取，分P选集，搜索，免登录公开清晰度 MP4 播放（不解锁会员画质）。播放内核保持自动；详情线路名带 v1.0.3 才是新版。",
    "manifest": "https://raw.githubusercontent.com/zhangxiansheng9531/iduanju-plugins/main/src-bilibili/manifest.json",
    "health": {
     "status": "alive",
     "http_status": 200,
-    "latency_ms": 63,
-    "checked_at": "2026-12-27",
+    "latency_ms": 133,
+    "checked_at": "2026-12-28",
+    "fail_streak": 0,
+    "error": null
+   }
+  },
+  {
+   "id": "com.idj.book18",
+   "name": "色文网",
+   "version": "1.0.3",
+   "type": "video",
+   "adult": false,
+   "description": "色文网",
+   "manifest": "https://raw.githubusercontent.com/zhuge555/idj-plugins/main/%E8%89%B2%E6%96%87%E7%BD%91-com.idj.book18-1.0.3.idjplugin",
+   "health": {
+    "status": "alive",
+    "http_status": 200,
+    "latency_ms": 122,
+    "checked_at": "2026-12-28",
+    "fail_streak": 0,
+    "error": null
+   }
+  },
+  {
+   "id": "com.idj.bundled.321av",
+   "name": "321AV",
+   "version": "1.0.18",
+   "type": "video",
+   "adult": false,
+   "description": "321AV",
+   "manifest": "https://raw.githubusercontent.com/zhuge555/idj-plugins/main/321AV-com.idj.bundled.321av-1.0.18.idjplugin",
+   "health": {
+    "status": "alive",
+    "http_status": 200,
+    "latency_ms": 128,
+    "checked_at": "2026-12-28",
+    "fail_streak": 0,
+    "error": null
+   }
+  },
+  {
+   "id": "com.idj.bundled.51duanju",
+   "name": "51短剧",
+   "version": "1.0.26",
+   "type": "video",
+   "adult": false,
+   "description": "51短剧",
+   "manifest": "https://raw.githubusercontent.com/zhuge555/idj-plugins/main/51%E7%9F%AD%E5%89%A7-com.idj.bundled.51duanju-1.0.26.idjplugin",
+   "health": {
+    "status": "alive",
+    "http_status": 200,
+    "latency_ms": 159,
+    "checked_at": "2026-12-28",
+    "fail_streak": 0,
+    "error": null
+   }
+  },
+  {
+   "id": "com.idj.bundled.57duanju",
+   "name": "57短剧",
+   "version": "1.0.23",
+   "type": "video",
+   "adult": false,
+   "description": "57短剧",
+   "manifest": "https://raw.githubusercontent.com/zhuge555/idj-plugins/main/57%E7%9F%AD%E5%89%A7-com.idj.bundled.57duanju-1.0.23.idjplugin",
+   "health": {
+    "status": "alive",
+    "http_status": 200,
+    "latency_ms": 191,
+    "checked_at": "2026-12-28",
+    "fail_streak": 0,
+    "error": null
+   }
+  },
+  {
+   "id": "com.idj.bundled.6chua",
+   "name": "6chua",
+   "version": "1.0.14",
+   "type": "video",
+   "adult": false,
+   "description": "6chua",
+   "manifest": "https://raw.githubusercontent.com/zhuge555/idj-plugins/main/6chua-com.idj.bundled.6chua-1.0.14.idjplugin",
+   "health": {
+    "status": "alive",
+    "http_status": 200,
+    "latency_ms": 147,
+    "checked_at": "2026-12-28",
+    "fail_streak": 0,
+    "error": null
+   }
+  },
+  {
+   "id": "com.idj.bundled.91duanju",
+   "name": "91短剧",
+   "version": "1.0.33",
+   "type": "video",
+   "adult": false,
+   "description": "91短剧",
+   "manifest": "https://raw.githubusercontent.com/zhuge555/idj-plugins/main/91%E7%9F%AD%E5%89%A7-com.idj.bundled.91duanju-1.0.33.idjplugin",
+   "health": {
+    "status": "alive",
+    "http_status": 200,
+    "latency_ms": 131,
+    "checked_at": "2026-12-28",
+    "fail_streak": 0,
+    "error": null
+   }
+  },
+  {
+   "id": "com.idj.bundled.avjb",
+   "name": "爱薇社区",
+   "version": "1.0.15",
+   "type": "video",
+   "adult": false,
+   "description": "爱薇社区",
+   "manifest": "https://raw.githubusercontent.com/zhuge555/idj-plugins/main/%E7%88%B1%E8%96%87%E7%A4%BE%E5%8C%BA-com.idj.bundled.avjb-1.0.15.idjplugin",
+   "health": {
+    "status": "alive",
+    "http_status": 200,
+    "latency_ms": 131,
+    "checked_at": "2026-12-28",
+    "fail_streak": 0,
+    "error": null
+   }
+  },
+  {
+   "id": "com.idj.bundled.avjoy",
+   "name": "AVJOY",
+   "version": "1.0.14",
+   "type": "video",
+   "adult": false,
+   "description": "【本插件由TG频道〖多多纯净软件分享〗提供，频道号@yydsys】\nAVJOY：日系 AV（中文字幕）；详情 /video/{数字id}/，播放页内嵌 <source> 的 mp4 直链（随机 vc* CDN 后缀，带 Referer 门禁、约 2 小时到期）。‌‌‌‌​‌​‌​‌​‌​‌‌​​​‌‌‌‌‌‌‌‌‌‌‌​​‌‌​‌‌​​‌‌‌‌‌‌​​‌​",
+   "manifest": "https://raw.githubusercontent.com/zhuge555/idj-plugins/main/AVJOY-com.idj.bundled.avjoy-1.0.14.idjplugin",
+   "health": {
+    "status": "alive",
+    "http_status": 200,
+    "latency_ms": 117,
+    "checked_at": "2026-12-28",
+    "fail_streak": 0,
+    "error": null
+   }
+  },
+  {
+   "id": "com.idj.bundled.bulun",
+   "name": "海角乱伦",
+   "version": "1.0.20",
+   "type": "video",
+   "adult": false,
+   "description": "海角乱伦",
+   "manifest": "https://raw.githubusercontent.com/zhuge555/idj-plugins/main/%E6%B5%B7%E8%A7%92%E4%B9%B1%E4%BC%A6-com.idj.bundled.bulun-1.0.20.idjplugin",
+   "health": {
+    "status": "alive",
+    "http_status": 200,
+    "latency_ms": 129,
+    "checked_at": "2026-12-28",
+    "fail_streak": 0,
+    "error": null
+   }
+  },
+  {
+   "id": "com.idj.bundled.caoliu",
+   "name": "草榴社区",
+   "version": "1.0.13",
+   "type": "video",
+   "adult": false,
+   "description": "草榴社区",
+   "manifest": "https://raw.githubusercontent.com/zhuge555/idj-plugins/main/%E8%8D%89%E6%A6%B4%E7%A4%BE%E5%8C%BA-com.idj.bundled.caoliu-1.0.13.idjplugin",
+   "health": {
+    "status": "alive",
+    "http_status": 200,
+    "latency_ms": 131,
+    "checked_at": "2026-12-28",
+    "fail_streak": 0,
+    "error": null
+   }
+  },
+  {
+   "id": "com.idj.bundled.douyinship",
+   "name": "抖阴视频",
+   "version": "1.0.13",
+   "type": "video",
+   "adult": false,
+   "description": "抖阴视频",
+   "manifest": "https://raw.githubusercontent.com/zhuge555/idj-plugins/main/%E6%8A%96%E9%98%B4%E8%A7%86%E9%A2%91-com.idj.bundled.douyinship-1.0.13.idjplugin",
+   "health": {
+    "status": "alive",
+    "http_status": 200,
+    "latency_ms": 144,
+    "checked_at": "2026-12-28",
+    "fail_streak": 0,
+    "error": null
+   }
+  },
+  {
+   "id": "com.idj.bundled.duanju84",
+   "name": "短剧巴士",
+   "version": "1.0.13",
+   "type": "video",
+   "adult": false,
+   "description": "短剧巴士",
+   "manifest": "https://raw.githubusercontent.com/zhuge555/idj-plugins/main/%E7%9F%AD%E5%89%A7%E5%B7%B4%E5%A3%AB-com.idj.bundled.duanju84-1.0.13.idjplugin",
+   "health": {
+    "status": "alive",
+    "http_status": 200,
+    "latency_ms": 255,
+    "checked_at": "2026-12-28",
+    "fail_streak": 0,
+    "error": null
+   }
+  },
+  {
+   "id": "com.idj.bundled.duodu",
+   "name": "多读短剧",
+   "version": "1.0.13",
+   "type": "video",
+   "adult": false,
+   "description": "多读短剧",
+   "manifest": "https://raw.githubusercontent.com/zhuge555/idj-plugins/main/%E5%A4%9A%E8%AF%BB%E7%9F%AD%E5%89%A7-com.idj.bundled.duodu-1.0.13.idjplugin",
+   "health": {
+    "status": "alive",
+    "http_status": 200,
+    "latency_ms": 229,
+    "checked_at": "2026-12-28",
+    "fail_streak": 0,
+    "error": null
+   }
+  },
+  {
+   "id": "com.idj.bundled.fenghuang",
+   "name": "凤凰短剧",
+   "version": "1.0.13",
+   "type": "video",
+   "adult": false,
+   "description": "凤凰短剧",
+   "manifest": "https://raw.githubusercontent.com/zhuge555/idj-plugins/main/%E5%87%A4%E5%87%B0%E7%9F%AD%E5%89%A7-com.idj.bundled.fenghuang-1.0.13.idjplugin",
+   "health": {
+    "status": "alive",
+    "http_status": 200,
+    "latency_ms": 130,
+    "checked_at": "2026-12-28",
     "fail_streak": 0,
     "error": null
    }
@@ -284,8 +573,178 @@
    "health": {
     "status": "alive",
     "http_status": 200,
-    "latency_ms": 82,
-    "checked_at": "2026-12-27",
+    "latency_ms": 160,
+    "checked_at": "2026-12-28",
+    "fail_streak": 0,
+    "error": null
+   }
+  },
+  {
+   "id": "com.idj.bundled.guoguo",
+   "name": "果果短剧",
+   "version": "1.0.13",
+   "type": "video",
+   "adult": false,
+   "description": "果果短剧",
+   "manifest": "https://raw.githubusercontent.com/zhuge555/idj-plugins/main/%E6%9E%9C%E6%9E%9C%E7%9F%AD%E5%89%A7-com.idj.bundled.guoguo-1.0.13.idjplugin",
+   "health": {
+    "status": "alive",
+    "http_status": 200,
+    "latency_ms": 153,
+    "checked_at": "2026-12-28",
+    "fail_streak": 0,
+    "error": null
+   }
+  },
+  {
+   "id": "com.idj.bundled.hanxiaoquan",
+   "name": "韩小圈",
+   "version": "1.0.14",
+   "type": "video",
+   "adult": false,
+   "description": "韩小圈",
+   "manifest": "https://raw.githubusercontent.com/zhuge555/idj-plugins/main/%E9%9F%A9%E5%B0%8F%E5%9C%88-com.idj.bundled.hanxiaoquan-1.0.14.idjplugin",
+   "health": {
+    "status": "alive",
+    "http_status": 200,
+    "latency_ms": 171,
+    "checked_at": "2026-12-28",
+    "fail_streak": 0,
+    "error": null
+   }
+  },
+  {
+   "id": "com.idj.bundled.hanxiucao",
+   "name": "含羞草",
+   "version": "1.1.12",
+   "type": "video",
+   "adult": false,
+   "description": "含羞草",
+   "manifest": "https://raw.githubusercontent.com/zhuge555/idj-plugins/main/%E5%90%AB%E7%BE%9E%E8%8D%89-com.idj.bundled.hanxiucao-1.1.12.idjplugin",
+   "health": {
+    "status": "alive",
+    "http_status": 200,
+    "latency_ms": 120,
+    "checked_at": "2026-12-28",
+    "fail_streak": 0,
+    "error": null
+   }
+  },
+  {
+   "id": "com.idj.bundled.hema",
+   "name": "河马剧场",
+   "version": "1.0.3",
+   "type": "video",
+   "adult": false,
+   "description": "河马剧场",
+   "manifest": "https://raw.githubusercontent.com/zhuge555/idj-plugins/main/%E6%B2%B3%E9%A9%AC%E5%89%A7%E5%9C%BA-com.idj.bundled.hema-1.0.3.idjplugin",
+   "health": {
+    "status": "alive",
+    "http_status": 200,
+    "latency_ms": 277,
+    "checked_at": "2026-12-28",
+    "fail_streak": 0,
+    "error": null
+   }
+  },
+  {
+   "id": "com.idj.bundled.hohoj",
+   "name": "HoHo",
+   "version": "1.0.17",
+   "type": "video",
+   "adult": false,
+   "description": "HoHo",
+   "manifest": "https://raw.githubusercontent.com/zhuge555/idj-plugins/main/HoHo-com.idj.bundled.hohoj-1.0.17.idjplugin",
+   "health": {
+    "status": "alive",
+    "http_status": 200,
+    "latency_ms": 128,
+    "checked_at": "2026-12-28",
+    "fail_streak": 0,
+    "error": null
+   }
+  },
+  {
+   "id": "com.idj.bundled.hongguo",
+   "name": "多多红果",
+   "version": "1.1.29",
+   "type": "video",
+   "adult": false,
+   "description": "多多红果",
+   "manifest": "https://raw.githubusercontent.com/zhuge555/idj-plugins/main/%E5%A4%9A%E5%A4%9A%E7%BA%A2%E6%9E%9C-com.idj.bundled.hongguo-1.1.29.idjplugin",
+   "health": {
+    "status": "alive",
+    "http_status": 200,
+    "latency_ms": 160,
+    "checked_at": "2026-12-28",
+    "fail_streak": 0,
+    "error": null
+   }
+  },
+  {
+   "id": "com.idj.bundled.huangguaduanju",
+   "name": "黄瓜短剧",
+   "version": "1.0.25",
+   "type": "video",
+   "adult": false,
+   "description": "黄瓜短剧",
+   "manifest": "https://raw.githubusercontent.com/zhuge555/idj-plugins/main/%E9%BB%84%E7%93%9C%E7%9F%AD%E5%89%A7-com.idj.bundled.huangguaduanju-1.0.25.idjplugin",
+   "health": {
+    "status": "alive",
+    "http_status": 200,
+    "latency_ms": 109,
+    "checked_at": "2026-12-28",
+    "fail_streak": 0,
+    "error": null
+   }
+  },
+  {
+   "id": "com.idj.bundled.huanghuo",
+   "name": "黄火短剧",
+   "version": "1.0.16",
+   "type": "video",
+   "adult": false,
+   "description": "黄火短剧",
+   "manifest": "https://raw.githubusercontent.com/zhuge555/idj-plugins/main/%E9%BB%84%E7%81%AB%E7%9F%AD%E5%89%A7-com.idj.bundled.huanghuo-1.0.16.idjplugin",
+   "health": {
+    "status": "alive",
+    "http_status": 200,
+    "latency_ms": 102,
+    "checked_at": "2026-12-28",
+    "fail_streak": 0,
+    "error": null
+   }
+  },
+  {
+   "id": "com.idj.bundled.huangtao",
+   "name": "黄桃短剧",
+   "version": "1.0.12",
+   "type": "video",
+   "adult": false,
+   "description": "黄桃短剧",
+   "manifest": "https://raw.githubusercontent.com/zhuge555/idj-plugins/main/%E9%BB%84%E6%A1%83%E7%9F%AD%E5%89%A7-com.idj.bundled.huangtao-1.0.12.idjplugin",
+   "health": {
+    "status": "alive",
+    "http_status": 200,
+    "latency_ms": 156,
+    "checked_at": "2026-12-28",
+    "fail_streak": 0,
+    "error": null
+   }
+  },
+  {
+   "id": "com.idj.bundled.hudie",
+   "name": "南瓜影视",
+   "version": "1.0.13",
+   "type": "video",
+   "adult": false,
+   "description": "南瓜影视",
+   "manifest": "https://raw.githubusercontent.com/zhuge555/idj-plugins/main/%E5%8D%97%E7%93%9C%E5%BD%B1%E8%A7%86-com.idj.bundled.hudie-1.0.13.idjplugin",
+   "health": {
+    "status": "alive",
+    "http_status": 200,
+    "latency_ms": 144,
+    "checked_at": "2026-12-28",
     "fail_streak": 0,
     "error": null
    }
@@ -301,8 +760,501 @@
    "health": {
     "status": "alive",
     "http_status": 200,
-    "latency_ms": 73,
-    "checked_at": "2026-12-27",
+    "latency_ms": 133,
+    "checked_at": "2026-12-28",
+    "fail_streak": 0,
+    "error": null
+   }
+  },
+  {
+   "id": "com.idj.bundled.kuaigan",
+   "name": "快感研究所",
+   "version": "1.0.12",
+   "type": "video",
+   "adult": false,
+   "description": "快感研究所",
+   "manifest": "https://raw.githubusercontent.com/zhuge555/idj-plugins/main/%E5%BF%AB%E6%84%9F%E7%A0%94%E7%A9%B6%E6%89%80-com.idj.bundled.kuaigan-1.0.12.idjplugin",
+   "health": {
+    "status": "alive",
+    "http_status": 200,
+    "latency_ms": 140,
+    "checked_at": "2026-12-28",
+    "fail_streak": 0,
+    "error": null
+   }
+  },
+  {
+   "id": "com.idj.bundled.lizhi",
+   "name": "荔枝短剧",
+   "version": "1.0.14",
+   "type": "video",
+   "adult": false,
+   "description": "荔枝短剧",
+   "manifest": "https://raw.githubusercontent.com/zhuge555/idj-plugins/main/%E8%8D%94%E6%9E%9D%E7%9F%AD%E5%89%A7-com.idj.bundled.lizhi-1.0.14.idjplugin",
+   "health": {
+    "status": "alive",
+    "http_status": 200,
+    "latency_ms": 174,
+    "checked_at": "2026-12-28",
+    "fail_streak": 0,
+    "error": null
+   }
+  },
+  {
+   "id": "com.idj.bundled.noyboiwy",
+   "name": "汽水短剧",
+   "version": "1.0.23",
+   "type": "video",
+   "adult": false,
+   "description": "汽水短剧",
+   "manifest": "https://raw.githubusercontent.com/zhuge555/idj-plugins/main/%E6%B1%BD%E6%B0%B4%E7%9F%AD%E5%89%A7-com.idj.bundled.noyboiwy-1.0.23.idjplugin",
+   "health": {
+    "status": "alive",
+    "http_status": 200,
+    "latency_ms": 149,
+    "checked_at": "2026-12-28",
+    "fail_streak": 0,
+    "error": null
+   }
+  },
+  {
+   "id": "com.idj.bundled.nuditok",
+   "name": "NudiTok",
+   "version": "1.0.4",
+   "type": "video",
+   "adult": false,
+   "description": "NudiTok",
+   "manifest": "https://raw.githubusercontent.com/zhuge555/idj-plugins/main/NudiTok-com.idj.bundled.nuditok-1.0.4.idjplugin",
+   "health": {
+    "status": "alive",
+    "http_status": 200,
+    "latency_ms": 129,
+    "checked_at": "2026-12-28",
+    "fail_streak": 0,
+    "error": null
+   }
+  },
+  {
+   "id": "com.idj.bundled.nuomi",
+   "name": "糯米短剧",
+   "version": "1.0.13",
+   "type": "video",
+   "adult": false,
+   "description": "糯米短剧",
+   "manifest": "https://raw.githubusercontent.com/zhuge555/idj-plugins/main/%E7%B3%AF%E7%B1%B3%E7%9F%AD%E5%89%A7-com.idj.bundled.nuomi-1.0.13.idjplugin",
+   "health": {
+    "status": "alive",
+    "http_status": 200,
+    "latency_ms": 135,
+    "checked_at": "2026-12-28",
+    "fail_streak": 0,
+    "error": null
+   }
+  },
+  {
+   "id": "com.idj.bundled.ppp",
+   "name": "亚洲素人",
+   "version": "1.0.18",
+   "type": "video",
+   "adult": false,
+   "description": "亚洲素人",
+   "manifest": "https://raw.githubusercontent.com/zhuge555/idj-plugins/main/%E4%BA%9A%E6%B4%B2%E7%B4%A0%E4%BA%BA-com.idj.bundled.ppp-1.0.18.idjplugin",
+   "health": {
+    "status": "alive",
+    "http_status": 200,
+    "latency_ms": 112,
+    "checked_at": "2026-12-28",
+    "fail_streak": 0,
+    "error": null
+   }
+  },
+  {
+   "id": "com.idj.bundled.qiyoushe",
+   "name": "妻友社",
+   "version": "1.0.13",
+   "type": "video",
+   "adult": false,
+   "description": "妻友社",
+   "manifest": "https://raw.githubusercontent.com/zhuge555/idj-plugins/main/%E5%A6%BB%E5%8F%8B%E7%A4%BE-com.idj.bundled.qiyoushe-1.0.13.idjplugin",
+   "health": {
+    "status": "alive",
+    "http_status": 200,
+    "latency_ms": 118,
+    "checked_at": "2026-12-28",
+    "fail_streak": 0,
+    "error": null
+   }
+  },
+  {
+   "id": "com.idj.bundled.seht",
+   "name": "色花堂",
+   "version": "1.0.16",
+   "type": "video",
+   "adult": false,
+   "description": "色花堂",
+   "manifest": "https://raw.githubusercontent.com/zhuge555/idj-plugins/main/%E8%89%B2%E8%8A%B1%E5%A0%82-com.idj.bundled.seht-1.0.16.idjplugin",
+   "health": {
+    "status": "alive",
+    "http_status": 200,
+    "latency_ms": 132,
+    "checked_at": "2026-12-28",
+    "fail_streak": 0,
+    "error": null
+   }
+  },
+  {
+   "id": "com.idj.bundled.shenye",
+   "name": "深夜短剧",
+   "version": "1.0.23",
+   "type": "video",
+   "adult": false,
+   "description": "深夜短剧",
+   "manifest": "https://raw.githubusercontent.com/zhuge555/idj-plugins/main/%E6%B7%B1%E5%A4%9C%E7%9F%AD%E5%89%A7-com.idj.bundled.shenye-1.0.23.idjplugin",
+   "health": {
+    "status": "alive",
+    "http_status": 200,
+    "latency_ms": 104,
+    "checked_at": "2026-12-28",
+    "fail_streak": 0,
+    "error": null
+   }
+  },
+  {
+   "id": "com.idj.bundled.shufu",
+   "name": "熟妇天堂",
+   "version": "1.0.13",
+   "type": "video",
+   "adult": false,
+   "description": "熟妇天堂",
+   "manifest": "https://raw.githubusercontent.com/zhuge555/idj-plugins/main/%E7%86%9F%E5%A6%87%E5%A4%A9%E5%A0%82-com.idj.bundled.shufu-1.0.13.idjplugin",
+   "health": {
+    "status": "alive",
+    "http_status": 200,
+    "latency_ms": 150,
+    "checked_at": "2026-12-28",
+    "fail_streak": 0,
+    "error": null
+   }
+  },
+  {
+   "id": "com.idj.bundled.ssis",
+   "name": "SSIS1",
+   "version": "1.0.12",
+   "type": "video",
+   "adult": false,
+   "description": "SSIS1",
+   "manifest": "https://raw.githubusercontent.com/zhuge555/idj-plugins/main/SSIS1-com.idj.bundled.ssis-1.0.12.idjplugin",
+   "health": {
+    "status": "alive",
+    "http_status": 200,
+    "latency_ms": 277,
+    "checked_at": "2026-12-28",
+    "fail_streak": 0,
+    "error": null
+   }
+  },
+  {
+   "id": "com.idj.bundled.tangtoutiao",
+   "name": "汤头条",
+   "version": "1.0.12",
+   "type": "video",
+   "adult": false,
+   "description": "汤头条",
+   "manifest": "https://raw.githubusercontent.com/zhuge555/idj-plugins/main/%E6%B1%A4%E5%A4%B4%E6%9D%A1-com.idj.bundled.tangtoutiao-1.0.12.idjplugin",
+   "health": {
+    "status": "alive",
+    "http_status": 200,
+    "latency_ms": 139,
+    "checked_at": "2026-12-28",
+    "fail_streak": 0,
+    "error": null
+   }
+  },
+  {
+   "id": "com.idj.bundled.waimaiyuans",
+   "name": "外卖媛AV",
+   "version": "1.0.12",
+   "type": "video",
+   "adult": false,
+   "description": "外卖媛AV",
+   "manifest": "https://raw.githubusercontent.com/zhuge555/idj-plugins/main/%E5%A4%96%E5%8D%96%E5%AA%9BAV-com.idj.bundled.waimaiyuans-1.0.12.idjplugin",
+   "health": {
+    "status": "alive",
+    "http_status": 200,
+    "latency_ms": 139,
+    "checked_at": "2026-12-28",
+    "fail_streak": 0,
+    "error": null
+   }
+  },
+  {
+   "id": "com.idj.bundled.weiguan",
+   "name": "围观短剧",
+   "version": "1.0.2",
+   "type": "video",
+   "adult": false,
+   "description": "围观短剧",
+   "manifest": "https://raw.githubusercontent.com/zhuge555/idj-plugins/main/%E5%9B%B4%E8%A7%82%E7%9F%AD%E5%89%A7-com.idj.bundled.weiguan-1.0.2.idjplugin",
+   "health": {
+    "status": "alive",
+    "http_status": 200,
+    "latency_ms": 134,
+    "checked_at": "2026-12-28",
+    "fail_streak": 0,
+    "error": null
+   }
+  },
+  {
+   "id": "com.idj.bundled.whos",
+   "name": "Whos.tv",
+   "version": "1.0.16",
+   "type": "video",
+   "adult": false,
+   "description": "Whos.tv",
+   "manifest": "https://raw.githubusercontent.com/zhuge555/idj-plugins/main/Whos.tv-com.idj.bundled.whos-1.0.16.idjplugin",
+   "health": {
+    "status": "alive",
+    "http_status": 200,
+    "latency_ms": 133,
+    "checked_at": "2026-12-28",
+    "fail_streak": 0,
+    "error": null
+   }
+  },
+  {
+   "id": "com.idj.bundled.xbookcn",
+   "name": "xbook小说",
+   "version": "1.0.16",
+   "type": "video",
+   "adult": false,
+   "description": "xbook小说",
+   "manifest": "https://raw.githubusercontent.com/zhuge555/idj-plugins/main/xbook%E5%B0%8F%E8%AF%B4-com.idj.bundled.xbookcn-1.0.16.idjplugin",
+   "health": {
+    "status": "alive",
+    "http_status": 200,
+    "latency_ms": 125,
+    "checked_at": "2026-12-28",
+    "fail_streak": 0,
+    "error": null
+   }
+  },
+  {
+   "id": "com.idj.bundled.xiangjiao",
+   "name": "香蕉短剧",
+   "version": "1.0.15",
+   "type": "video",
+   "adult": false,
+   "description": "香蕉短剧",
+   "manifest": "https://raw.githubusercontent.com/zhuge555/idj-plugins/main/%E9%A6%99%E8%95%89%E7%9F%AD%E5%89%A7-com.idj.bundled.xiangjiao-1.0.15.idjplugin",
+   "health": {
+    "status": "alive",
+    "http_status": 200,
+    "latency_ms": 110,
+    "checked_at": "2026-12-28",
+    "fail_streak": 0,
+    "error": null
+   }
+  },
+  {
+   "id": "com.idj.bundled.xiaohuangya",
+   "name": "小黄鸭",
+   "version": "1.0.3",
+   "type": "video",
+   "adult": false,
+   "description": "小黄鸭",
+   "manifest": "https://raw.githubusercontent.com/zhuge555/idj-plugins/main/%E5%B0%8F%E9%BB%84%E9%B8%AD-com.idj.bundled.xiaohuangya-1.0.3.idjplugin",
+   "health": {
+    "status": "alive",
+    "http_status": 200,
+    "latency_ms": 118,
+    "checked_at": "2026-12-28",
+    "fail_streak": 0,
+    "error": null
+   }
+  },
+  {
+   "id": "com.idj.bundled.xiaokonglong",
+   "name": "恐龙短剧",
+   "version": "1.0.15",
+   "type": "video",
+   "adult": false,
+   "description": "恐龙短剧",
+   "manifest": "https://raw.githubusercontent.com/zhuge555/idj-plugins/main/%E6%81%90%E9%BE%99%E7%9F%AD%E5%89%A7-com.idj.bundled.xiaokonglong-1.0.15.idjplugin",
+   "health": {
+    "status": "alive",
+    "http_status": 200,
+    "latency_ms": 128,
+    "checked_at": "2026-12-28",
+    "fail_streak": 0,
+    "error": null
+   }
+  },
+  {
+   "id": "com.idj.bundled.xiaotang",
+   "name": "小唐短剧",
+   "version": "1.0.14",
+   "type": "video",
+   "adult": false,
+   "description": "小唐短剧",
+   "manifest": "https://raw.githubusercontent.com/zhuge555/idj-plugins/main/%E5%B0%8F%E5%94%90%E7%9F%AD%E5%89%A7-com.idj.bundled.xiaotang-1.0.14.idjplugin",
+   "health": {
+    "status": "alive",
+    "http_status": 200,
+    "latency_ms": 140,
+    "checked_at": "2026-12-28",
+    "fail_streak": 0,
+    "error": null
+   }
+  },
+  {
+   "id": "com.idj.bundled.xifan",
+   "name": "喜番短剧",
+   "version": "1.0.19",
+   "type": "video",
+   "adult": false,
+   "description": "喜番短剧",
+   "manifest": "https://raw.githubusercontent.com/zhuge555/idj-plugins/main/%E5%96%9C%E7%95%AA%E7%9F%AD%E5%89%A7-com.idj.bundled.xifan-1.0.19.idjplugin",
+   "health": {
+    "status": "alive",
+    "http_status": 200,
+    "latency_ms": 323,
+    "checked_at": "2026-12-28",
+    "fail_streak": 0,
+    "error": null
+   }
+  },
+  {
+   "id": "com.idj.bundled.xigua",
+   "name": "西瓜短剧",
+   "version": "1.0.12",
+   "type": "video",
+   "adult": false,
+   "description": "西瓜短剧",
+   "manifest": "https://raw.githubusercontent.com/zhuge555/idj-plugins/main/%E8%A5%BF%E7%93%9C%E7%9F%AD%E5%89%A7-com.idj.bundled.xigua-1.0.12.idjplugin",
+   "health": {
+    "status": "alive",
+    "http_status": 200,
+    "latency_ms": 122,
+    "checked_at": "2026-12-28",
+    "fail_streak": 0,
+    "error": null
+   }
+  },
+  {
+   "id": "com.idj.bundled.xingseba",
+   "name": "杏色吧",
+   "version": "1.0.2",
+   "type": "video",
+   "adult": false,
+   "description": "杏色吧",
+   "manifest": "https://raw.githubusercontent.com/zhuge555/idj-plugins/main/%E6%9D%8F%E8%89%B2%E5%90%A7-com.idj.bundled.xingseba-1.0.2.idjplugin",
+   "health": {
+    "status": "alive",
+    "http_status": 200,
+    "latency_ms": 112,
+    "checked_at": "2026-12-28",
+    "fail_streak": 0,
+    "error": null
+   }
+  },
+  {
+   "id": "com.idj.bundled.xs99",
+   "name": "99小说",
+   "version": "1.0.16",
+   "type": "video",
+   "adult": false,
+   "description": "99小说",
+   "manifest": "https://raw.githubusercontent.com/zhuge555/idj-plugins/main/99%E5%B0%8F%E8%AF%B4-com.idj.bundled.xs99-1.0.16.idjplugin",
+   "health": {
+    "status": "alive",
+    "http_status": 200,
+    "latency_ms": 116,
+    "checked_at": "2026-12-28",
+    "fail_streak": 0,
+    "error": null
+   }
+  },
+  {
+   "id": "com.idj.bundled.youliao",
+   "name": "有料视频",
+   "version": "1.1.12",
+   "type": "video",
+   "adult": false,
+   "description": "有料视频",
+   "manifest": "https://raw.githubusercontent.com/zhuge555/idj-plugins/main/%E6%9C%89%E6%96%99%E8%A7%86%E9%A2%91-com.idj.bundled.youliao-1.1.12.idjplugin",
+   "health": {
+    "status": "alive",
+    "http_status": 200,
+    "latency_ms": 149,
+    "checked_at": "2026-12-28",
+    "fail_streak": 0,
+    "error": null
+   }
+  },
+  {
+   "id": "com.idj.bundled.youzidj",
+   "name": "柚子短剧",
+   "version": "2.0.13",
+   "type": "video",
+   "adult": false,
+   "description": "柚子短剧",
+   "manifest": "https://raw.githubusercontent.com/zhuge555/idj-plugins/main/%E6%9F%9A%E5%AD%90%E7%9F%AD%E5%89%A7-com.idj.bundled.youzidj-2.0.13.idjplugin",
+   "health": {
+    "status": "alive",
+    "http_status": 200,
+    "latency_ms": 132,
+    "checked_at": "2026-12-28",
+    "fail_streak": 0,
+    "error": null
+   }
+  },
+  {
+   "id": "com.idj.bundled.yuese",
+   "name": "月色视频",
+   "version": "1.0.5",
+   "type": "video",
+   "adult": false,
+   "description": "月色视频",
+   "manifest": "https://raw.githubusercontent.com/zhuge555/idj-plugins/main/%E6%9C%88%E8%89%B2%E8%A7%86%E9%A2%91-com.idj.bundled.yuese-1.0.5.idjplugin",
+   "health": {
+    "status": "alive",
+    "http_status": 200,
+    "latency_ms": 126,
+    "checked_at": "2026-12-28",
+    "fail_streak": 0,
+    "error": null
+   }
+  },
+  {
+   "id": "com.idj.bundled.yunboduanju",
+   "name": "云播短剧",
+   "version": "1.0.5",
+   "type": "video",
+   "adult": false,
+   "description": "云播短剧",
+   "manifest": "https://raw.githubusercontent.com/zhuge555/idj-plugins/main/%E4%BA%91%E6%92%AD%E7%9F%AD%E5%89%A7-com.idj.bundled.yunboduanju-1.0.5.idjplugin",
+   "health": {
+    "status": "alive",
+    "http_status": 200,
+    "latency_ms": 115,
+    "checked_at": "2026-12-28",
+    "fail_streak": 0,
+    "error": null
+   }
+  },
+  {
+   "id": "com.idj.bundled.yyduanju",
+   "name": "YY短剧",
+   "version": "1.0.12",
+   "type": "video",
+   "adult": false,
+   "description": "YY短剧",
+   "manifest": "https://raw.githubusercontent.com/zhuge555/idj-plugins/main/YY%E7%9F%AD%E5%89%A7-com.idj.bundled.yyduanju-1.0.12.idjplugin",
+   "health": {
+    "status": "alive",
+    "http_status": 200,
+    "latency_ms": 123,
+    "checked_at": "2026-12-28",
     "fail_streak": 0,
     "error": null
    }
@@ -318,8 +1270,25 @@
    "health": {
     "status": "alive",
     "http_status": 200,
-    "latency_ms": 80,
-    "checked_at": "2026-12-27",
+    "latency_ms": 120,
+    "checked_at": "2026-12-28",
+    "fail_streak": 0,
+    "error": null
+   }
+  },
+  {
+   "id": "com.idj.canovel",
+   "name": "CA情色小说",
+   "version": "1.0.4",
+   "type": "video",
+   "adult": false,
+   "description": "CA情色小说",
+   "manifest": "https://raw.githubusercontent.com/zhuge555/idj-plugins/main/CA%E6%83%85%E8%89%B2%E5%B0%8F%E8%AF%B4-com.idj.canovel-1.0.4.idjplugin",
+   "health": {
+    "status": "alive",
+    "http_status": 200,
+    "latency_ms": 120,
+    "checked_at": "2026-12-28",
     "fail_streak": 0,
     "error": null
    }
@@ -327,16 +1296,16 @@
   {
    "id": "com.idj.cctvpianku",
    "name": "央视网片库",
-   "version": "1.0.2",
+   "version": "1.0.3",
    "type": "video",
    "adult": false,
-   "description": "央视网片库（tv.cctv.com/yxg 公开站）：电视剧/动画片/纪录片/特别节目专辑，列表实时拉取，央视明文 HLS 选集播放，搜索。只播公开内容。播放内核保持自动；详情线路名带 v1.0.2 才是新版。",
+   "description": "央视网片库（tv.cctv.com/yxg 公开站）：电视剧/动画片/纪录片/特别节目专辑，列表实时拉取，央视明文 HLS 选集播放，搜索。只播公开内容。播放内核保持自动；详情线路名带 v1.0.3 才是新版。",
    "manifest": "https://raw.githubusercontent.com/zhangxiansheng9531/iduanju-plugins/main/src-cctvpianku/manifest.json",
    "health": {
     "status": "alive",
     "http_status": 200,
-    "latency_ms": 57,
-    "checked_at": "2026-12-27",
+    "latency_ms": 130,
+    "checked_at": "2026-12-28",
     "fail_streak": 0,
     "error": null
    }
@@ -344,16 +1313,16 @@
   {
    "id": "com.idj.chengguo2",
    "name": "橙果短剧",
-   "version": "1.0.1",
+   "version": "1.0.2",
    "type": "video",
    "adult": false,
-   "description": "橙果短剧（love-with-regret.duibai.xin 公开站，与 chengguodj.com 的橙果是不同站）：全部/橙果原创/AI短剧/真人短剧/AI魔改/AI漫剧、搜索、选集 HLS，列表实时拉取天天更新。超前点播集需站点会员，不破解。播放内核保持自动；详情线路名带 v1.0.1 才是新版。",
+   "description": "橙果短剧（love-with-regret.duibai.xin 公开站，与 chengguodj.com 的橙果是不同站）：全部/橙果原创/AI短剧/真人短剧/AI魔改/AI漫剧、搜索、选集 HLS，列表实时拉取天天更新。超前点播集需站点会员，不破解。播放内核保持自动；详情线路名带 v1.0.2 才是新版。",
    "manifest": "https://raw.githubusercontent.com/zhangxiansheng9531/iduanju-plugins/main/src-chengguo2/manifest.json",
    "health": {
     "status": "alive",
     "http_status": 200,
-    "latency_ms": 64,
-    "checked_at": "2026-12-27",
+    "latency_ms": 141,
+    "checked_at": "2026-12-28",
     "fail_streak": 0,
     "error": null
    }
@@ -369,8 +1338,25 @@
    "health": {
     "status": "alive",
     "http_status": 200,
-    "latency_ms": 61,
-    "checked_at": "2026-12-27",
+    "latency_ms": 172,
+    "checked_at": "2026-12-28",
+    "fail_streak": 0,
+    "error": null
+   }
+  },
+  {
+   "id": "com.idj.diyibanzhu",
+   "name": "第一版主网",
+   "version": "1.0.0",
+   "type": "video",
+   "adult": false,
+   "description": "第一版主网",
+   "manifest": "https://raw.githubusercontent.com/zhuge555/idj-plugins/main/%E7%AC%AC%E4%B8%80%E7%89%88%E4%B8%BB%E7%BD%91-com.idj.diyibanzhu-1.0.0.idjplugin",
+   "health": {
+    "status": "alive",
+    "http_status": 200,
+    "latency_ms": 120,
+    "checked_at": "2026-12-28",
     "fail_streak": 0,
     "error": null
    }
@@ -386,8 +1372,76 @@
    "health": {
     "status": "alive",
     "http_status": 200,
-    "latency_ms": 58,
-    "checked_at": "2026-12-27",
+    "latency_ms": 133,
+    "checked_at": "2026-12-28",
+    "fail_streak": 0,
+    "error": null
+   }
+  },
+  {
+   "id": "com.idj.duozhushou",
+   "name": "多多订阅助手",
+   "version": "1.0.1",
+   "type": "video",
+   "adult": false,
+   "description": "多多订阅助手",
+   "manifest": "https://raw.githubusercontent.com/zhuge555/idj-plugins/main/%E5%A4%9A%E5%A4%9A%E8%AE%A2%E9%98%85%E5%8A%A9%E6%89%8B-com.idj.duozhushou-1.0.1.idjplugin",
+   "health": {
+    "status": "alive",
+    "http_status": 200,
+    "latency_ms": 144,
+    "checked_at": "2026-12-28",
+    "fail_streak": 0,
+    "error": null
+   }
+  },
+  {
+   "id": "com.idj.ext.18av",
+   "name": "18AV",
+   "version": "1.0.19",
+   "type": "video",
+   "adult": false,
+   "description": "18AV",
+   "manifest": "https://raw.githubusercontent.com/zhuge555/idj-plugins/main/18AV-com.idj.ext.18av-1.0.19.idjplugin",
+   "health": {
+    "status": "alive",
+    "http_status": 200,
+    "latency_ms": 206,
+    "checked_at": "2026-12-28",
+    "fail_streak": 0,
+    "error": null
+   }
+  },
+  {
+   "id": "com.idj.ext.591av",
+   "name": "591AV",
+   "version": "1.0.14",
+   "type": "video",
+   "adult": false,
+   "description": "591AV",
+   "manifest": "https://raw.githubusercontent.com/zhuge555/idj-plugins/main/591AV-com.idj.ext.591av-1.0.14.idjplugin",
+   "health": {
+    "status": "alive",
+    "http_status": 200,
+    "latency_ms": 129,
+    "checked_at": "2026-12-28",
+    "fail_streak": 0,
+    "error": null
+   }
+  },
+  {
+   "id": "com.idj.ext.5lxtv",
+   "name": "5LXTV",
+   "version": "1.0.2",
+   "type": "video",
+   "adult": false,
+   "description": "5LXTV",
+   "manifest": "https://raw.githubusercontent.com/zhuge555/idj-plugins/main/5LXTV-com.idj.ext.5lxtv-1.0.2.idjplugin",
+   "health": {
+    "status": "alive",
+    "http_status": 200,
+    "latency_ms": 129,
+    "checked_at": "2026-12-28",
     "fail_streak": 0,
     "error": null
    }
@@ -403,8 +1457,8 @@
    "health": {
     "status": "alive",
     "http_status": 200,
-    "latency_ms": 80,
-    "checked_at": "2026-12-27",
+    "latency_ms": 150,
+    "checked_at": "2026-12-28",
     "fail_streak": 0,
     "error": null
    }
@@ -420,8 +1474,127 @@
    "health": {
     "status": "alive",
     "http_status": 200,
-    "latency_ms": 77,
-    "checked_at": "2026-12-27",
+    "latency_ms": 142,
+    "checked_at": "2026-12-28",
+    "fail_streak": 0,
+    "error": null
+   }
+  },
+  {
+   "id": "com.idj.ext.ai2026",
+   "name": "2026短剧",
+   "version": "1.0.13",
+   "type": "video",
+   "adult": false,
+   "description": "2026短剧",
+   "manifest": "https://raw.githubusercontent.com/zhuge555/idj-plugins/main/2026%E7%9F%AD%E5%89%A7-com.idj.ext.ai2026-1.0.13.idjplugin",
+   "health": {
+    "status": "alive",
+    "http_status": 200,
+    "latency_ms": 132,
+    "checked_at": "2026-12-28",
+    "fail_streak": 0,
+    "error": null
+   }
+  },
+  {
+   "id": "com.idj.ext.ai2048",
+   "name": "2048AI",
+   "version": "1.0.17",
+   "type": "video",
+   "adult": false,
+   "description": "2048AI",
+   "manifest": "https://raw.githubusercontent.com/zhuge555/idj-plugins/main/2048AI-com.idj.ext.ai2048-1.0.17.idjplugin",
+   "health": {
+    "status": "alive",
+    "http_status": 200,
+    "latency_ms": 151,
+    "checked_at": "2026-12-28",
+    "fail_streak": 0,
+    "error": null
+   }
+  },
+  {
+   "id": "com.idj.ext.ai4k",
+   "name": "4K短剧",
+   "version": "1.0.13",
+   "type": "video",
+   "adult": false,
+   "description": "4K短剧",
+   "manifest": "https://raw.githubusercontent.com/zhuge555/idj-plugins/main/4K%E7%9F%AD%E5%89%A7-com.idj.ext.ai4k-1.0.13.idjplugin",
+   "health": {
+    "status": "alive",
+    "http_status": 200,
+    "latency_ms": 124,
+    "checked_at": "2026-12-28",
+    "fail_streak": 0,
+    "error": null
+   }
+  },
+  {
+   "id": "com.idj.ext.aida3",
+   "name": "爱豆",
+   "version": "1.0.16",
+   "type": "video",
+   "adult": false,
+   "description": "爱豆",
+   "manifest": "https://raw.githubusercontent.com/zhuge555/idj-plugins/main/%E7%88%B1%E8%B1%86-com.idj.ext.aida3-1.0.16.idjplugin",
+   "health": {
+    "status": "alive",
+    "http_status": 200,
+    "latency_ms": 161,
+    "checked_at": "2026-12-28",
+    "fail_streak": 0,
+    "error": null
+   }
+  },
+  {
+   "id": "com.idj.ext.aidj",
+   "name": "短剧AV",
+   "version": "1.0.13",
+   "type": "video",
+   "adult": false,
+   "description": "短剧AV",
+   "manifest": "https://raw.githubusercontent.com/zhuge555/idj-plugins/main/%E7%9F%AD%E5%89%A7AV-com.idj.ext.aidj-1.0.13.idjplugin",
+   "health": {
+    "status": "alive",
+    "http_status": 200,
+    "latency_ms": 115,
+    "checked_at": "2026-12-28",
+    "fail_streak": 0,
+    "error": null
+   }
+  },
+  {
+   "id": "com.idj.ext.aiduanju",
+   "name": "短剧大全",
+   "version": "1.0.14",
+   "type": "video",
+   "adult": false,
+   "description": "短剧大全",
+   "manifest": "https://raw.githubusercontent.com/zhuge555/idj-plugins/main/%E7%9F%AD%E5%89%A7%E5%A4%A7%E5%85%A8-com.idj.ext.aiduanju-1.0.14.idjplugin",
+   "health": {
+    "status": "alive",
+    "http_status": 200,
+    "latency_ms": 135,
+    "checked_at": "2026-12-28",
+    "fail_streak": 0,
+    "error": null
+   }
+  },
+  {
+   "id": "com.idj.ext.aiguo",
+   "name": "爱果短剧",
+   "version": "1.0.26",
+   "type": "video",
+   "adult": false,
+   "description": "爱果短剧",
+   "manifest": "https://raw.githubusercontent.com/zhuge555/idj-plugins/main/%E7%88%B1%E6%9E%9C%E7%9F%AD%E5%89%A7-com.idj.ext.aiguo-1.0.26.idjplugin",
+   "health": {
+    "status": "alive",
+    "http_status": 200,
+    "latency_ms": 149,
+    "checked_at": "2026-12-28",
     "fail_streak": 0,
     "error": null
    }
@@ -437,8 +1610,212 @@
    "health": {
     "status": "alive",
     "http_status": 200,
-    "latency_ms": 80,
-    "checked_at": "2026-12-27",
+    "latency_ms": 136,
+    "checked_at": "2026-12-28",
+    "fail_streak": 0,
+    "error": null
+   }
+  },
+  {
+   "id": "com.idj.ext.av6k",
+   "name": "av6k",
+   "version": "1.0.4",
+   "type": "video",
+   "adult": false,
+   "description": "av6k",
+   "manifest": "https://raw.githubusercontent.com/zhuge555/idj-plugins/main/av6k-com.idj.ext.av6k-1.0.4.idjplugin",
+   "health": {
+    "status": "alive",
+    "http_status": 200,
+    "latency_ms": 283,
+    "checked_at": "2026-12-28",
+    "fail_streak": 0,
+    "error": null
+   }
+  },
+  {
+   "id": "com.idj.ext.avbigplat",
+   "name": "AV大平台",
+   "version": "1.0.13",
+   "type": "video",
+   "adult": false,
+   "description": "AV大平台",
+   "manifest": "https://raw.githubusercontent.com/zhuge555/idj-plugins/main/AV%E5%A4%A7%E5%B9%B3%E5%8F%B0-com.idj.ext.avbigplat-1.0.13.idjplugin",
+   "health": {
+    "status": "alive",
+    "http_status": 200,
+    "latency_ms": 125,
+    "checked_at": "2026-12-28",
+    "fail_streak": 0,
+    "error": null
+   }
+  },
+  {
+   "id": "com.idj.ext.avple",
+   "name": "Avple",
+   "version": "1.0.3",
+   "type": "video",
+   "adult": false,
+   "description": "Avple",
+   "manifest": "https://raw.githubusercontent.com/zhuge555/idj-plugins/main/Avple-com.idj.ext.avple-1.0.3.idjplugin",
+   "health": {
+    "status": "alive",
+    "http_status": 200,
+    "latency_ms": 134,
+    "checked_at": "2026-12-28",
+    "fail_streak": 0,
+    "error": null
+   }
+  },
+  {
+   "id": "com.idj.ext.avtoday",
+   "name": "AV Today",
+   "version": "1.0.12",
+   "type": "video",
+   "adult": false,
+   "description": "AV Today",
+   "manifest": "https://raw.githubusercontent.com/zhuge555/idj-plugins/main/AV%20Today-com.idj.ext.avtoday-1.0.12.idjplugin",
+   "health": {
+    "status": "alive",
+    "http_status": 200,
+    "latency_ms": 117,
+    "checked_at": "2026-12-28",
+    "fail_streak": 0,
+    "error": null
+   }
+  },
+  {
+   "id": "com.idj.ext.avtop10",
+   "name": "AVTop10",
+   "version": "1.0.3",
+   "type": "video",
+   "adult": false,
+   "description": "AVTop10",
+   "manifest": "https://raw.githubusercontent.com/zhuge555/idj-plugins/main/AVTop10-com.idj.ext.avtop10-1.0.3.idjplugin",
+   "health": {
+    "status": "alive",
+    "http_status": 200,
+    "latency_ms": 144,
+    "checked_at": "2026-12-28",
+    "fail_streak": 0,
+    "error": null
+   }
+  },
+  {
+   "id": "com.idj.ext.avyanjiuyuan",
+   "name": "AV研究院",
+   "version": "1.0.13",
+   "type": "video",
+   "adult": false,
+   "description": "AV研究院",
+   "manifest": "https://raw.githubusercontent.com/zhuge555/idj-plugins/main/AV%E7%A0%94%E7%A9%B6%E9%99%A2-com.idj.ext.avyanjiuyuan-1.0.13.idjplugin",
+   "health": {
+    "status": "alive",
+    "http_status": 200,
+    "latency_ms": 126,
+    "checked_at": "2026-12-28",
+    "fail_streak": 0,
+    "error": null
+   }
+  },
+  {
+   "id": "com.idj.ext.cableav",
+   "name": "CableAV",
+   "version": "1.0.0",
+   "type": "video",
+   "adult": false,
+   "description": "CableAV",
+   "manifest": "https://raw.githubusercontent.com/zhuge555/idj-plugins/main/CableAV-com.idj.ext.cableav-1.0.0.idjplugin",
+   "health": {
+    "status": "alive",
+    "http_status": 200,
+    "latency_ms": 114,
+    "checked_at": "2026-12-28",
+    "fail_streak": 0,
+    "error": null
+   }
+  },
+  {
+   "id": "com.idj.ext.chaoduan",
+   "name": "超短剧",
+   "version": "1.0.16",
+   "type": "video",
+   "adult": false,
+   "description": "超短剧",
+   "manifest": "https://raw.githubusercontent.com/zhuge555/idj-plugins/main/%E8%B6%85%E7%9F%AD%E5%89%A7-com.idj.ext.chaoduan-1.0.16.idjplugin",
+   "health": {
+    "status": "alive",
+    "http_status": 200,
+    "latency_ms": 134,
+    "checked_at": "2026-12-28",
+    "fail_streak": 0,
+    "error": null
+   }
+  },
+  {
+   "id": "com.idj.ext.chaoliu",
+   "name": "潮流AV",
+   "version": "1.3.19",
+   "type": "video",
+   "adult": false,
+   "description": "潮流AV",
+   "manifest": "https://raw.githubusercontent.com/zhuge555/idj-plugins/main/%E6%BD%AE%E6%B5%81AV-com.idj.ext.chaoliu-1.3.19.idjplugin",
+   "health": {
+    "status": "alive",
+    "http_status": 200,
+    "latency_ms": 141,
+    "checked_at": "2026-12-28",
+    "fail_streak": 0,
+    "error": null
+   }
+  },
+  {
+   "id": "com.idj.ext.chengguo",
+   "name": "橙果短剧",
+   "version": "1.0.16",
+   "type": "video",
+   "adult": false,
+   "description": "橙果短剧",
+   "manifest": "https://raw.githubusercontent.com/zhuge555/idj-plugins/main/%E6%A9%99%E6%9E%9C%E7%9F%AD%E5%89%A7-com.idj.ext.chengguo-1.0.16.idjplugin",
+   "health": {
+    "status": "alive",
+    "http_status": 200,
+    "latency_ms": 131,
+    "checked_at": "2026-12-28",
+    "fail_streak": 0,
+    "error": null
+   }
+  },
+  {
+   "id": "com.idj.ext.chengzidj",
+   "name": "橙子短剧",
+   "version": "1.0.2",
+   "type": "video",
+   "adult": false,
+   "description": "橙子短剧",
+   "manifest": "https://raw.githubusercontent.com/zhuge555/idj-plugins/main/%E6%A9%99%E5%AD%90%E7%9F%AD%E5%89%A7-com.idj.ext.chengzidj-1.0.2.idjplugin",
+   "health": {
+    "status": "alive",
+    "http_status": 200,
+    "latency_ms": 146,
+    "checked_at": "2026-12-28",
+    "fail_streak": 0,
+    "error": null
+   }
+  },
+  {
+   "id": "com.idj.ext.dage",
+   "name": "大哥视频",
+   "version": "1.0.14",
+   "type": "video",
+   "adult": false,
+   "description": "大哥视频",
+   "manifest": "https://raw.githubusercontent.com/zhuge555/idj-plugins/main/%E5%A4%A7%E5%93%A5%E8%A7%86%E9%A2%91-com.idj.ext.dage-1.0.14.idjplugin",
+   "health": {
+    "status": "alive",
+    "http_status": 200,
+    "latency_ms": 124,
+    "checked_at": "2026-12-28",
     "fail_streak": 0,
     "error": null
    }
@@ -454,8 +1831,76 @@
    "health": {
     "status": "alive",
     "http_status": 200,
-    "latency_ms": 74,
-    "checked_at": "2026-12-27",
+    "latency_ms": 134,
+    "checked_at": "2026-12-28",
+    "fail_streak": 0,
+    "error": null
+   }
+  },
+  {
+   "id": "com.idj.ext.dj69",
+   "name": "69短剧",
+   "version": "1.0.13",
+   "type": "video",
+   "adult": false,
+   "description": "69短剧",
+   "manifest": "https://raw.githubusercontent.com/zhuge555/idj-plugins/main/69%E7%9F%AD%E5%89%A7-com.idj.ext.dj69-1.0.13.idjplugin",
+   "health": {
+    "status": "alive",
+    "http_status": 200,
+    "latency_ms": 118,
+    "checked_at": "2026-12-28",
+    "fail_streak": 0,
+    "error": null
+   }
+  },
+  {
+   "id": "com.idj.ext.djwo",
+   "name": "短剧窝",
+   "version": "1.0.18",
+   "type": "video",
+   "adult": false,
+   "description": "短剧窝",
+   "manifest": "https://raw.githubusercontent.com/zhuge555/idj-plugins/main/%E7%9F%AD%E5%89%A7%E7%AA%9D-com.idj.ext.djwo-1.0.18.idjplugin",
+   "health": {
+    "status": "alive",
+    "http_status": 200,
+    "latency_ms": 113,
+    "checked_at": "2026-12-28",
+    "fail_streak": 0,
+    "error": null
+   }
+  },
+  {
+   "id": "com.idj.ext.dsav",
+   "name": "DSAV",
+   "version": "1.0.18",
+   "type": "video",
+   "adult": false,
+   "description": "DSAV",
+   "manifest": "https://raw.githubusercontent.com/zhuge555/idj-plugins/main/DSAV-com.idj.ext.dsav-1.0.18.idjplugin",
+   "health": {
+    "status": "alive",
+    "http_status": 200,
+    "latency_ms": 149,
+    "checked_at": "2026-12-28",
+    "fail_streak": 0,
+    "error": null
+   }
+  },
+  {
+   "id": "com.idj.ext.dsd",
+   "name": "帝果",
+   "version": "1.1.16",
+   "type": "video",
+   "adult": false,
+   "description": "帝果",
+   "manifest": "https://raw.githubusercontent.com/zhuge555/idj-plugins/main/%E5%B8%9D%E6%9E%9C-com.idj.ext.dsd-1.1.16.idjplugin",
+   "health": {
+    "status": "alive",
+    "http_status": 200,
+    "latency_ms": 123,
+    "checked_at": "2026-12-28",
     "fail_streak": 0,
     "error": null
    }
@@ -471,8 +1916,25 @@
    "health": {
     "status": "alive",
     "http_status": 200,
-    "latency_ms": 75,
-    "checked_at": "2026-12-27",
+    "latency_ms": 131,
+    "checked_at": "2026-12-28",
+    "fail_streak": 0,
+    "error": null
+   }
+  },
+  {
+   "id": "com.idj.ext.duanjuone",
+   "name": "短剧one",
+   "version": "1.0.15",
+   "type": "video",
+   "adult": false,
+   "description": "短剧one",
+   "manifest": "https://raw.githubusercontent.com/zhuge555/idj-plugins/main/%E7%9F%AD%E5%89%A7one-com.idj.ext.duanjuone-1.0.15.idjplugin",
+   "health": {
+    "status": "alive",
+    "http_status": 200,
+    "latency_ms": 135,
+    "checked_at": "2026-12-28",
     "fail_streak": 0,
     "error": null
    }
@@ -488,8 +1950,8 @@
    "health": {
     "status": "alive",
     "http_status": 200,
-    "latency_ms": 81,
-    "checked_at": "2026-12-27",
+    "latency_ms": 131,
+    "checked_at": "2026-12-28",
     "fail_streak": 0,
     "error": null
    }
@@ -505,8 +1967,552 @@
    "health": {
     "status": "alive",
     "http_status": 200,
-    "latency_ms": 71,
-    "checked_at": "2026-12-27",
+    "latency_ms": 117,
+    "checked_at": "2026-12-28",
+    "fail_streak": 0,
+    "error": null
+   }
+  },
+  {
+   "id": "com.idj.ext.fuchou",
+   "name": "妇愁者联盟",
+   "version": "1.0.14",
+   "type": "video",
+   "adult": false,
+   "description": "妇愁者联盟",
+   "manifest": "https://raw.githubusercontent.com/zhuge555/idj-plugins/main/%E5%A6%87%E6%84%81%E8%80%85%E8%81%94%E7%9B%9F-com.idj.ext.fuchou-1.0.14.idjplugin",
+   "health": {
+    "status": "alive",
+    "http_status": 200,
+    "latency_ms": 144,
+    "checked_at": "2026-12-28",
+    "fail_streak": 0,
+    "error": null
+   }
+  },
+  {
+   "id": "com.idj.ext.goodav17",
+   "name": "正妹AV",
+   "version": "1.0.3",
+   "type": "video",
+   "adult": false,
+   "description": "正妹AV",
+   "manifest": "https://raw.githubusercontent.com/zhuge555/idj-plugins/main/%E6%AD%A3%E5%A6%B9AV-com.idj.ext.goodav17-1.0.3.idjplugin",
+   "health": {
+    "status": "alive",
+    "http_status": 200,
+    "latency_ms": 141,
+    "checked_at": "2026-12-28",
+    "fail_streak": 0,
+    "error": null
+   }
+  },
+  {
+   "id": "com.idj.ext.gqck",
+   "name": "高清仓库",
+   "version": "1.0.12",
+   "type": "video",
+   "adult": false,
+   "description": "高清仓库",
+   "manifest": "https://raw.githubusercontent.com/zhuge555/idj-plugins/main/%E9%AB%98%E6%B8%85%E4%BB%93%E5%BA%93-com.idj.ext.gqck-1.0.12.idjplugin",
+   "health": {
+    "status": "alive",
+    "http_status": 200,
+    "latency_ms": 161,
+    "checked_at": "2026-12-28",
+    "fail_streak": 0,
+    "error": null
+   }
+  },
+  {
+   "id": "com.idj.ext.guaziys",
+   "name": "瓜子影视",
+   "version": "1.0.0",
+   "type": "video",
+   "adult": false,
+   "description": "瓜子影视",
+   "manifest": "https://raw.githubusercontent.com/zhuge555/idj-plugins/main/%E7%93%9C%E5%AD%90%E5%BD%B1%E8%A7%86-com.idj.ext.guaziys-1.0.0.idjplugin",
+   "health": {
+    "status": "alive",
+    "http_status": 200,
+    "latency_ms": 136,
+    "checked_at": "2026-12-28",
+    "fail_streak": 0,
+    "error": null
+   }
+  },
+  {
+   "id": "com.idj.ext.gulugulu",
+   "name": "咕噜咕噜",
+   "version": "1.0.2",
+   "type": "video",
+   "adult": false,
+   "description": "咕噜咕噜",
+   "manifest": "https://raw.githubusercontent.com/zhuge555/idj-plugins/main/%E5%92%95%E5%99%9C%E5%92%95%E5%99%9C-com.idj.ext.gulugulu-1.0.2.idjplugin",
+   "health": {
+    "status": "alive",
+    "http_status": 200,
+    "latency_ms": 145,
+    "checked_at": "2026-12-28",
+    "fail_streak": 0,
+    "error": null
+   }
+  },
+  {
+   "id": "com.idj.ext.guochanjuhe",
+   "name": "国产聚合",
+   "version": "1.0.4",
+   "type": "video",
+   "adult": false,
+   "description": "国产聚合",
+   "manifest": "https://raw.githubusercontent.com/zhuge555/idj-plugins/main/%E5%9B%BD%E4%BA%A7%E8%81%9A%E5%90%88-com.idj.ext.guochanjuhe-1.0.4.idjplugin",
+   "health": {
+    "status": "alive",
+    "http_status": 200,
+    "latency_ms": 149,
+    "checked_at": "2026-12-28",
+    "fail_streak": 0,
+    "error": null
+   }
+  },
+  {
+   "id": "com.idj.ext.haolaiwu",
+   "name": "好莱污",
+   "version": "1.1.4",
+   "type": "video",
+   "adult": false,
+   "description": "好莱污",
+   "manifest": "https://raw.githubusercontent.com/zhuge555/idj-plugins/main/%E5%A5%BD%E8%8E%B1%E6%B1%A1-com.idj.ext.haolaiwu-1.1.4.idjplugin",
+   "health": {
+    "status": "alive",
+    "http_status": 200,
+    "latency_ms": 126,
+    "checked_at": "2026-12-28",
+    "fail_streak": 0,
+    "error": null
+   }
+  },
+  {
+   "id": "com.idj.ext.heitaodj",
+   "name": "黑桃短剧",
+   "version": "1.0.15",
+   "type": "video",
+   "adult": false,
+   "description": "黑桃短剧",
+   "manifest": "https://raw.githubusercontent.com/zhuge555/idj-plugins/main/%E9%BB%91%E6%A1%83%E7%9F%AD%E5%89%A7-com.idj.ext.heitaodj-1.0.15.idjplugin",
+   "health": {
+    "status": "alive",
+    "http_status": 200,
+    "latency_ms": 126,
+    "checked_at": "2026-12-28",
+    "fail_streak": 0,
+    "error": null
+   }
+  },
+  {
+   "id": "com.idj.ext.hmav",
+   "name": "河马AV",
+   "version": "1.0.6",
+   "type": "video",
+   "adult": false,
+   "description": "河马AV",
+   "manifest": "https://raw.githubusercontent.com/zhuge555/idj-plugins/main/%E6%B2%B3%E9%A9%ACAV-com.idj.ext.hmav-1.0.6.idjplugin",
+   "health": {
+    "status": "alive",
+    "http_status": 200,
+    "latency_ms": 124,
+    "checked_at": "2026-12-28",
+    "fail_streak": 0,
+    "error": null
+   }
+  },
+  {
+   "id": "com.idj.ext.hongdoudj",
+   "name": "红豆短剧",
+   "version": "1.0.4",
+   "type": "video",
+   "adult": false,
+   "description": "红豆短剧",
+   "manifest": "https://raw.githubusercontent.com/zhuge555/idj-plugins/main/%E7%BA%A2%E8%B1%86%E7%9F%AD%E5%89%A7-com.idj.ext.hongdoudj-1.0.4.idjplugin",
+   "health": {
+    "status": "alive",
+    "http_status": 200,
+    "latency_ms": 134,
+    "checked_at": "2026-12-28",
+    "fail_streak": 0,
+    "error": null
+   }
+  },
+  {
+   "id": "com.idj.ext.honglou",
+   "name": "红楼资源",
+   "version": "1.0.5",
+   "type": "video",
+   "adult": false,
+   "description": "红楼资源",
+   "manifest": "https://raw.githubusercontent.com/zhuge555/idj-plugins/main/%E7%BA%A2%E6%A5%BC%E8%B5%84%E6%BA%90-com.idj.ext.honglou-1.0.5.idjplugin",
+   "health": {
+    "status": "alive",
+    "http_status": 200,
+    "latency_ms": 115,
+    "checked_at": "2026-12-28",
+    "fail_streak": 0,
+    "error": null
+   }
+  },
+  {
+   "id": "com.idj.ext.hsck",
+   "name": "黄色仓库",
+   "version": "2.0.15",
+   "type": "video",
+   "adult": false,
+   "description": "黄色仓库",
+   "manifest": "https://raw.githubusercontent.com/zhuge555/idj-plugins/main/%E9%BB%84%E8%89%B2%E4%BB%93%E5%BA%93-com.idj.ext.hsck-2.0.15.idjplugin",
+   "health": {
+    "status": "alive",
+    "http_status": 200,
+    "latency_ms": 142,
+    "checked_at": "2026-12-28",
+    "fail_streak": 0,
+    "error": null
+   }
+  },
+  {
+   "id": "com.idj.ext.huangju",
+   "name": "剧果",
+   "version": "1.0.17",
+   "type": "video",
+   "adult": false,
+   "description": "剧果",
+   "manifest": "https://raw.githubusercontent.com/zhuge555/idj-plugins/main/%E5%89%A7%E6%9E%9C-com.idj.ext.huangju-1.0.17.idjplugin",
+   "health": {
+    "status": "alive",
+    "http_status": 200,
+    "latency_ms": 125,
+    "checked_at": "2026-12-28",
+    "fail_streak": 0,
+    "error": null
+   }
+  },
+  {
+   "id": "com.idj.ext.insav",
+   "name": "INSAV",
+   "version": "1.0.14",
+   "type": "video",
+   "adult": false,
+   "description": "INSAV",
+   "manifest": "https://raw.githubusercontent.com/zhuge555/idj-plugins/main/INSAV-com.idj.ext.insav-1.0.14.idjplugin",
+   "health": {
+    "status": "alive",
+    "http_status": 200,
+    "latency_ms": 122,
+    "checked_at": "2026-12-28",
+    "fail_streak": 0,
+    "error": null
+   }
+  },
+  {
+   "id": "com.idj.ext.jable",
+   "name": "Jable",
+   "version": "1.0.19",
+   "type": "video",
+   "adult": false,
+   "description": "Jable",
+   "manifest": "https://raw.githubusercontent.com/zhuge555/idj-plugins/main/Jable-com.idj.ext.jable-1.0.19.idjplugin",
+   "health": {
+    "status": "alive",
+    "http_status": 200,
+    "latency_ms": 116,
+    "checked_at": "2026-12-28",
+    "fail_streak": 0,
+    "error": null
+   }
+  },
+  {
+   "id": "com.idj.ext.jinguo",
+   "name": "金果短剧",
+   "version": "1.0.12",
+   "type": "video",
+   "adult": false,
+   "description": "金果短剧",
+   "manifest": "https://raw.githubusercontent.com/zhuge555/idj-plugins/main/%E9%87%91%E6%9E%9C%E7%9F%AD%E5%89%A7-com.idj.ext.jinguo-1.0.12.idjplugin",
+   "health": {
+    "status": "alive",
+    "http_status": 200,
+    "latency_ms": 112,
+    "checked_at": "2026-12-28",
+    "fail_streak": 0,
+    "error": null
+   }
+  },
+  {
+   "id": "com.idj.ext.jingxiange",
+   "name": "精仙阁",
+   "version": "1.0.2",
+   "type": "video",
+   "adult": false,
+   "description": "精仙阁",
+   "manifest": "https://raw.githubusercontent.com/zhuge555/idj-plugins/main/%E7%B2%BE%E4%BB%99%E9%98%81-com.idj.ext.jingxiange-1.0.2.idjplugin",
+   "health": {
+    "status": "alive",
+    "http_status": 200,
+    "latency_ms": 119,
+    "checked_at": "2026-12-28",
+    "fail_streak": 0,
+    "error": null
+   }
+  },
+  {
+   "id": "com.idj.ext.jinpaiys",
+   "name": "金牌影视",
+   "version": "1.0.0",
+   "type": "video",
+   "adult": false,
+   "description": "金牌影视：短剧·最新/最热/高分、电影、电视剧、综艺、动漫，搜索，详情选集，三档清晰度在线播放。‌​​‌​​‌​​​‌​‌​​‌​‌‌​​‌​‌​‌‌​​​‌​‌​‌​‌‌‌​‌‌‌​​‌‌‌",
+   "manifest": "https://raw.githubusercontent.com/zhuge555/idj-plugins/main/%E9%87%91%E7%89%8C%E5%BD%B1%E8%A7%86-com.idj.ext.jinpaiys-1.0.0.idjplugin",
+   "health": {
+    "status": "alive",
+    "http_status": 200,
+    "latency_ms": 137,
+    "checked_at": "2026-12-28",
+    "fail_streak": 0,
+    "error": null
+   }
+  },
+  {
+   "id": "com.idj.ext.juzhi4k",
+   "name": "橘汁视频",
+   "version": "1.0.1",
+   "type": "video",
+   "adult": false,
+   "description": "橘汁视频：短剧/AI短剧/电影/电视剧/动漫/综艺，自建4K与蓝光多线路在线播放。​​​​​‌​​‌‌‌‌​​​‌‌‌‌​‌​​‌​​‌​​​‌​​‌​‌​​​‌‌​​​‌​​‌",
+   "manifest": "https://raw.githubusercontent.com/zhuge555/idj-plugins/main/%E6%A9%98%E6%B1%81%E8%A7%86%E9%A2%91-com.idj.ext.juzhi4k-1.0.1.idjplugin",
+   "health": {
+    "status": "alive",
+    "http_status": 200,
+    "latency_ms": 150,
+    "checked_at": "2026-12-28",
+    "fail_streak": 0,
+    "error": null
+   }
+  },
+  {
+   "id": "com.idj.ext.kanav",
+   "name": "KanAV",
+   "version": "1.0.17",
+   "type": "video",
+   "adult": false,
+   "description": "KanAV",
+   "manifest": "https://raw.githubusercontent.com/zhuge555/idj-plugins/main/KanAV-com.idj.ext.kanav-1.0.17.idjplugin",
+   "health": {
+    "status": "alive",
+    "http_status": 200,
+    "latency_ms": 116,
+    "checked_at": "2026-12-28",
+    "fail_streak": 0,
+    "error": null
+   }
+  },
+  {
+   "id": "com.idj.ext.kanke",
+   "name": "看客",
+   "version": "1.0.0",
+   "type": "video",
+   "adult": false,
+   "description": "看客",
+   "manifest": "https://raw.githubusercontent.com/zhuge555/idj-plugins/main/%E7%9C%8B%E5%AE%A2-com.idj.ext.kanke-1.0.0.idjplugin",
+   "health": {
+    "status": "alive",
+    "http_status": 200,
+    "latency_ms": 124,
+    "checked_at": "2026-12-28",
+    "fail_streak": 0,
+    "error": null
+   }
+  },
+  {
+   "id": "com.idj.ext.kanqiu9580",
+   "name": "9580看球",
+   "version": "1.0.5",
+   "type": "video",
+   "adult": false,
+   "description": "9580看球",
+   "manifest": "https://raw.githubusercontent.com/zhuge555/idj-plugins/main/9580%E7%9C%8B%E7%90%83-com.idj.ext.kanqiu9580-1.0.5.idjplugin",
+   "health": {
+    "status": "alive",
+    "http_status": 200,
+    "latency_ms": 133,
+    "checked_at": "2026-12-28",
+    "fail_streak": 0,
+    "error": null
+   }
+  },
+  {
+   "id": "com.idj.ext.livehub",
+   "name": "直播聚合",
+   "version": "1.0.4",
+   "type": "video",
+   "adult": false,
+   "description": "直播聚合",
+   "manifest": "https://raw.githubusercontent.com/zhuge555/idj-plugins/main/%E7%9B%B4%E6%92%AD%E8%81%9A%E5%90%88-com.idj.ext.livehub-1.0.4.idjplugin",
+   "health": {
+    "status": "alive",
+    "http_status": 200,
+    "latency_ms": 139,
+    "checked_at": "2026-12-28",
+    "fail_streak": 0,
+    "error": null
+   }
+  },
+  {
+   "id": "com.idj.ext.lunmu",
+   "name": "蓝莓短剧",
+   "version": "1.0.0",
+   "type": "video",
+   "adult": false,
+   "description": "蓝莓短剧",
+   "manifest": "https://raw.githubusercontent.com/zhuge555/idj-plugins/main/%E8%93%9D%E8%8E%93%E7%9F%AD%E5%89%A7-com.idj.ext.lunmu-1.0.0.idjplugin",
+   "health": {
+    "status": "alive",
+    "http_status": 200,
+    "latency_ms": 139,
+    "checked_at": "2026-12-28",
+    "fail_streak": 0,
+    "error": null
+   }
+  },
+  {
+   "id": "com.idj.ext.lvguo",
+   "name": "绿果短剧",
+   "version": "1.0.4",
+   "type": "video",
+   "adult": false,
+   "description": "绿果短剧",
+   "manifest": "https://raw.githubusercontent.com/zhuge555/idj-plugins/main/%E7%BB%BF%E6%9E%9C%E7%9F%AD%E5%89%A7-com.idj.ext.lvguo-1.0.4.idjplugin",
+   "health": {
+    "status": "alive",
+    "http_status": 200,
+    "latency_ms": 135,
+    "checked_at": "2026-12-28",
+    "fail_streak": 0,
+    "error": null
+   }
+  },
+  {
+   "id": "com.idj.ext.nyku",
+   "name": "🍥女优库🍥",
+   "version": "1.0.28",
+   "type": "video",
+   "adult": false,
+   "description": "🍥女优库🍥",
+   "manifest": "https://raw.githubusercontent.com/zhuge555/idj-plugins/main/%F0%9F%8D%A5%E5%A5%B3%E4%BC%98%E5%BA%93%F0%9F%8D%A5-com.idj.ext.nyku-1.0.28.idjplugin",
+   "health": {
+    "status": "alive",
+    "http_status": 200,
+    "latency_ms": 170,
+    "checked_at": "2026-12-28",
+    "fail_streak": 0,
+    "error": null
+   }
+  },
+  {
+   "id": "com.idj.ext.piandi4k",
+   "name": "片帝4K",
+   "version": "1.0.0",
+   "type": "video",
+   "adult": false,
+   "description": "片帝4K",
+   "manifest": "https://raw.githubusercontent.com/zhuge555/idj-plugins/main/%E7%89%87%E5%B8%9D4K-com.idj.ext.piandi4k-1.0.0.idjplugin",
+   "health": {
+    "status": "alive",
+    "http_status": 200,
+    "latency_ms": 118,
+    "checked_at": "2026-12-28",
+    "fail_streak": 0,
+    "error": null
+   }
+  },
+  {
+   "id": "com.idj.ext.qingseduanju",
+   "name": "情色短剧",
+   "version": "1.1.1",
+   "type": "video",
+   "adult": false,
+   "description": "情色短剧",
+   "manifest": "https://raw.githubusercontent.com/zhuge555/idj-plugins/main/%E6%83%85%E8%89%B2%E7%9F%AD%E5%89%A7-com.idj.ext.qingseduanju-1.1.1.idjplugin",
+   "health": {
+    "status": "alive",
+    "http_status": 200,
+    "latency_ms": 237,
+    "checked_at": "2026-12-28",
+    "fail_streak": 0,
+    "error": null
+   }
+  },
+  {
+   "id": "com.idj.ext.qingwife",
+   "name": "清纯人妻",
+   "version": "1.0.2",
+   "type": "video",
+   "adult": false,
+   "description": "清纯人妻",
+   "manifest": "https://raw.githubusercontent.com/zhuge555/idj-plugins/main/%E6%B8%85%E7%BA%AF%E4%BA%BA%E5%A6%BB-com.idj.ext.qingwife-1.0.2.idjplugin",
+   "health": {
+    "status": "alive",
+    "http_status": 200,
+    "latency_ms": 175,
+    "checked_at": "2026-12-28",
+    "fail_streak": 0,
+    "error": null
+   }
+  },
+  {
+   "id": "com.idj.ext.qmdj",
+   "name": "七猫短剧",
+   "version": "1.0.13",
+   "type": "video",
+   "adult": false,
+   "description": "七猫短剧",
+   "manifest": "https://raw.githubusercontent.com/zhuge555/idj-plugins/main/%E4%B8%83%E7%8C%AB%E7%9F%AD%E5%89%A7-com.idj.ext.qmdj-1.0.13.idjplugin",
+   "health": {
+    "status": "alive",
+    "http_status": 200,
+    "latency_ms": 147,
+    "checked_at": "2026-12-28",
+    "fail_streak": 0,
+    "error": null
+   }
+  },
+  {
+   "id": "com.idj.ext.relang66",
+   "name": "热浪短剧",
+   "version": "1.0.5",
+   "type": "video",
+   "adult": false,
+   "description": "热浪短剧",
+   "manifest": "https://raw.githubusercontent.com/zhuge555/idj-plugins/main/%E7%83%AD%E6%B5%AA%E7%9F%AD%E5%89%A7-com.idj.ext.relang66-1.0.5.idjplugin",
+   "health": {
+    "status": "alive",
+    "http_status": 200,
+    "latency_ms": 276,
+    "checked_at": "2026-12-28",
+    "fail_streak": 0,
+    "error": null
+   }
+  },
+  {
+   "id": "com.idj.ext.renqitouqing",
+   "name": "人妻偷情",
+   "version": "1.0.3",
+   "type": "video",
+   "adult": false,
+   "description": "人妻偷情",
+   "manifest": "https://raw.githubusercontent.com/zhuge555/idj-plugins/main/%E4%BA%BA%E5%A6%BB%E5%81%B7%E6%83%85-com.idj.ext.renqitouqing-1.0.3.idjplugin",
+   "health": {
+    "status": "alive",
+    "http_status": 200,
+    "latency_ms": 210,
+    "checked_at": "2026-12-28",
     "fail_streak": 0,
     "error": null
    }
@@ -522,8 +2528,246 @@
    "health": {
     "status": "alive",
     "http_status": 200,
-    "latency_ms": 58,
-    "checked_at": "2026-12-27",
+    "latency_ms": 129,
+    "checked_at": "2026-12-28",
+    "fail_streak": 0,
+    "error": null
+   }
+  },
+  {
+   "id": "com.idj.ext.setu",
+   "name": "色途",
+   "version": "1.0.0",
+   "type": "video",
+   "adult": false,
+   "description": "色途",
+   "manifest": "https://raw.githubusercontent.com/zhuge555/idj-plugins/main/%E8%89%B2%E9%80%94-com.idj.ext.setu-1.0.0.idjplugin",
+   "health": {
+    "status": "alive",
+    "http_status": 200,
+    "latency_ms": 153,
+    "checked_at": "2026-12-28",
+    "fail_streak": 0,
+    "error": null
+   }
+  },
+  {
+   "id": "com.idj.ext.shaofu",
+   "name": "少妇短剧AV",
+   "version": "1.0.13",
+   "type": "video",
+   "adult": false,
+   "description": "少妇短剧AV",
+   "manifest": "https://raw.githubusercontent.com/zhuge555/idj-plugins/main/%E5%B0%91%E5%A6%87%E7%9F%AD%E5%89%A7AV-com.idj.ext.shaofu-1.0.13.idjplugin",
+   "health": {
+    "status": "alive",
+    "http_status": 200,
+    "latency_ms": 122,
+    "checked_at": "2026-12-28",
+    "fail_streak": 0,
+    "error": null
+   }
+  },
+  {
+   "id": "com.idj.ext.shuiguopai",
+   "name": "水果派",
+   "version": "1.1.18",
+   "type": "video",
+   "adult": false,
+   "description": "水果派",
+   "manifest": "https://raw.githubusercontent.com/zhuge555/idj-plugins/main/%E6%B0%B4%E6%9E%9C%E6%B4%BE-com.idj.ext.shuiguopai-1.1.18.idjplugin",
+   "health": {
+    "status": "alive",
+    "http_status": 200,
+    "latency_ms": 197,
+    "checked_at": "2026-12-28",
+    "fail_streak": 0,
+    "error": null
+   }
+  },
+  {
+   "id": "com.idj.ext.shunvhui",
+   "name": "熟女汇",
+   "version": "1.0.5",
+   "type": "video",
+   "adult": false,
+   "description": "熟女汇",
+   "manifest": "https://raw.githubusercontent.com/zhuge555/idj-plugins/main/%E7%86%9F%E5%A5%B3%E6%B1%87-com.idj.ext.shunvhui-1.0.5.idjplugin",
+   "health": {
+    "status": "alive",
+    "http_status": 200,
+    "latency_ms": 130,
+    "checked_at": "2026-12-28",
+    "fail_streak": 0,
+    "error": null
+   }
+  },
+  {
+   "id": "com.idj.ext.taiav",
+   "name": "TaiAV",
+   "version": "1.0.13",
+   "type": "video",
+   "adult": false,
+   "description": "TaiAV",
+   "manifest": "https://raw.githubusercontent.com/zhuge555/idj-plugins/main/TaiAV-com.idj.ext.taiav-1.0.13.idjplugin",
+   "health": {
+    "status": "alive",
+    "http_status": 200,
+    "latency_ms": 182,
+    "checked_at": "2026-12-28",
+    "fail_streak": 0,
+    "error": null
+   }
+  },
+  {
+   "id": "com.idj.ext.tangdou",
+   "name": "糖豆广场舞",
+   "version": "1.0.2",
+   "type": "video",
+   "adult": false,
+   "description": "糖豆广场舞",
+   "manifest": "https://raw.githubusercontent.com/zhuge555/idj-plugins/main/%E7%B3%96%E8%B1%86%E5%B9%BF%E5%9C%BA%E8%88%9E-com.idj.ext.tangdou-1.0.2.idjplugin",
+   "health": {
+    "status": "alive",
+    "http_status": 200,
+    "latency_ms": 131,
+    "checked_at": "2026-12-28",
+    "fail_streak": 0,
+    "error": null
+   }
+  },
+  {
+   "id": "com.idj.ext.utv8",
+   "name": "utv8",
+   "version": "1.0.3",
+   "type": "video",
+   "adult": false,
+   "description": "utv8",
+   "manifest": "https://raw.githubusercontent.com/zhuge555/idj-plugins/main/utv8-com.idj.ext.utv8-1.0.3.idjplugin",
+   "health": {
+    "status": "alive",
+    "http_status": 200,
+    "latency_ms": 132,
+    "checked_at": "2026-12-28",
+    "fail_streak": 0,
+    "error": null
+   }
+  },
+  {
+   "id": "com.idj.ext.xchinavideo",
+   "name": "小黄书视频",
+   "version": "1.0.2",
+   "type": "video",
+   "adult": false,
+   "description": "小黄书视频",
+   "manifest": "https://raw.githubusercontent.com/zhuge555/idj-plugins/main/%E5%B0%8F%E9%BB%84%E4%B9%A6%E8%A7%86%E9%A2%91-com.idj.ext.xchinavideo-1.0.2.idjplugin",
+   "health": {
+    "status": "alive",
+    "http_status": 200,
+    "latency_ms": 381,
+    "checked_at": "2026-12-28",
+    "fail_streak": 0,
+    "error": null
+   }
+  },
+  {
+   "id": "com.idj.ext.xiaohuangshu",
+   "name": "小黄书",
+   "version": "1.0.1",
+   "type": "video",
+   "adult": false,
+   "description": "小黄书",
+   "manifest": "https://raw.githubusercontent.com/zhuge555/idj-plugins/main/%E5%B0%8F%E9%BB%84%E4%B9%A6-com.idj.ext.xiaohuangshu-1.0.1.idjplugin",
+   "health": {
+    "status": "alive",
+    "http_status": 200,
+    "latency_ms": 127,
+    "checked_at": "2026-12-28",
+    "fail_streak": 0,
+    "error": null
+   }
+  },
+  {
+   "id": "com.idj.ext.xiaolu4k",
+   "name": "小鹿4K",
+   "version": "1.0.0",
+   "type": "video",
+   "adult": false,
+   "description": "小鹿4K",
+   "manifest": "https://raw.githubusercontent.com/zhuge555/idj-plugins/main/%E5%B0%8F%E9%B9%BF4K-com.idj.ext.xiaolu4k-1.0.0.idjplugin",
+   "health": {
+    "status": "alive",
+    "http_status": 200,
+    "latency_ms": 147,
+    "checked_at": "2026-12-28",
+    "fail_streak": 0,
+    "error": null
+   }
+  },
+  {
+   "id": "com.idj.ext.xingya",
+   "name": "星芽",
+   "version": "1.0.2",
+   "type": "video",
+   "adult": false,
+   "description": "星芽",
+   "manifest": "https://raw.githubusercontent.com/zhuge555/idj-plugins/main/%E6%98%9F%E8%8A%BD-com.idj.ext.xingya-1.0.2.idjplugin",
+   "health": {
+    "status": "alive",
+    "http_status": 200,
+    "latency_ms": 288,
+    "checked_at": "2026-12-28",
+    "fail_streak": 0,
+    "error": null
+   }
+  },
+  {
+   "id": "com.idj.ext.xixizb",
+   "name": "西西直播",
+   "version": "1.0.5",
+   "type": "video",
+   "adult": false,
+   "description": "西西直播",
+   "manifest": "https://raw.githubusercontent.com/zhuge555/idj-plugins/main/%E8%A5%BF%E8%A5%BF%E7%9B%B4%E6%92%AD-com.idj.ext.xixizb-1.0.5.idjplugin",
+   "health": {
+    "status": "alive",
+    "http_status": 200,
+    "latency_ms": 116,
+    "checked_at": "2026-12-28",
+    "fail_streak": 0,
+    "error": null
+   }
+  },
+  {
+   "id": "com.idj.ext.xnxx",
+   "name": "XNXX",
+   "version": "1.0.14",
+   "type": "video",
+   "adult": false,
+   "description": "XNXX",
+   "manifest": "https://raw.githubusercontent.com/zhuge555/idj-plugins/main/XNXX-com.idj.ext.xnxx-1.0.14.idjplugin",
+   "health": {
+    "status": "alive",
+    "http_status": 200,
+    "latency_ms": 302,
+    "checked_at": "2026-12-28",
+    "fail_streak": 0,
+    "error": null
+   }
+  },
+  {
+   "id": "com.idj.ext.xuniangge",
+   "name": "徐娘阁",
+   "version": "1.0.1",
+   "type": "video",
+   "adult": false,
+   "description": "徐娘阁",
+   "manifest": "https://raw.githubusercontent.com/zhuge555/idj-plugins/main/%E5%BE%90%E5%A8%98%E9%98%81-com.idj.ext.xuniangge-1.0.1.idjplugin",
+   "health": {
+    "status": "alive",
+    "http_status": 200,
+    "latency_ms": 289,
+    "checked_at": "2026-12-28",
     "fail_streak": 0,
     "error": null
    }
@@ -539,8 +2783,76 @@
    "health": {
     "status": "alive",
     "http_status": 200,
-    "latency_ms": 66,
-    "checked_at": "2026-12-27",
+    "latency_ms": 152,
+    "checked_at": "2026-12-28",
+    "fail_streak": 0,
+    "error": null
+   }
+  },
+  {
+   "id": "com.idj.ext.yangshengbtv",
+   "name": "养生BTV",
+   "version": "1.0.3",
+   "type": "video",
+   "adult": false,
+   "description": "养生BTV",
+   "manifest": "https://raw.githubusercontent.com/zhuge555/idj-plugins/main/%E5%85%BB%E7%94%9FBTV-com.idj.ext.yangshengbtv-1.0.3.idjplugin",
+   "health": {
+    "status": "alive",
+    "http_status": 200,
+    "latency_ms": 147,
+    "checked_at": "2026-12-28",
+    "fail_streak": 0,
+    "error": null
+   }
+  },
+  {
+   "id": "com.idj.ext.yesheai",
+   "name": "夜社短剧",
+   "version": "1.0.16",
+   "type": "video",
+   "adult": false,
+   "description": "夜社短剧",
+   "manifest": "https://raw.githubusercontent.com/zhuge555/idj-plugins/main/%E5%A4%9C%E7%A4%BE%E7%9F%AD%E5%89%A7-com.idj.ext.yesheai-1.0.16.idjplugin",
+   "health": {
+    "status": "alive",
+    "http_status": 200,
+    "latency_ms": 285,
+    "checked_at": "2026-12-28",
+    "fail_streak": 0,
+    "error": null
+   }
+  },
+  {
+   "id": "com.idj.ext.yinyuejuhe",
+   "name": "音乐聚合",
+   "version": "1.0.3",
+   "type": "video",
+   "adult": false,
+   "description": "音乐聚合",
+   "manifest": "https://raw.githubusercontent.com/zhuge555/idj-plugins/main/%E9%9F%B3%E4%B9%90%E8%81%9A%E5%90%88-com.idj.ext.yinyuejuhe-1.0.3.idjplugin",
+   "health": {
+    "status": "alive",
+    "http_status": 200,
+    "latency_ms": 139,
+    "checked_at": "2026-12-28",
+    "fail_streak": 0,
+    "error": null
+   }
+  },
+  {
+   "id": "com.idj.ext.yiren",
+   "name": "伊人AV",
+   "version": "1.0.12",
+   "type": "video",
+   "adult": false,
+   "description": "伊人AV",
+   "manifest": "https://raw.githubusercontent.com/zhuge555/idj-plugins/main/%E4%BC%8A%E4%BA%BAAV-com.idj.ext.yiren-1.0.12.idjplugin",
+   "health": {
+    "status": "alive",
+    "http_status": 200,
+    "latency_ms": 133,
+    "checked_at": "2026-12-28",
     "fail_streak": 0,
     "error": null
    }
@@ -556,8 +2868,76 @@
    "health": {
     "status": "alive",
     "http_status": 200,
-    "latency_ms": 66,
-    "checked_at": "2026-12-27",
+    "latency_ms": 185,
+    "checked_at": "2026-12-28",
+    "fail_streak": 0,
+    "error": null
+   }
+  },
+  {
+   "id": "com.idj.ext.yssm",
+   "name": "🔊🔞有声骚麦（修复）",
+   "version": "1.0.3",
+   "type": "video",
+   "adult": false,
+   "description": "🔊🔞有声骚麦（修复）",
+   "manifest": "https://raw.githubusercontent.com/zhuge555/idj-plugins/main/%F0%9F%94%8A%F0%9F%94%9E%E6%9C%89%E5%A3%B0%E9%AA%9A%E9%BA%A6%EF%BC%88%E4%BF%AE%E5%A4%8D%EF%BC%89-com.idj.ext.yssm-1.0.3.idjplugin",
+   "health": {
+    "status": "alive",
+    "http_status": 200,
+    "latency_ms": 245,
+    "checked_at": "2026-12-28",
+    "fail_streak": 0,
+    "error": null
+   }
+  },
+  {
+   "id": "com.idj.ext.zhizhuzhibo",
+   "name": "蜘蛛直播",
+   "version": "1.0.8",
+   "type": "video",
+   "adult": false,
+   "description": "蜘蛛直播",
+   "manifest": "https://raw.githubusercontent.com/zhuge555/idj-plugins/main/%E8%9C%98%E8%9B%9B%E7%9B%B4%E6%92%AD-com.idj.ext.zhizhuzhibo-1.0.8.idjplugin",
+   "health": {
+    "status": "alive",
+    "http_status": 200,
+    "latency_ms": 111,
+    "checked_at": "2026-12-28",
+    "fail_streak": 0,
+    "error": null
+   }
+  },
+  {
+   "id": "com.idj.famelack",
+   "name": "Famelack 全球直播",
+   "version": "1.0.3",
+   "type": "video",
+   "adult": false,
+   "description": "Famelack 全球直播（官方公开数据集 famelack-data，频道表实时拉取天天更新）：中国/香港/台湾/日本/韩国+新闻/体育/电影/儿童/纪录/娱乐，搜索、多线路HLS，已过滤仅YouTube嵌入频道，地区受限频道标注需代理。v1.0.3真实窗口内联清单（≤480p、不合成旧/未来分片，香港台同构造手机已证可播），能播排前，未验排后。详情线路名带 v1.0.3 才是新版；播放内核保持自动。RTHK频道标注需香港IP/代理。",
+   "manifest": "https://raw.githubusercontent.com/zhangxiansheng9531/iduanju-plugins/main/src-famelack/manifest.json",
+   "health": {
+    "status": "alive",
+    "http_status": 200,
+    "latency_ms": 125,
+    "checked_at": "2026-12-28",
+    "fail_streak": 0,
+    "error": null
+   }
+  },
+  {
+   "id": "com.idj.getav",
+   "name": "GetAV",
+   "version": "1.0.5",
+   "type": "video",
+   "adult": false,
+   "description": "GetAV",
+   "manifest": "https://raw.githubusercontent.com/zhuge555/idj-plugins/main/GetAV-com.idj.getav-1.0.5.idjplugin",
+   "health": {
+    "status": "alive",
+    "http_status": 200,
+    "latency_ms": 154,
+    "checked_at": "2026-12-28",
     "fail_streak": 0,
     "error": null
    }
@@ -573,8 +2953,8 @@
    "health": {
     "status": "alive",
     "http_status": 200,
-    "latency_ms": 56,
-    "checked_at": "2026-12-27",
+    "latency_ms": 132,
+    "checked_at": "2026-12-28",
     "fail_streak": 0,
     "error": null
    }
@@ -590,8 +2970,8 @@
    "health": {
     "status": "alive",
     "http_status": 200,
-    "latency_ms": 73,
-    "checked_at": "2026-12-27",
+    "latency_ms": 254,
+    "checked_at": "2026-12-28",
     "fail_streak": 0,
     "error": null
    }
@@ -607,8 +2987,8 @@
    "health": {
     "status": "alive",
     "http_status": 200,
-    "latency_ms": 58,
-    "checked_at": "2026-12-27",
+    "latency_ms": 156,
+    "checked_at": "2026-12-28",
     "fail_streak": 0,
     "error": null
    }
@@ -616,16 +2996,33 @@
   {
    "id": "com.idj.juchangtv",
    "name": "剧场TV",
-   "version": "1.0.1",
+   "version": "1.0.2",
    "type": "video",
    "adult": false,
-   "description": "剧场TV 公开站直连（电影/电视剧/综艺/动漫/纪录片/短剧/体育，列表搜索详情每次打开实时拉取、天天更新；只移植直出线路，解析线路不移植。详情线路名带 v1.0.1 才是新版，播放内核保持自动）",
+   "description": "剧场TV 公开站直连（电影/电视剧/综艺/动漫/纪录片/短剧/体育，列表搜索详情每次打开实时拉取、天天更新；只移植直出线路，解析线路不移植。详情线路名带 v1.0.2 才是新版，播放内核保持自动）",
    "manifest": "https://raw.githubusercontent.com/zhangxiansheng9531/iduanju-plugins/main/src-juchangtv/manifest.json",
    "health": {
     "status": "alive",
     "http_status": 200,
-    "latency_ms": 84,
-    "checked_at": "2026-12-27",
+    "latency_ms": 144,
+    "checked_at": "2026-12-28",
+    "fail_streak": 0,
+    "error": null
+   }
+  },
+  {
+   "id": "com.idj.mengying",
+   "name": "梦影资源",
+   "version": "1.0.1",
+   "type": "video",
+   "adult": false,
+   "description": "梦影资源",
+   "manifest": "https://raw.githubusercontent.com/zhuge555/idj-plugins/main/%E6%A2%A6%E5%BD%B1%E8%B5%84%E6%BA%90-com.idj.mengying-1.0.1.idjplugin",
+   "health": {
+    "status": "alive",
+    "http_status": 200,
+    "latency_ms": 122,
+    "checked_at": "2026-12-28",
     "fail_streak": 0,
     "error": null
    }
@@ -633,16 +3030,16 @@
   {
    "id": "com.idj.modu",
    "name": "TV-魔都动漫",
-   "version": "1.0.2",
+   "version": "1.0.4",
    "type": "video",
    "adult": false,
-   "description": "魔都资源（caiji.moduapi.cc 公开采集接口）：今日更新及全部分类，列表实时拉取天天更新，多集选集，搜索。只播公开内容。播放内核保持自动；详情线路名带 v1.0.2 才是新版。",
+   "description": "魔都资源（caiji.moduapi.cc 公开采集接口）：今日更新及全部分类，列表实时拉取天天更新，多集选集，搜索。只播公开内容。播放内核保持自动；详情线路名带 v1.0.4 才是新版。",
    "manifest": "https://raw.githubusercontent.com/zhangxiansheng9531/iduanju-plugins/main/src-modu/manifest.json",
    "health": {
     "status": "alive",
     "http_status": 200,
-    "latency_ms": 60,
-    "checked_at": "2026-12-27",
+    "latency_ms": 163,
+    "checked_at": "2026-12-28",
     "fail_streak": 0,
     "error": null
    }
@@ -658,8 +3055,8 @@
    "health": {
     "status": "alive",
     "http_status": 200,
-    "latency_ms": 59,
-    "checked_at": "2026-12-27",
+    "latency_ms": 148,
+    "checked_at": "2026-12-28",
     "fail_streak": 0,
     "error": null
    }
@@ -675,8 +3072,25 @@
    "health": {
     "status": "alive",
     "http_status": 200,
-    "latency_ms": 73,
-    "checked_at": "2026-12-27",
+    "latency_ms": 135,
+    "checked_at": "2026-12-28",
+    "fail_streak": 0,
+    "error": null
+   }
+  },
+  {
+   "id": "com.idj.nbyy",
+   "name": "泥巴影院",
+   "version": "1.0.0",
+   "type": "video",
+   "adult": false,
+   "description": "泥巴影院（www.nbyy.cc 公开站）：首页推荐/电影/电视剧/综艺/动漫、搜索、选集多线 HLS 自动择优，列表实时拉取天天更新。详情线路名带 v1.0.0 才是新版；播放内核保持自动。",
+   "manifest": "https://raw.githubusercontent.com/zhangxiansheng9531/iduanju-plugins/main/src-nbyy/manifest.json",
+   "health": {
+    "status": "alive",
+    "http_status": 200,
+    "latency_ms": 114,
+    "checked_at": "2026-12-28",
     "fail_streak": 0,
     "error": null
    }
@@ -684,16 +3098,16 @@
   {
    "id": "com.idj.netflixgc",
    "name": "奈飞工厂",
-   "version": "1.0.2",
+   "version": "1.0.3",
    "type": "video",
    "adult": false,
-   "description": "奈飞工厂（netflixgc.tv 公开站）：电影/连续剧/漫剧/综艺/纪录片，列表实时拉取天天更新，多线路选集，搜索。只播公开内容。播放内核保持自动；详情线路名带 v1.0.2 才是新版。",
+   "description": "奈飞工厂（netflixgc.tv 公开站）：电影/连续剧/漫剧/综艺/纪录片，列表实时拉取天天更新，多线路选集，搜索。只播公开内容。播放内核保持自动；详情线路名带 v1.0.3 才是新版。",
    "manifest": "https://raw.githubusercontent.com/zhangxiansheng9531/iduanju-plugins/main/src-netflixgc/manifest.json",
    "health": {
     "status": "alive",
     "http_status": 200,
-    "latency_ms": 69,
-    "checked_at": "2026-12-27",
+    "latency_ms": 150,
+    "checked_at": "2026-12-28",
     "fail_streak": 0,
     "error": null
    }
@@ -709,8 +3123,25 @@
    "health": {
     "status": "alive",
     "http_status": 200,
-    "latency_ms": 59,
-    "checked_at": "2026-12-27",
+    "latency_ms": 150,
+    "checked_at": "2026-12-28",
+    "fail_streak": 0,
+    "error": null
+   }
+  },
+  {
+   "id": "com.idj.niuniu",
+   "name": "牛牛视频",
+   "version": "1.0.10",
+   "type": "video",
+   "adult": false,
+   "description": "牛牛视频",
+   "manifest": "https://raw.githubusercontent.com/zhuge555/idj-plugins/main/%E7%89%9B%E7%89%9B%E8%A7%86%E9%A2%91-com.idj.niuniu-1.0.10.idjplugin",
+   "health": {
+    "status": "alive",
+    "http_status": 200,
+    "latency_ms": 121,
+    "checked_at": "2026-12-28",
     "fail_streak": 0,
     "error": null
    }
@@ -718,16 +3149,33 @@
   {
    "id": "com.idj.pandflix",
    "name": "PandFlix",
-   "version": "1.0.2",
+   "version": "1.0.3",
    "type": "video",
    "adult": false,
-   "description": "PandFlix（pandflix.com 公开采集接口）：今日更新/电影/电视剧/综艺/动漫/短剧，列表实时拉取天天更新，多线路选集（集数最全优先），搜索。只播公开内容。播放内核保持自动；详情线路名带 v1.0.2 才是新版。",
+   "description": "PandFlix（pandflix.com 公开采集接口）：今日更新/电影/电视剧/综艺/动漫/短剧，列表实时拉取天天更新，多线路选集（集数最全优先），搜索。只播公开内容。播放内核保持自动；详情线路名带 v1.0.3 才是新版。",
    "manifest": "https://raw.githubusercontent.com/zhangxiansheng9531/iduanju-plugins/main/src-pandflix/manifest.json",
    "health": {
     "status": "alive",
     "http_status": 200,
-    "latency_ms": 64,
-    "checked_at": "2026-12-27",
+    "latency_ms": 127,
+    "checked_at": "2026-12-28",
+    "fail_streak": 0,
+    "error": null
+   }
+  },
+  {
+   "id": "com.idj.pianku",
+   "name": "片库",
+   "version": "1.0.0",
+   "type": "video",
+   "adult": false,
+   "description": "片库（4k01.pianku.online 公开站）：精选推荐/电影/剧集/动漫/综艺、搜索、多线路选集 HLS，列表实时拉取天天更新。备用线路直连 HLS，腾讯/奇异/优酷/B站为官方站页面链接无公开直链。详情线路名带 v1.0.0 才是新版；播放内核保持自动。",
+   "manifest": "https://raw.githubusercontent.com/zhangxiansheng9531/iduanju-plugins/main/src-pianku/manifest.json",
+   "health": {
+    "status": "alive",
+    "http_status": 200,
+    "latency_ms": 126,
+    "checked_at": "2026-12-28",
     "fail_streak": 0,
     "error": null
    }
@@ -735,16 +3183,33 @@
   {
    "id": "com.idj.pianyes",
    "name": "好片大全",
-   "version": "1.0.2",
+   "version": "1.0.3",
    "type": "video",
    "adult": false,
-   "description": "好片大全（pianyes.com 公开站）：今日更新/排行榜/电影/电视剧/动漫/综艺/短剧，列表实时拉取天天更新，多线路选集；站内搜索需验证码，插件内可能搜不到。只播公开内容。播放内核保持自动；详情线路名带 v1.0.2 才是新版。",
+   "description": "好片大全（pianyes.com 公开站）：今日更新/排行榜/电影/电视剧/动漫/综艺/短剧，列表实时拉取天天更新，多线路选集；站内搜索需验证码，插件内可能搜不到。只播公开内容。播放内核保持自动；详情线路名带 v1.0.3 才是新版。",
    "manifest": "https://raw.githubusercontent.com/zhangxiansheng9531/iduanju-plugins/main/src-pianyes/manifest.json",
    "health": {
     "status": "alive",
     "http_status": 200,
-    "latency_ms": 59,
-    "checked_at": "2026-12-27",
+    "latency_ms": 172,
+    "checked_at": "2026-12-28",
+    "fail_streak": 0,
+    "error": null
+   }
+  },
+  {
+   "id": "com.idj.rthk",
+   "name": "香港免費電視直播",
+   "version": "1.0.2",
+   "type": "video",
+   "adult": false,
+   "description": "香港免費電視直播（港台電視31-35，RTHK官方公开HLS免登录）：31-35全部限香港IP，标注需香港IP/代理（akamaized非香港出口403，手机实测-1011）。v1.0.2诊断四线：真实窗口内联直连/中继分片、直连子清单、直连master。详情线路名带 v1.0.2 才是新版；播放内核保持自动。",
+   "manifest": "https://raw.githubusercontent.com/zhangxiansheng9531/iduanju-plugins/main/src-rthk/manifest.json",
+   "health": {
+    "status": "alive",
+    "http_status": 200,
+    "latency_ms": 132,
+    "checked_at": "2026-12-28",
     "fail_streak": 0,
     "error": null
    }
@@ -752,16 +3217,16 @@
   {
    "id": "com.idj.sevenitv",
    "name": "飘花播播 7itv",
-   "version": "1.0.2",
+   "version": "1.0.3",
    "type": "video",
    "adult": false,
-   "description": "飘花播播（7itv.com 公开站）：今日更新/电影/剧集/综艺/动漫/短剧，列表实时拉取天天更新，多线路选集，搜索。只播公开内容。播放内核保持自动；详情线路名带 v1.0.2 才是新版。",
+   "description": "飘花播播（7itv.com 公开站）：今日更新/电影/剧集/综艺/动漫/短剧，列表实时拉取天天更新，多线路选集，搜索。只播公开内容。播放内核保持自动；详情线路名带 v1.0.3 才是新版。",
    "manifest": "https://raw.githubusercontent.com/zhangxiansheng9531/iduanju-plugins/main/src-sevenitv/manifest.json",
    "health": {
     "status": "alive",
     "http_status": 200,
-    "latency_ms": 59,
-    "checked_at": "2026-12-27",
+    "latency_ms": 189,
+    "checked_at": "2026-12-28",
     "fail_streak": 0,
     "error": null
    }
@@ -777,8 +3242,76 @@
    "health": {
     "status": "alive",
     "http_status": 200,
-    "latency_ms": 57,
-    "checked_at": "2026-12-27",
+    "latency_ms": 127,
+    "checked_at": "2026-12-28",
+    "fail_streak": 0,
+    "error": null
+   }
+  },
+  {
+   "id": "com.idj.tang98",
+   "name": "98堂",
+   "version": "1.0.11",
+   "type": "video",
+   "adult": false,
+   "description": "98堂",
+   "manifest": "https://raw.githubusercontent.com/zhuge555/idj-plugins/main/98%E5%A0%82-com.idj.tang98-1.0.11.idjplugin",
+   "health": {
+    "status": "alive",
+    "http_status": 200,
+    "latency_ms": 127,
+    "checked_at": "2026-12-28",
+    "fail_streak": 0,
+    "error": null
+   }
+  },
+  {
+   "id": "com.idj.tangyuandj",
+   "name": "汤圆短剧",
+   "version": "1.0.0",
+   "type": "video",
+   "adult": false,
+   "description": "汤圆短剧",
+   "manifest": "https://raw.githubusercontent.com/zhuge555/idj-plugins/main/%E6%B1%A4%E5%9C%86%E7%9F%AD%E5%89%A7-com.idj.tangyuandj-1.0.0.idjplugin",
+   "health": {
+    "status": "alive",
+    "http_status": 200,
+    "latency_ms": 124,
+    "checked_at": "2026-12-28",
+    "fail_streak": 0,
+    "error": null
+   }
+  },
+  {
+   "id": "com.idj.xmorex",
+   "name": "XMoreX",
+   "version": "1.0.11",
+   "type": "video",
+   "adult": false,
+   "description": "XMoreX",
+   "manifest": "https://raw.githubusercontent.com/zhuge555/idj-plugins/main/XMoreX-com.idj.xmorex-1.0.11.idjplugin",
+   "health": {
+    "status": "alive",
+    "http_status": 200,
+    "latency_ms": 147,
+    "checked_at": "2026-12-28",
+    "fail_streak": 0,
+    "error": null
+   }
+  },
+  {
+   "id": "com.idj.xszav",
+   "name": "XSZAV",
+   "version": "1.0.1",
+   "type": "video",
+   "adult": false,
+   "description": "XSZAV",
+   "manifest": "https://raw.githubusercontent.com/zhuge555/idj-plugins/main/XSZAV-com.idj.xszav-1.0.1.idjplugin",
+   "health": {
+    "status": "alive",
+    "http_status": 200,
+    "latency_ms": 254,
+    "checked_at": "2026-12-28",
     "fail_streak": 0,
     "error": null
    }
@@ -786,16 +3319,16 @@
   {
    "id": "com.idj.yinhuadm",
    "name": "樱花动漫",
-   "version": "1.0.2",
+   "version": "1.0.3",
    "type": "video",
    "adult": false,
-   "description": "樱花动漫（yinhuadm.xyz 公开采集接口）：今日更新/国产/日本/欧美动漫，列表实时拉取天天更新，多线路选集，搜索。只播公开内容。播放内核保持自动；详情线路名带 v1.0.2 才是新版。",
+   "description": "樱花动漫（yinhuadm.xyz 公开采集接口）：今日更新/国产/日本/欧美动漫，列表实时拉取天天更新，多线路选集，搜索。只播公开内容。播放内核保持自动；详情线路名带 v1.0.3 才是新版。",
    "manifest": "https://raw.githubusercontent.com/zhangxiansheng9531/iduanju-plugins/main/src-yinhuadm/manifest.json",
    "health": {
     "status": "alive",
     "http_status": 200,
-    "latency_ms": 58,
-    "checked_at": "2026-12-27",
+    "latency_ms": 128,
+    "checked_at": "2026-12-28",
     "fail_streak": 0,
     "error": null
    }
@@ -811,8 +3344,8 @@
    "health": {
     "status": "alive",
     "http_status": 200,
-    "latency_ms": 57,
-    "checked_at": "2026-12-27",
+    "latency_ms": 130,
+    "checked_at": "2026-12-28",
     "fail_streak": 0,
     "error": null
    }
@@ -828,8 +3361,161 @@
    "health": {
     "status": "alive",
     "http_status": 200,
-    "latency_ms": 56,
-    "checked_at": "2026-12-27",
+    "latency_ms": 301,
+    "checked_at": "2026-12-28",
+    "fail_streak": 0,
+    "error": null
+   }
+  },
+  {
+   "id": "com.iduanju.hp.popkontv-shortvideo",
+   "name": "韩国Pop",
+   "version": "1.0.11",
+   "type": "video",
+   "adult": false,
+   "description": "韩国Pop",
+   "manifest": "https://raw.githubusercontent.com/zhuge555/idj-plugins/main/%E9%9F%A9%E5%9B%BDPop-com.iduanju.hp.popkontv-shortvideo-1.0.11.idjplugin",
+   "health": {
+    "status": "alive",
+    "http_status": 200,
+    "latency_ms": 153,
+    "checked_at": "2026-12-28",
+    "fail_streak": 0,
+    "error": null
+   }
+  },
+  {
+   "id": "com.iduanju.hp.rouvideo",
+   "name": "肉视频",
+   "version": "1.0.12",
+   "type": "video",
+   "adult": false,
+   "description": "肉视频",
+   "manifest": "https://raw.githubusercontent.com/zhuge555/idj-plugins/main/%E8%82%89%E8%A7%86%E9%A2%91-com.iduanju.hp.rouvideo-1.0.12.idjplugin",
+   "health": {
+    "status": "alive",
+    "http_status": 200,
+    "latency_ms": 127,
+    "checked_at": "2026-12-28",
+    "fail_streak": 0,
+    "error": null
+   }
+  },
+  {
+   "id": "com.iduanju.hp.rouvideo-drama",
+   "name": "肉短剧",
+   "version": "1.0.13",
+   "type": "video",
+   "adult": false,
+   "description": "肉短剧",
+   "manifest": "https://raw.githubusercontent.com/zhuge555/idj-plugins/main/%E8%82%89%E7%9F%AD%E5%89%A7-com.iduanju.hp.rouvideo-drama-1.0.13.idjplugin",
+   "health": {
+    "status": "alive",
+    "http_status": 200,
+    "latency_ms": 125,
+    "checked_at": "2026-12-28",
+    "fail_streak": 0,
+    "error": null
+   }
+  },
+  {
+   "id": "com.iduanju.music.catalog",
+   "name": "全平台音乐目录（洛雪伴侣）",
+   "version": "1.0.16",
+   "type": "video",
+   "adult": false,
+   "description": "全平台音乐目录（洛雪伴侣）",
+   "manifest": "https://raw.githubusercontent.com/zhuge555/idj-plugins/main/%E5%85%A8%E5%B9%B3%E5%8F%B0%E9%9F%B3%E4%B9%90%E7%9B%AE%E5%BD%95%EF%BC%88%E6%B4%9B%E9%9B%AA%E4%BC%B4%E4%BE%A3%EF%BC%89-com.iduanju.music.catalog-1.0.16.idjplugin",
+   "health": {
+    "status": "alive",
+    "http_status": 200,
+    "latency_ms": 269,
+    "checked_at": "2026-12-28",
+    "fail_streak": 0,
+    "error": null
+   }
+  },
+  {
+   "id": "com.iduanju.music.kugou",
+   "name": "酷狗音乐",
+   "version": "1.0.16",
+   "type": "video",
+   "adult": false,
+   "description": "酷狗音乐",
+   "manifest": "https://raw.githubusercontent.com/zhuge555/idj-plugins/main/%E9%85%B7%E7%8B%97%E9%9F%B3%E4%B9%90-com.iduanju.music.kugou-1.0.16.idjplugin",
+   "health": {
+    "status": "alive",
+    "http_status": 200,
+    "latency_ms": 101,
+    "checked_at": "2026-12-28",
+    "fail_streak": 0,
+    "error": null
+   }
+  },
+  {
+   "id": "com.iduanju.music.netease",
+   "name": "网易云音乐",
+   "version": "1.0.16",
+   "type": "video",
+   "adult": false,
+   "description": "网易云音乐",
+   "manifest": "https://raw.githubusercontent.com/zhuge555/idj-plugins/main/%E7%BD%91%E6%98%93%E4%BA%91%E9%9F%B3%E4%B9%90-com.iduanju.music.netease-1.0.16.idjplugin",
+   "health": {
+    "status": "alive",
+    "http_status": 200,
+    "latency_ms": 133,
+    "checked_at": "2026-12-28",
+    "fail_streak": 0,
+    "error": null
+   }
+  },
+  {
+   "id": "com.iduanju.music.qishui",
+   "name": "汽水音乐",
+   "version": "1.0.17",
+   "type": "video",
+   "adult": false,
+   "description": "汽水音乐",
+   "manifest": "https://raw.githubusercontent.com/zhuge555/idj-plugins/main/%E6%B1%BD%E6%B0%B4%E9%9F%B3%E4%B9%90-com.iduanju.music.qishui-1.0.17.idjplugin",
+   "health": {
+    "status": "alive",
+    "http_status": 200,
+    "latency_ms": 116,
+    "checked_at": "2026-12-28",
+    "fail_streak": 0,
+    "error": null
+   }
+  },
+  {
+   "id": "com.iduanju.music.qq",
+   "name": "QQ 音乐",
+   "version": "1.0.17",
+   "type": "video",
+   "adult": false,
+   "description": "QQ 音乐",
+   "manifest": "https://raw.githubusercontent.com/zhuge555/idj-plugins/main/QQ%20%E9%9F%B3%E4%B9%90-com.iduanju.music.qq-1.0.17.idjplugin",
+   "health": {
+    "status": "alive",
+    "http_status": 200,
+    "latency_ms": 111,
+    "checked_at": "2026-12-28",
+    "fail_streak": 0,
+    "error": null
+   }
+  },
+  {
+   "id": "com.iduanju.novel.fanqie",
+   "name": "番茄小说",
+   "version": "1.0.16",
+   "type": "video",
+   "adult": false,
+   "description": "番茄小说",
+   "manifest": "https://raw.githubusercontent.com/zhuge555/idj-plugins/main/%E7%95%AA%E8%8C%84%E5%B0%8F%E8%AF%B4-com.iduanju.novel.fanqie-1.0.16.idjplugin",
+   "health": {
+    "status": "alive",
+    "http_status": 200,
+    "latency_ms": 167,
+    "checked_at": "2026-12-28",
     "fail_streak": 0,
     "error": null
    }
@@ -845,8 +3531,8 @@
    "health": {
     "status": "alive",
     "http_status": 200,
-    "latency_ms": 66,
-    "checked_at": "2026-12-27",
+    "latency_ms": 163,
+    "checked_at": "2026-12-28",
     "fail_streak": 0,
     "error": null
    }
@@ -862,8 +3548,8 @@
    "health": {
     "status": "alive",
     "http_status": 200,
-    "latency_ms": 65,
-    "checked_at": "2026-12-27",
+    "latency_ms": 140,
+    "checked_at": "2026-12-28",
     "fail_streak": 0,
     "error": null
    }
@@ -879,8 +3565,8 @@
    "health": {
     "status": "alive",
     "http_status": 200,
-    "latency_ms": 59,
-    "checked_at": "2026-12-27",
+    "latency_ms": 140,
+    "checked_at": "2026-12-28",
     "fail_streak": 0,
     "error": null
    }
@@ -896,8 +3582,59 @@
    "health": {
     "status": "alive",
     "http_status": 200,
-    "latency_ms": 67,
-    "checked_at": "2026-12-27",
+    "latency_ms": 140,
+    "checked_at": "2026-12-28",
+    "fail_streak": 0,
+    "error": null
+   }
+  },
+  {
+   "id": "com.shaohuo.mangguo",
+   "name": "芒果短剧",
+   "version": "2.3.3",
+   "type": "video",
+   "adult": false,
+   "description": "芒果短剧",
+   "manifest": "https://raw.githubusercontent.com/zhuge555/idj-plugins/main/%E8%8A%92%E6%9E%9C%E7%9F%AD%E5%89%A7-com.shaohuo.mangguo-2.3.3.idjplugin",
+   "health": {
+    "status": "alive",
+    "http_status": 200,
+    "latency_ms": 123,
+    "checked_at": "2026-12-28",
+    "fail_streak": 0,
+    "error": null
+   }
+  },
+  {
+   "id": "com.zaka.qqmanju",
+   "name": "火龙漫剧",
+   "version": "1.0.16",
+   "type": "video",
+   "adult": false,
+   "description": "火龙漫剧",
+   "manifest": "https://raw.githubusercontent.com/zhuge555/idj-plugins/main/%E7%81%AB%E9%BE%99%E6%BC%AB%E5%89%A7-com.zaka.qqmanju-1.0.16.idjplugin",
+   "health": {
+    "status": "alive",
+    "http_status": 200,
+    "latency_ms": 142,
+    "checked_at": "2026-12-28",
+    "fail_streak": 0,
+    "error": null
+   }
+  },
+  {
+   "id": "local.minis.idj.banshanren.preview",
+   "name": "搬山人小说",
+   "version": "1.0.5",
+   "type": "video",
+   "adult": false,
+   "description": "搬山人小说",
+   "manifest": "https://raw.githubusercontent.com/zhuge555/idj-plugins/main/%E6%90%AC%E5%B1%B1%E4%BA%BA%E5%B0%8F%E8%AF%B4-local.minis.idj.banshanren.preview-1.0.5.idjplugin",
+   "health": {
+    "status": "alive",
+    "http_status": 200,
+    "latency_ms": 134,
+    "checked_at": "2026-12-28",
     "fail_streak": 0,
     "error": null
    }
@@ -913,8 +3650,8 @@
    "health": {
     "status": "alive",
     "http_status": 200,
-    "latency_ms": 82,
-    "checked_at": "2026-12-27",
+    "latency_ms": 118,
+    "checked_at": "2026-12-28",
     "fail_streak": 0,
     "error": null
    }
