@@ -12,8 +12,8 @@
    "health": {
     "status": "alive",
     "http_status": 200,
-    "latency_ms": 72,
-    "checked_at": "2026-12-29",
+    "latency_ms": 336,
+    "checked_at": "2026-12-30",
     "fail_streak": 0,
     "error": null
    }
@@ -29,8 +29,8 @@
    "health": {
     "status": "alive",
     "http_status": 200,
-    "latency_ms": 72,
-    "checked_at": "2026-12-29",
+    "latency_ms": 358,
+    "checked_at": "2026-12-30",
     "fail_streak": 0,
     "error": null
    }
@@ -46,8 +46,8 @@
    "health": {
     "status": "alive",
     "http_status": 200,
-    "latency_ms": 83,
-    "checked_at": "2026-12-29",
+    "latency_ms": 343,
+    "checked_at": "2026-12-30",
     "fail_streak": 0,
     "error": null
    }
@@ -63,8 +63,8 @@
    "health": {
     "status": "alive",
     "http_status": 200,
-    "latency_ms": 51,
-    "checked_at": "2026-12-29",
+    "latency_ms": 397,
+    "checked_at": "2026-12-30",
     "fail_streak": 0,
     "error": null
    }
@@ -80,8 +80,8 @@
    "health": {
     "status": "alive",
     "http_status": 200,
-    "latency_ms": 90,
-    "checked_at": "2026-12-29",
+    "latency_ms": 750,
+    "checked_at": "2026-12-30",
     "fail_streak": 0,
     "error": null
    }
@@ -97,8 +97,8 @@
    "health": {
     "status": "alive",
     "http_status": 200,
-    "latency_ms": 96,
-    "checked_at": "2026-12-29",
+    "latency_ms": 315,
+    "checked_at": "2026-12-30",
     "fail_streak": 0,
     "error": null
    }
@@ -114,8 +114,8 @@
    "health": {
     "status": "alive",
     "http_status": 200,
-    "latency_ms": 96,
-    "checked_at": "2026-12-29",
+    "latency_ms": 346,
+    "checked_at": "2026-12-30",
     "fail_streak": 0,
     "error": null
    }
@@ -131,8 +131,8 @@
    "health": {
     "status": "alive",
     "http_status": 200,
-    "latency_ms": 88,
-    "checked_at": "2026-12-29",
+    "latency_ms": 479,
+    "checked_at": "2026-12-30",
     "fail_streak": 0,
     "error": null
    }
@@ -148,8 +148,8 @@
    "health": {
     "status": "alive",
     "http_status": 200,
-    "latency_ms": 148,
-    "checked_at": "2026-12-29",
+    "latency_ms": 118,
+    "checked_at": "2026-12-30",
     "fail_streak": 0,
     "error": null
    }
@@ -157,7 +157,7 @@
   {
    "id": "com.aeete.auete",
    "name": "Auete影视",
-   "version": "1.0.1",
+   "version": "1.0.2",
    "type": "video",
    "adult": false,
    "description": "Auete影视：高清精品影视，电影/电视剧/综艺/动漫/其他/AI影视照网站原始分类，多线路 m3u8 直链播放，多域名自动切换（站内搜索需验证码，插件内不可用）",
@@ -165,8 +165,8 @@
    "health": {
     "status": "alive",
     "http_status": 200,
-    "latency_ms": 70,
-    "checked_at": "2026-12-29",
+    "latency_ms": 152,
+    "checked_at": "2026-12-30",
     "fail_streak": 0,
     "error": null
    }
@@ -182,8 +182,8 @@
    "health": {
     "status": "alive",
     "http_status": 200,
-    "latency_ms": 80,
-    "checked_at": "2026-12-29",
+    "latency_ms": 166,
+    "checked_at": "2026-12-30",
     "fail_streak": 0,
     "error": null
    }
@@ -199,8 +199,8 @@
    "health": {
     "status": "alive",
     "http_status": 200,
-    "latency_ms": 75,
-    "checked_at": "2026-12-29",
+    "latency_ms": 161,
+    "checked_at": "2026-12-30",
     "fail_streak": 0,
     "error": null
    }
@@ -216,8 +216,8 @@
    "health": {
     "status": "alive",
     "http_status": 200,
-    "latency_ms": 72,
-    "checked_at": "2026-12-29",
+    "latency_ms": 323,
+    "checked_at": "2026-12-30",
     "fail_streak": 0,
     "error": null
    }
@@ -233,8 +233,8 @@
    "health": {
     "status": "alive",
     "http_status": 200,
-    "latency_ms": 71,
-    "checked_at": "2026-12-29",
+    "latency_ms": 140,
+    "checked_at": "2026-12-30",
     "fail_streak": 0,
     "error": null
    }
@@ -250,8 +250,8 @@
    "health": {
     "status": "alive",
     "http_status": 200,
-    "latency_ms": 65,
-    "checked_at": "2026-12-29",
+    "latency_ms": 141,
+    "checked_at": "2026-12-30",
     "fail_streak": 0,
     "error": null
    }
@@ -267,8 +267,8 @@
    "health": {
     "status": "alive",
     "http_status": 200,
-    "latency_ms": 66,
-    "checked_at": "2026-12-29",
+    "latency_ms": 171,
+    "checked_at": "2026-12-30",
     "fail_streak": 0,
     "error": null
    }
@@ -284,8 +284,25 @@
    "health": {
     "status": "alive",
     "http_status": 200,
-    "latency_ms": 84,
-    "checked_at": "2026-12-29",
+    "latency_ms": 153,
+    "checked_at": "2026-12-30",
+    "fail_streak": 0,
+    "error": null
+   }
+  },
+  {
+   "id": "com.idj.archive",
+   "name": "公版影院·Archive",
+   "version": "1.0.0",
+   "type": "video",
+   "adult": false,
+   "description": "公版影院·Archive（archive.org 公开接口）：公版长片/Prelinger档案/默片经典/经典动画/经典电视、英文片名搜索、MP4 直链播放，列表实时拉取天天更新，无需登录。详情线路名带 v1.0.0 才是新版；播放内核保持自动。",
+   "manifest": "https://raw.githubusercontent.com/zhangxiansheng9531/iduanju-plugins/main/src-archive/manifest.json",
+   "health": {
+    "status": "alive",
+    "http_status": 200,
+    "latency_ms": 337,
+    "checked_at": "2026-12-30",
     "fail_streak": 0,
     "error": null
    }
@@ -301,8 +318,8 @@
    "health": {
     "status": "alive",
     "http_status": 200,
-    "latency_ms": 88,
-    "checked_at": "2026-12-29",
+    "latency_ms": 329,
+    "checked_at": "2026-12-30",
     "fail_streak": 0,
     "error": null
    }
@@ -318,8 +335,8 @@
    "health": {
     "status": "alive",
     "http_status": 200,
-    "latency_ms": 74,
-    "checked_at": "2026-12-29",
+    "latency_ms": 470,
+    "checked_at": "2026-12-30",
     "fail_streak": 0,
     "error": null
    }
@@ -335,8 +352,8 @@
    "health": {
     "status": "alive",
     "http_status": 200,
-    "latency_ms": 76,
-    "checked_at": "2026-12-29",
+    "latency_ms": 188,
+    "checked_at": "2026-12-30",
     "fail_streak": 0,
     "error": null
    }
@@ -352,8 +369,8 @@
    "health": {
     "status": "alive",
     "http_status": 200,
-    "latency_ms": 83,
-    "checked_at": "2026-12-29",
+    "latency_ms": 327,
+    "checked_at": "2026-12-30",
     "fail_streak": 0,
     "error": null
    }
@@ -369,8 +386,8 @@
    "health": {
     "status": "alive",
     "http_status": 200,
-    "latency_ms": 66,
-    "checked_at": "2026-12-29",
+    "latency_ms": 390,
+    "checked_at": "2026-12-30",
     "fail_streak": 0,
     "error": null
    }
@@ -386,8 +403,8 @@
    "health": {
     "status": "alive",
     "http_status": 200,
-    "latency_ms": 73,
-    "checked_at": "2026-12-29",
+    "latency_ms": 378,
+    "checked_at": "2026-12-30",
     "fail_streak": 0,
     "error": null
    }
@@ -403,8 +420,8 @@
    "health": {
     "status": "alive",
     "http_status": 200,
-    "latency_ms": 65,
-    "checked_at": "2026-12-29",
+    "latency_ms": 222,
+    "checked_at": "2026-12-30",
     "fail_streak": 0,
     "error": null
    }
@@ -420,8 +437,8 @@
    "health": {
     "status": "alive",
     "http_status": 200,
-    "latency_ms": 63,
-    "checked_at": "2026-12-29",
+    "latency_ms": 443,
+    "checked_at": "2026-12-30",
     "fail_streak": 0,
     "error": null
    }
@@ -437,8 +454,8 @@
    "health": {
     "status": "alive",
     "http_status": 200,
-    "latency_ms": 62,
-    "checked_at": "2026-12-29",
+    "latency_ms": 286,
+    "checked_at": "2026-12-30",
     "fail_streak": 0,
     "error": null
    }
@@ -454,8 +471,8 @@
    "health": {
     "status": "alive",
     "http_status": 200,
-    "latency_ms": 61,
-    "checked_at": "2026-12-29",
+    "latency_ms": 139,
+    "checked_at": "2026-12-30",
     "fail_streak": 0,
     "error": null
    }
@@ -471,8 +488,8 @@
    "health": {
     "status": "alive",
     "http_status": 200,
-    "latency_ms": 63,
-    "checked_at": "2026-12-29",
+    "latency_ms": 144,
+    "checked_at": "2026-12-30",
     "fail_streak": 0,
     "error": null
    }
@@ -488,8 +505,8 @@
    "health": {
     "status": "alive",
     "http_status": 200,
-    "latency_ms": 65,
-    "checked_at": "2026-12-29",
+    "latency_ms": 148,
+    "checked_at": "2026-12-30",
     "fail_streak": 0,
     "error": null
    }
@@ -505,8 +522,8 @@
    "health": {
     "status": "alive",
     "http_status": 200,
-    "latency_ms": 59,
-    "checked_at": "2026-12-29",
+    "latency_ms": 344,
+    "checked_at": "2026-12-30",
     "fail_streak": 0,
     "error": null
    }
@@ -522,8 +539,8 @@
    "health": {
     "status": "alive",
     "http_status": 200,
-    "latency_ms": 80,
-    "checked_at": "2026-12-29",
+    "latency_ms": 140,
+    "checked_at": "2026-12-30",
     "fail_streak": 0,
     "error": null
    }
@@ -539,8 +556,8 @@
    "health": {
     "status": "alive",
     "http_status": 200,
-    "latency_ms": 65,
-    "checked_at": "2026-12-29",
+    "latency_ms": 129,
+    "checked_at": "2026-12-30",
     "fail_streak": 0,
     "error": null
    }
@@ -556,8 +573,8 @@
    "health": {
     "status": "alive",
     "http_status": 200,
-    "latency_ms": 77,
-    "checked_at": "2026-12-29",
+    "latency_ms": 168,
+    "checked_at": "2026-12-30",
     "fail_streak": 0,
     "error": null
    }
@@ -573,8 +590,8 @@
    "health": {
     "status": "alive",
     "http_status": 200,
-    "latency_ms": 80,
-    "checked_at": "2026-12-29",
+    "latency_ms": 218,
+    "checked_at": "2026-12-30",
     "fail_streak": 0,
     "error": null
    }
@@ -590,8 +607,8 @@
    "health": {
     "status": "alive",
     "http_status": 200,
-    "latency_ms": 83,
-    "checked_at": "2026-12-29",
+    "latency_ms": 116,
+    "checked_at": "2026-12-30",
     "fail_streak": 0,
     "error": null
    }
@@ -607,8 +624,8 @@
    "health": {
     "status": "alive",
     "http_status": 200,
-    "latency_ms": 64,
-    "checked_at": "2026-12-29",
+    "latency_ms": 151,
+    "checked_at": "2026-12-30",
     "fail_streak": 0,
     "error": null
    }
@@ -624,8 +641,8 @@
    "health": {
     "status": "alive",
     "http_status": 200,
-    "latency_ms": 58,
-    "checked_at": "2026-12-29",
+    "latency_ms": 334,
+    "checked_at": "2026-12-30",
     "fail_streak": 0,
     "error": null
    }
@@ -641,8 +658,8 @@
    "health": {
     "status": "alive",
     "http_status": 200,
-    "latency_ms": 72,
-    "checked_at": "2026-12-29",
+    "latency_ms": 145,
+    "checked_at": "2026-12-30",
     "fail_streak": 0,
     "error": null
    }
@@ -658,8 +675,8 @@
    "health": {
     "status": "alive",
     "http_status": 200,
-    "latency_ms": 40,
-    "checked_at": "2026-12-29",
+    "latency_ms": 124,
+    "checked_at": "2026-12-30",
     "fail_streak": 0,
     "error": null
    }
@@ -675,8 +692,8 @@
    "health": {
     "status": "alive",
     "http_status": 200,
-    "latency_ms": 77,
-    "checked_at": "2026-12-29",
+    "latency_ms": 732,
+    "checked_at": "2026-12-30",
     "fail_streak": 0,
     "error": null
    }
@@ -692,8 +709,8 @@
    "health": {
     "status": "alive",
     "http_status": 200,
-    "latency_ms": 57,
-    "checked_at": "2026-12-29",
+    "latency_ms": 147,
+    "checked_at": "2026-12-30",
     "fail_streak": 0,
     "error": null
    }
@@ -709,8 +726,8 @@
    "health": {
     "status": "alive",
     "http_status": 200,
-    "latency_ms": 81,
-    "checked_at": "2026-12-29",
+    "latency_ms": 141,
+    "checked_at": "2026-12-30",
     "fail_streak": 0,
     "error": null
    }
@@ -726,8 +743,8 @@
    "health": {
     "status": "alive",
     "http_status": 200,
-    "latency_ms": 59,
-    "checked_at": "2026-12-29",
+    "latency_ms": 145,
+    "checked_at": "2026-12-30",
     "fail_streak": 0,
     "error": null
    }
@@ -743,8 +760,8 @@
    "health": {
     "status": "alive",
     "http_status": 200,
-    "latency_ms": 60,
-    "checked_at": "2026-12-29",
+    "latency_ms": 145,
+    "checked_at": "2026-12-30",
     "fail_streak": 0,
     "error": null
    }
@@ -752,7 +769,7 @@
   {
    "id": "com.idj.bundled.kafeizhibo",
    "name": "咖啡体育",
-   "version": "1.0.18",
+   "version": "1.0.19",
    "type": "video",
    "adult": false,
    "description": "体育赛事直播+录像回放（足球/篮球/NBA），直播与录像都是一条信号一条线路（原声在前），录像含 NBA 分类；修复录像线路取流 403（分片地址不带 Referer）",
@@ -760,8 +777,8 @@
    "health": {
     "status": "alive",
     "http_status": 200,
-    "latency_ms": 74,
-    "checked_at": "2026-12-29",
+    "latency_ms": 141,
+    "checked_at": "2026-12-30",
     "fail_streak": 0,
     "error": null
    }
@@ -777,8 +794,8 @@
    "health": {
     "status": "alive",
     "http_status": 200,
-    "latency_ms": 71,
-    "checked_at": "2026-12-29",
+    "latency_ms": 190,
+    "checked_at": "2026-12-30",
     "fail_streak": 0,
     "error": null
    }
@@ -794,8 +811,8 @@
    "health": {
     "status": "alive",
     "http_status": 200,
-    "latency_ms": 55,
-    "checked_at": "2026-12-29",
+    "latency_ms": 127,
+    "checked_at": "2026-12-30",
     "fail_streak": 0,
     "error": null
    }
@@ -811,8 +828,8 @@
    "health": {
     "status": "alive",
     "http_status": 200,
-    "latency_ms": 55,
-    "checked_at": "2026-12-29",
+    "latency_ms": 144,
+    "checked_at": "2026-12-30",
     "fail_streak": 0,
     "error": null
    }
@@ -828,8 +845,8 @@
    "health": {
     "status": "alive",
     "http_status": 200,
-    "latency_ms": 57,
-    "checked_at": "2026-12-29",
+    "latency_ms": 129,
+    "checked_at": "2026-12-30",
     "fail_streak": 0,
     "error": null
    }
@@ -845,8 +862,8 @@
    "health": {
     "status": "alive",
     "http_status": 200,
-    "latency_ms": 71,
-    "checked_at": "2026-12-29",
+    "latency_ms": 158,
+    "checked_at": "2026-12-30",
     "fail_streak": 0,
     "error": null
    }
@@ -862,8 +879,8 @@
    "health": {
     "status": "alive",
     "http_status": 200,
-    "latency_ms": 71,
-    "checked_at": "2026-12-29",
+    "latency_ms": 128,
+    "checked_at": "2026-12-30",
     "fail_streak": 0,
     "error": null
    }
@@ -879,8 +896,8 @@
    "health": {
     "status": "alive",
     "http_status": 200,
-    "latency_ms": 59,
-    "checked_at": "2026-12-29",
+    "latency_ms": 892,
+    "checked_at": "2026-12-30",
     "fail_streak": 0,
     "error": null
    }
@@ -896,8 +913,8 @@
    "health": {
     "status": "alive",
     "http_status": 200,
-    "latency_ms": 61,
-    "checked_at": "2026-12-29",
+    "latency_ms": 306,
+    "checked_at": "2026-12-30",
     "fail_streak": 0,
     "error": null
    }
@@ -913,8 +930,8 @@
    "health": {
     "status": "alive",
     "http_status": 200,
-    "latency_ms": 68,
-    "checked_at": "2026-12-29",
+    "latency_ms": 157,
+    "checked_at": "2026-12-30",
     "fail_streak": 0,
     "error": null
    }
@@ -930,8 +947,8 @@
    "health": {
     "status": "alive",
     "http_status": 200,
-    "latency_ms": 73,
-    "checked_at": "2026-12-29",
+    "latency_ms": 151,
+    "checked_at": "2026-12-30",
     "fail_streak": 0,
     "error": null
    }
@@ -947,8 +964,8 @@
    "health": {
     "status": "alive",
     "http_status": 200,
-    "latency_ms": 67,
-    "checked_at": "2026-12-29",
+    "latency_ms": 158,
+    "checked_at": "2026-12-30",
     "fail_streak": 0,
     "error": null
    }
@@ -964,8 +981,8 @@
    "health": {
     "status": "alive",
     "http_status": 200,
-    "latency_ms": 66,
-    "checked_at": "2026-12-29",
+    "latency_ms": 150,
+    "checked_at": "2026-12-30",
     "fail_streak": 0,
     "error": null
    }
@@ -981,8 +998,8 @@
    "health": {
     "status": "alive",
     "http_status": 200,
-    "latency_ms": 90,
-    "checked_at": "2026-12-29",
+    "latency_ms": 363,
+    "checked_at": "2026-12-30",
     "fail_streak": 0,
     "error": null
    }
@@ -998,8 +1015,8 @@
    "health": {
     "status": "alive",
     "http_status": 200,
-    "latency_ms": 63,
-    "checked_at": "2026-12-29",
+    "latency_ms": 330,
+    "checked_at": "2026-12-30",
     "fail_streak": 0,
     "error": null
    }
@@ -1015,8 +1032,8 @@
    "health": {
     "status": "alive",
     "http_status": 200,
-    "latency_ms": 54,
-    "checked_at": "2026-12-29",
+    "latency_ms": 141,
+    "checked_at": "2026-12-30",
     "fail_streak": 0,
     "error": null
    }
@@ -1032,8 +1049,8 @@
    "health": {
     "status": "alive",
     "http_status": 200,
-    "latency_ms": 62,
-    "checked_at": "2026-12-29",
+    "latency_ms": 141,
+    "checked_at": "2026-12-30",
     "fail_streak": 0,
     "error": null
    }
@@ -1049,8 +1066,8 @@
    "health": {
     "status": "alive",
     "http_status": 200,
-    "latency_ms": 69,
-    "checked_at": "2026-12-29",
+    "latency_ms": 154,
+    "checked_at": "2026-12-30",
     "fail_streak": 0,
     "error": null
    }
@@ -1066,8 +1083,8 @@
    "health": {
     "status": "alive",
     "http_status": 200,
-    "latency_ms": 57,
-    "checked_at": "2026-12-29",
+    "latency_ms": 152,
+    "checked_at": "2026-12-30",
     "fail_streak": 0,
     "error": null
    }
@@ -1083,8 +1100,8 @@
    "health": {
     "status": "alive",
     "http_status": 200,
-    "latency_ms": 60,
-    "checked_at": "2026-12-29",
+    "latency_ms": 400,
+    "checked_at": "2026-12-30",
     "fail_streak": 0,
     "error": null
    }
@@ -1100,8 +1117,8 @@
    "health": {
     "status": "alive",
     "http_status": 200,
-    "latency_ms": 57,
-    "checked_at": "2026-12-29",
+    "latency_ms": 267,
+    "checked_at": "2026-12-30",
     "fail_streak": 0,
     "error": null
    }
@@ -1117,8 +1134,8 @@
    "health": {
     "status": "alive",
     "http_status": 200,
-    "latency_ms": 67,
-    "checked_at": "2026-12-29",
+    "latency_ms": 175,
+    "checked_at": "2026-12-30",
     "fail_streak": 0,
     "error": null
    }
@@ -1134,8 +1151,8 @@
    "health": {
     "status": "alive",
     "http_status": 200,
-    "latency_ms": 65,
-    "checked_at": "2026-12-29",
+    "latency_ms": 176,
+    "checked_at": "2026-12-30",
     "fail_streak": 0,
     "error": null
    }
@@ -1151,8 +1168,8 @@
    "health": {
     "status": "alive",
     "http_status": 200,
-    "latency_ms": 64,
-    "checked_at": "2026-12-29",
+    "latency_ms": 189,
+    "checked_at": "2026-12-30",
     "fail_streak": 0,
     "error": null
    }
@@ -1168,8 +1185,8 @@
    "health": {
     "status": "alive",
     "http_status": 200,
-    "latency_ms": 63,
-    "checked_at": "2026-12-29",
+    "latency_ms": 166,
+    "checked_at": "2026-12-30",
     "fail_streak": 0,
     "error": null
    }
@@ -1185,8 +1202,8 @@
    "health": {
     "status": "alive",
     "http_status": 200,
-    "latency_ms": 61,
-    "checked_at": "2026-12-29",
+    "latency_ms": 321,
+    "checked_at": "2026-12-30",
     "fail_streak": 0,
     "error": null
    }
@@ -1202,8 +1219,8 @@
    "health": {
     "status": "alive",
     "http_status": 200,
-    "latency_ms": 65,
-    "checked_at": "2026-12-29",
+    "latency_ms": 173,
+    "checked_at": "2026-12-30",
     "fail_streak": 0,
     "error": null
    }
@@ -1219,8 +1236,8 @@
    "health": {
     "status": "alive",
     "http_status": 200,
-    "latency_ms": 65,
-    "checked_at": "2026-12-29",
+    "latency_ms": 492,
+    "checked_at": "2026-12-30",
     "fail_streak": 0,
     "error": null
    }
@@ -1236,8 +1253,8 @@
    "health": {
     "status": "alive",
     "http_status": 200,
-    "latency_ms": 52,
-    "checked_at": "2026-12-29",
+    "latency_ms": 134,
+    "checked_at": "2026-12-30",
     "fail_streak": 0,
     "error": null
    }
@@ -1253,8 +1270,8 @@
    "health": {
     "status": "alive",
     "http_status": 200,
-    "latency_ms": 54,
-    "checked_at": "2026-12-29",
+    "latency_ms": 144,
+    "checked_at": "2026-12-30",
     "fail_streak": 0,
     "error": null
    }
@@ -1262,7 +1279,7 @@
   {
    "id": "com.idj.bundled.zrfme",
    "name": "ZRF聚合",
-   "version": "1.0.16",
+   "version": "1.0.17",
    "type": "video",
    "adult": false,
    "description": "ZRF聚合（wme.pp.ua）：虎牙、哔哩哔哩、抖音、快手、网易CC、SOOP、YY、斗鱼八平台直播聚合，免登录直连",
@@ -1270,8 +1287,8 @@
    "health": {
     "status": "alive",
     "http_status": 200,
-    "latency_ms": 68,
-    "checked_at": "2026-12-29",
+    "latency_ms": 138,
+    "checked_at": "2026-12-30",
     "fail_streak": 0,
     "error": null
    }
@@ -1287,8 +1304,8 @@
    "health": {
     "status": "alive",
     "http_status": 200,
-    "latency_ms": 62,
-    "checked_at": "2026-12-29",
+    "latency_ms": 138,
+    "checked_at": "2026-12-30",
     "fail_streak": 0,
     "error": null
    }
@@ -1304,8 +1321,8 @@
    "health": {
     "status": "alive",
     "http_status": 200,
-    "latency_ms": 61,
-    "checked_at": "2026-12-29",
+    "latency_ms": 135,
+    "checked_at": "2026-12-30",
     "fail_streak": 0,
     "error": null
    }
@@ -1321,8 +1338,8 @@
    "health": {
     "status": "alive",
     "http_status": 200,
-    "latency_ms": 73,
-    "checked_at": "2026-12-29",
+    "latency_ms": 135,
+    "checked_at": "2026-12-30",
     "fail_streak": 0,
     "error": null
    }
@@ -1338,8 +1355,8 @@
    "health": {
     "status": "alive",
     "http_status": 200,
-    "latency_ms": 63,
-    "checked_at": "2026-12-29",
+    "latency_ms": 137,
+    "checked_at": "2026-12-30",
     "fail_streak": 0,
     "error": null
    }
@@ -1355,8 +1372,8 @@
    "health": {
     "status": "alive",
     "http_status": 200,
-    "latency_ms": 57,
-    "checked_at": "2026-12-29",
+    "latency_ms": 126,
+    "checked_at": "2026-12-30",
     "fail_streak": 0,
     "error": null
    }
@@ -1372,8 +1389,8 @@
    "health": {
     "status": "alive",
     "http_status": 200,
-    "latency_ms": 63,
-    "checked_at": "2026-12-29",
+    "latency_ms": 385,
+    "checked_at": "2026-12-30",
     "fail_streak": 0,
     "error": null
    }
@@ -1389,8 +1406,8 @@
    "health": {
     "status": "alive",
     "http_status": 200,
-    "latency_ms": 61,
-    "checked_at": "2026-12-29",
+    "latency_ms": 139,
+    "checked_at": "2026-12-30",
     "fail_streak": 0,
     "error": null
    }
@@ -1406,8 +1423,8 @@
    "health": {
     "status": "alive",
     "http_status": 200,
-    "latency_ms": 63,
-    "checked_at": "2026-12-29",
+    "latency_ms": 353,
+    "checked_at": "2026-12-30",
     "fail_streak": 0,
     "error": null
    }
@@ -1423,8 +1440,8 @@
    "health": {
     "status": "alive",
     "http_status": 200,
-    "latency_ms": 57,
-    "checked_at": "2026-12-29",
+    "latency_ms": 139,
+    "checked_at": "2026-12-30",
     "fail_streak": 0,
     "error": null
    }
@@ -1440,8 +1457,8 @@
    "health": {
     "status": "alive",
     "http_status": 200,
-    "latency_ms": 60,
-    "checked_at": "2026-12-29",
+    "latency_ms": 155,
+    "checked_at": "2026-12-30",
     "fail_streak": 0,
     "error": null
    }
@@ -1457,8 +1474,8 @@
    "health": {
     "status": "alive",
     "http_status": 200,
-    "latency_ms": 100,
-    "checked_at": "2026-12-29",
+    "latency_ms": 155,
+    "checked_at": "2026-12-30",
     "fail_streak": 0,
     "error": null
    }
@@ -1474,8 +1491,8 @@
    "health": {
     "status": "alive",
     "http_status": 200,
-    "latency_ms": 84,
-    "checked_at": "2026-12-29",
+    "latency_ms": 176,
+    "checked_at": "2026-12-30",
     "fail_streak": 0,
     "error": null
    }
@@ -1491,8 +1508,8 @@
    "health": {
     "status": "alive",
     "http_status": 200,
-    "latency_ms": 70,
-    "checked_at": "2026-12-29",
+    "latency_ms": 153,
+    "checked_at": "2026-12-30",
     "fail_streak": 0,
     "error": null
    }
@@ -1508,8 +1525,8 @@
    "health": {
     "status": "alive",
     "http_status": 200,
-    "latency_ms": 74,
-    "checked_at": "2026-12-29",
+    "latency_ms": 122,
+    "checked_at": "2026-12-30",
     "fail_streak": 0,
     "error": null
    }
@@ -1525,8 +1542,8 @@
    "health": {
     "status": "alive",
     "http_status": 200,
-    "latency_ms": 62,
-    "checked_at": "2026-12-29",
+    "latency_ms": 128,
+    "checked_at": "2026-12-30",
     "fail_streak": 0,
     "error": null
    }
@@ -1542,8 +1559,8 @@
    "health": {
     "status": "alive",
     "http_status": 200,
-    "latency_ms": 98,
-    "checked_at": "2026-12-29",
+    "latency_ms": 121,
+    "checked_at": "2026-12-30",
     "fail_streak": 0,
     "error": null
    }
@@ -1559,8 +1576,8 @@
    "health": {
     "status": "alive",
     "http_status": 200,
-    "latency_ms": 72,
-    "checked_at": "2026-12-29",
+    "latency_ms": 155,
+    "checked_at": "2026-12-30",
     "fail_streak": 0,
     "error": null
    }
@@ -1576,8 +1593,8 @@
    "health": {
     "status": "alive",
     "http_status": 200,
-    "latency_ms": 69,
-    "checked_at": "2026-12-29",
+    "latency_ms": 330,
+    "checked_at": "2026-12-30",
     "fail_streak": 0,
     "error": null
    }
@@ -1593,8 +1610,8 @@
    "health": {
     "status": "alive",
     "http_status": 200,
-    "latency_ms": 57,
-    "checked_at": "2026-12-29",
+    "latency_ms": 145,
+    "checked_at": "2026-12-30",
     "fail_streak": 0,
     "error": null
    }
@@ -1610,8 +1627,8 @@
    "health": {
     "status": "alive",
     "http_status": 200,
-    "latency_ms": 71,
-    "checked_at": "2026-12-29",
+    "latency_ms": 141,
+    "checked_at": "2026-12-30",
     "fail_streak": 0,
     "error": null
    }
@@ -1627,8 +1644,8 @@
    "health": {
     "status": "alive",
     "http_status": 200,
-    "latency_ms": 52,
-    "checked_at": "2026-12-29",
+    "latency_ms": 308,
+    "checked_at": "2026-12-30",
     "fail_streak": 0,
     "error": null
    }
@@ -1644,8 +1661,8 @@
    "health": {
     "status": "alive",
     "http_status": 200,
-    "latency_ms": 64,
-    "checked_at": "2026-12-29",
+    "latency_ms": 316,
+    "checked_at": "2026-12-30",
     "fail_streak": 0,
     "error": null
    }
@@ -1661,8 +1678,8 @@
    "health": {
     "status": "alive",
     "http_status": 200,
-    "latency_ms": 35,
-    "checked_at": "2026-12-29",
+    "latency_ms": 145,
+    "checked_at": "2026-12-30",
     "fail_streak": 0,
     "error": null
    }
@@ -1678,8 +1695,8 @@
    "health": {
     "status": "alive",
     "http_status": 200,
-    "latency_ms": 62,
-    "checked_at": "2026-12-29",
+    "latency_ms": 136,
+    "checked_at": "2026-12-30",
     "fail_streak": 0,
     "error": null
    }
@@ -1695,8 +1712,8 @@
    "health": {
     "status": "alive",
     "http_status": 200,
-    "latency_ms": 37,
-    "checked_at": "2026-12-29",
+    "latency_ms": 139,
+    "checked_at": "2026-12-30",
     "fail_streak": 0,
     "error": null
    }
@@ -1712,8 +1729,8 @@
    "health": {
     "status": "alive",
     "http_status": 200,
-    "latency_ms": 71,
-    "checked_at": "2026-12-29",
+    "latency_ms": 144,
+    "checked_at": "2026-12-30",
     "fail_streak": 0,
     "error": null
    }
@@ -1729,8 +1746,8 @@
    "health": {
     "status": "alive",
     "http_status": 200,
-    "latency_ms": 61,
-    "checked_at": "2026-12-29",
+    "latency_ms": 138,
+    "checked_at": "2026-12-30",
     "fail_streak": 0,
     "error": null
    }
@@ -1746,8 +1763,8 @@
    "health": {
     "status": "alive",
     "http_status": 200,
-    "latency_ms": 71,
-    "checked_at": "2026-12-29",
+    "latency_ms": 139,
+    "checked_at": "2026-12-30",
     "fail_streak": 0,
     "error": null
    }
@@ -1763,8 +1780,8 @@
    "health": {
     "status": "alive",
     "http_status": 200,
-    "latency_ms": 57,
-    "checked_at": "2026-12-29",
+    "latency_ms": 326,
+    "checked_at": "2026-12-30",
     "fail_streak": 0,
     "error": null
    }
@@ -1780,8 +1797,8 @@
    "health": {
     "status": "alive",
     "http_status": 200,
-    "latency_ms": 57,
-    "checked_at": "2026-12-29",
+    "latency_ms": 155,
+    "checked_at": "2026-12-30",
     "fail_streak": 0,
     "error": null
    }
@@ -1797,8 +1814,8 @@
    "health": {
     "status": "alive",
     "http_status": 200,
-    "latency_ms": 56,
-    "checked_at": "2026-12-29",
+    "latency_ms": 154,
+    "checked_at": "2026-12-30",
     "fail_streak": 0,
     "error": null
    }
@@ -1814,8 +1831,8 @@
    "health": {
     "status": "alive",
     "http_status": 200,
-    "latency_ms": 61,
-    "checked_at": "2026-12-29",
+    "latency_ms": 183,
+    "checked_at": "2026-12-30",
     "fail_streak": 0,
     "error": null
    }
@@ -1831,8 +1848,8 @@
    "health": {
     "status": "alive",
     "http_status": 200,
-    "latency_ms": 95,
-    "checked_at": "2026-12-29",
+    "latency_ms": 313,
+    "checked_at": "2026-12-30",
     "fail_streak": 0,
     "error": null
    }
@@ -1848,8 +1865,8 @@
    "health": {
     "status": "alive",
     "http_status": 200,
-    "latency_ms": 53,
-    "checked_at": "2026-12-29",
+    "latency_ms": 152,
+    "checked_at": "2026-12-30",
     "fail_streak": 0,
     "error": null
    }
@@ -1865,8 +1882,8 @@
    "health": {
     "status": "alive",
     "http_status": 200,
-    "latency_ms": 63,
-    "checked_at": "2026-12-29",
+    "latency_ms": 138,
+    "checked_at": "2026-12-30",
     "fail_streak": 0,
     "error": null
    }
@@ -1882,8 +1899,8 @@
    "health": {
     "status": "alive",
     "http_status": 200,
-    "latency_ms": 58,
-    "checked_at": "2026-12-29",
+    "latency_ms": 127,
+    "checked_at": "2026-12-30",
     "fail_streak": 0,
     "error": null
    }
@@ -1899,8 +1916,8 @@
    "health": {
     "status": "alive",
     "http_status": 200,
-    "latency_ms": 63,
-    "checked_at": "2026-12-29",
+    "latency_ms": 166,
+    "checked_at": "2026-12-30",
     "fail_streak": 0,
     "error": null
    }
@@ -1916,8 +1933,8 @@
    "health": {
     "status": "alive",
     "http_status": 200,
-    "latency_ms": 72,
-    "checked_at": "2026-12-29",
+    "latency_ms": 427,
+    "checked_at": "2026-12-30",
     "fail_streak": 0,
     "error": null
    }
@@ -1933,8 +1950,8 @@
    "health": {
     "status": "alive",
     "http_status": 200,
-    "latency_ms": 76,
-    "checked_at": "2026-12-29",
+    "latency_ms": 332,
+    "checked_at": "2026-12-30",
     "fail_streak": 0,
     "error": null
    }
@@ -1950,8 +1967,8 @@
    "health": {
     "status": "alive",
     "http_status": 200,
-    "latency_ms": 69,
-    "checked_at": "2026-12-29",
+    "latency_ms": 158,
+    "checked_at": "2026-12-30",
     "fail_streak": 0,
     "error": null
    }
@@ -1967,8 +1984,8 @@
    "health": {
     "status": "alive",
     "http_status": 200,
-    "latency_ms": 66,
-    "checked_at": "2026-12-29",
+    "latency_ms": 328,
+    "checked_at": "2026-12-30",
     "fail_streak": 0,
     "error": null
    }
@@ -1984,8 +2001,8 @@
    "health": {
     "status": "alive",
     "http_status": 200,
-    "latency_ms": 58,
-    "checked_at": "2026-12-29",
+    "latency_ms": 139,
+    "checked_at": "2026-12-30",
     "fail_streak": 0,
     "error": null
    }
@@ -2001,8 +2018,8 @@
    "health": {
     "status": "alive",
     "http_status": 200,
-    "latency_ms": 62,
-    "checked_at": "2026-12-29",
+    "latency_ms": 138,
+    "checked_at": "2026-12-30",
     "fail_streak": 0,
     "error": null
    }
@@ -2018,8 +2035,8 @@
    "health": {
     "status": "alive",
     "http_status": 200,
-    "latency_ms": 63,
-    "checked_at": "2026-12-29",
+    "latency_ms": 306,
+    "checked_at": "2026-12-30",
     "fail_streak": 0,
     "error": null
    }
@@ -2035,8 +2052,8 @@
    "health": {
     "status": "alive",
     "http_status": 200,
-    "latency_ms": 66,
-    "checked_at": "2026-12-29",
+    "latency_ms": 130,
+    "checked_at": "2026-12-30",
     "fail_streak": 0,
     "error": null
    }
@@ -2052,8 +2069,8 @@
    "health": {
     "status": "alive",
     "http_status": 200,
-    "latency_ms": 59,
-    "checked_at": "2026-12-29",
+    "latency_ms": 137,
+    "checked_at": "2026-12-30",
     "fail_streak": 0,
     "error": null
    }
@@ -2069,8 +2086,8 @@
    "health": {
     "status": "alive",
     "http_status": 200,
-    "latency_ms": 62,
-    "checked_at": "2026-12-29",
+    "latency_ms": 157,
+    "checked_at": "2026-12-30",
     "fail_streak": 0,
     "error": null
    }
@@ -2086,8 +2103,8 @@
    "health": {
     "status": "alive",
     "http_status": 200,
-    "latency_ms": 60,
-    "checked_at": "2026-12-29",
+    "latency_ms": 346,
+    "checked_at": "2026-12-30",
     "fail_streak": 0,
     "error": null
    }
@@ -2103,8 +2120,8 @@
    "health": {
     "status": "alive",
     "http_status": 200,
-    "latency_ms": 59,
-    "checked_at": "2026-12-29",
+    "latency_ms": 178,
+    "checked_at": "2026-12-30",
     "fail_streak": 0,
     "error": null
    }
@@ -2120,8 +2137,8 @@
    "health": {
     "status": "alive",
     "http_status": 200,
-    "latency_ms": 66,
-    "checked_at": "2026-12-29",
+    "latency_ms": 134,
+    "checked_at": "2026-12-30",
     "fail_streak": 0,
     "error": null
    }
@@ -2137,8 +2154,8 @@
    "health": {
     "status": "alive",
     "http_status": 200,
-    "latency_ms": 66,
-    "checked_at": "2026-12-29",
+    "latency_ms": 189,
+    "checked_at": "2026-12-30",
     "fail_streak": 0,
     "error": null
    }
@@ -2154,8 +2171,8 @@
    "health": {
     "status": "alive",
     "http_status": 200,
-    "latency_ms": 71,
-    "checked_at": "2026-12-29",
+    "latency_ms": 141,
+    "checked_at": "2026-12-30",
     "fail_streak": 0,
     "error": null
    }
@@ -2171,8 +2188,8 @@
    "health": {
     "status": "alive",
     "http_status": 200,
-    "latency_ms": 58,
-    "checked_at": "2026-12-29",
+    "latency_ms": 147,
+    "checked_at": "2026-12-30",
     "fail_streak": 0,
     "error": null
    }
@@ -2188,8 +2205,8 @@
    "health": {
     "status": "alive",
     "http_status": 200,
-    "latency_ms": 54,
-    "checked_at": "2026-12-29",
+    "latency_ms": 136,
+    "checked_at": "2026-12-30",
     "fail_streak": 0,
     "error": null
    }
@@ -2205,8 +2222,8 @@
    "health": {
     "status": "alive",
     "http_status": 200,
-    "latency_ms": 50,
-    "checked_at": "2026-12-29",
+    "latency_ms": 134,
+    "checked_at": "2026-12-30",
     "fail_streak": 0,
     "error": null
    }
@@ -2222,8 +2239,8 @@
    "health": {
     "status": "alive",
     "http_status": 200,
-    "latency_ms": 54,
-    "checked_at": "2026-12-29",
+    "latency_ms": 141,
+    "checked_at": "2026-12-30",
     "fail_streak": 0,
     "error": null
    }
@@ -2239,8 +2256,8 @@
    "health": {
     "status": "alive",
     "http_status": 200,
-    "latency_ms": 61,
-    "checked_at": "2026-12-29",
+    "latency_ms": 146,
+    "checked_at": "2026-12-30",
     "fail_streak": 0,
     "error": null
    }
@@ -2256,8 +2273,8 @@
    "health": {
     "status": "alive",
     "http_status": 200,
-    "latency_ms": 55,
-    "checked_at": "2026-12-29",
+    "latency_ms": 178,
+    "checked_at": "2026-12-30",
     "fail_streak": 0,
     "error": null
    }
@@ -2273,8 +2290,8 @@
    "health": {
     "status": "alive",
     "http_status": 200,
-    "latency_ms": 86,
-    "checked_at": "2026-12-29",
+    "latency_ms": 148,
+    "checked_at": "2026-12-30",
     "fail_streak": 0,
     "error": null
    }
@@ -2290,8 +2307,8 @@
    "health": {
     "status": "alive",
     "http_status": 200,
-    "latency_ms": 59,
-    "checked_at": "2026-12-29",
+    "latency_ms": 194,
+    "checked_at": "2026-12-30",
     "fail_streak": 0,
     "error": null
    }
@@ -2307,8 +2324,8 @@
    "health": {
     "status": "alive",
     "http_status": 200,
-    "latency_ms": 61,
-    "checked_at": "2026-12-29",
+    "latency_ms": 146,
+    "checked_at": "2026-12-30",
     "fail_streak": 0,
     "error": null
    }
@@ -2324,8 +2341,8 @@
    "health": {
     "status": "alive",
     "http_status": 200,
-    "latency_ms": 56,
-    "checked_at": "2026-12-29",
+    "latency_ms": 141,
+    "checked_at": "2026-12-30",
     "fail_streak": 0,
     "error": null
    }
@@ -2341,8 +2358,8 @@
    "health": {
     "status": "alive",
     "http_status": 200,
-    "latency_ms": 52,
-    "checked_at": "2026-12-29",
+    "latency_ms": 123,
+    "checked_at": "2026-12-30",
     "fail_streak": 0,
     "error": null
    }
@@ -2358,8 +2375,8 @@
    "health": {
     "status": "alive",
     "http_status": 200,
-    "latency_ms": 60,
-    "checked_at": "2026-12-29",
+    "latency_ms": 138,
+    "checked_at": "2026-12-30",
     "fail_streak": 0,
     "error": null
    }
@@ -2375,8 +2392,8 @@
    "health": {
     "status": "alive",
     "http_status": 200,
-    "latency_ms": 61,
-    "checked_at": "2026-12-29",
+    "latency_ms": 123,
+    "checked_at": "2026-12-30",
     "fail_streak": 0,
     "error": null
    }
@@ -2392,8 +2409,8 @@
    "health": {
     "status": "alive",
     "http_status": 200,
-    "latency_ms": 57,
-    "checked_at": "2026-12-29",
+    "latency_ms": 178,
+    "checked_at": "2026-12-30",
     "fail_streak": 0,
     "error": null
    }
@@ -2409,8 +2426,8 @@
    "health": {
     "status": "alive",
     "http_status": 200,
-    "latency_ms": 100,
-    "checked_at": "2026-12-29",
+    "latency_ms": 182,
+    "checked_at": "2026-12-30",
     "fail_streak": 0,
     "error": null
    }
@@ -2426,8 +2443,8 @@
    "health": {
     "status": "alive",
     "http_status": 200,
-    "latency_ms": 57,
-    "checked_at": "2026-12-29",
+    "latency_ms": 134,
+    "checked_at": "2026-12-30",
     "fail_streak": 0,
     "error": null
    }
@@ -2443,8 +2460,8 @@
    "health": {
     "status": "alive",
     "http_status": 200,
-    "latency_ms": 96,
-    "checked_at": "2026-12-29",
+    "latency_ms": 335,
+    "checked_at": "2026-12-30",
     "fail_streak": 0,
     "error": null
    }
@@ -2460,8 +2477,8 @@
    "health": {
     "status": "alive",
     "http_status": 200,
-    "latency_ms": 68,
-    "checked_at": "2026-12-29",
+    "latency_ms": 144,
+    "checked_at": "2026-12-30",
     "fail_streak": 0,
     "error": null
    }
@@ -2477,8 +2494,8 @@
    "health": {
     "status": "alive",
     "http_status": 200,
-    "latency_ms": 58,
-    "checked_at": "2026-12-29",
+    "latency_ms": 123,
+    "checked_at": "2026-12-30",
     "fail_streak": 0,
     "error": null
    }
@@ -2494,8 +2511,8 @@
    "health": {
     "status": "alive",
     "http_status": 200,
-    "latency_ms": 57,
-    "checked_at": "2026-12-29",
+    "latency_ms": 293,
+    "checked_at": "2026-12-30",
     "fail_streak": 0,
     "error": null
    }
@@ -2511,8 +2528,8 @@
    "health": {
     "status": "alive",
     "http_status": 200,
-    "latency_ms": 84,
-    "checked_at": "2026-12-29",
+    "latency_ms": 324,
+    "checked_at": "2026-12-30",
     "fail_streak": 0,
     "error": null
    }
@@ -2528,8 +2545,8 @@
    "health": {
     "status": "alive",
     "http_status": 200,
-    "latency_ms": 72,
-    "checked_at": "2026-12-29",
+    "latency_ms": 152,
+    "checked_at": "2026-12-30",
     "fail_streak": 0,
     "error": null
    }
@@ -2545,8 +2562,8 @@
    "health": {
     "status": "alive",
     "http_status": 200,
-    "latency_ms": 84,
-    "checked_at": "2026-12-29",
+    "latency_ms": 150,
+    "checked_at": "2026-12-30",
     "fail_streak": 0,
     "error": null
    }
@@ -2562,8 +2579,8 @@
    "health": {
     "status": "alive",
     "http_status": 200,
-    "latency_ms": 60,
-    "checked_at": "2026-12-29",
+    "latency_ms": 142,
+    "checked_at": "2026-12-30",
     "fail_streak": 0,
     "error": null
    }
@@ -2579,8 +2596,8 @@
    "health": {
     "status": "alive",
     "http_status": 200,
-    "latency_ms": 57,
-    "checked_at": "2026-12-29",
+    "latency_ms": 322,
+    "checked_at": "2026-12-30",
     "fail_streak": 0,
     "error": null
    }
@@ -2596,8 +2613,8 @@
    "health": {
     "status": "alive",
     "http_status": 200,
-    "latency_ms": 59,
-    "checked_at": "2026-12-29",
+    "latency_ms": 137,
+    "checked_at": "2026-12-30",
     "fail_streak": 0,
     "error": null
    }
@@ -2613,8 +2630,8 @@
    "health": {
     "status": "alive",
     "http_status": 200,
-    "latency_ms": 72,
-    "checked_at": "2026-12-29",
+    "latency_ms": 154,
+    "checked_at": "2026-12-30",
     "fail_streak": 0,
     "error": null
    }
@@ -2630,8 +2647,8 @@
    "health": {
     "status": "alive",
     "http_status": 200,
-    "latency_ms": 57,
-    "checked_at": "2026-12-29",
+    "latency_ms": 293,
+    "checked_at": "2026-12-30",
     "fail_streak": 0,
     "error": null
    }
@@ -2647,8 +2664,8 @@
    "health": {
     "status": "alive",
     "http_status": 200,
-    "latency_ms": 64,
-    "checked_at": "2026-12-29",
+    "latency_ms": 141,
+    "checked_at": "2026-12-30",
     "fail_streak": 0,
     "error": null
    }
@@ -2664,8 +2681,8 @@
    "health": {
     "status": "alive",
     "http_status": 200,
-    "latency_ms": 71,
-    "checked_at": "2026-12-29",
+    "latency_ms": 143,
+    "checked_at": "2026-12-30",
     "fail_streak": 0,
     "error": null
    }
@@ -2681,8 +2698,8 @@
    "health": {
     "status": "alive",
     "http_status": 200,
-    "latency_ms": 70,
-    "checked_at": "2026-12-29",
+    "latency_ms": 121,
+    "checked_at": "2026-12-30",
     "fail_streak": 0,
     "error": null
    }
@@ -2698,8 +2715,8 @@
    "health": {
     "status": "alive",
     "http_status": 200,
-    "latency_ms": 70,
-    "checked_at": "2026-12-29",
+    "latency_ms": 129,
+    "checked_at": "2026-12-30",
     "fail_streak": 0,
     "error": null
    }
@@ -2715,8 +2732,8 @@
    "health": {
     "status": "alive",
     "http_status": 200,
-    "latency_ms": 58,
-    "checked_at": "2026-12-29",
+    "latency_ms": 330,
+    "checked_at": "2026-12-30",
     "fail_streak": 0,
     "error": null
    }
@@ -2732,8 +2749,8 @@
    "health": {
     "status": "alive",
     "http_status": 200,
-    "latency_ms": 67,
-    "checked_at": "2026-12-29",
+    "latency_ms": 143,
+    "checked_at": "2026-12-30",
     "fail_streak": 0,
     "error": null
    }
@@ -2749,8 +2766,8 @@
    "health": {
     "status": "alive",
     "http_status": 200,
-    "latency_ms": 67,
-    "checked_at": "2026-12-29",
+    "latency_ms": 137,
+    "checked_at": "2026-12-30",
     "fail_streak": 0,
     "error": null
    }
@@ -2766,8 +2783,8 @@
    "health": {
     "status": "alive",
     "http_status": 200,
-    "latency_ms": 54,
-    "checked_at": "2026-12-29",
+    "latency_ms": 141,
+    "checked_at": "2026-12-30",
     "fail_streak": 0,
     "error": null
    }
@@ -2783,8 +2800,8 @@
    "health": {
     "status": "alive",
     "http_status": 200,
-    "latency_ms": 72,
-    "checked_at": "2026-12-29",
+    "latency_ms": 140,
+    "checked_at": "2026-12-30",
     "fail_streak": 0,
     "error": null
    }
@@ -2800,8 +2817,8 @@
    "health": {
     "status": "alive",
     "http_status": 200,
-    "latency_ms": 56,
-    "checked_at": "2026-12-29",
+    "latency_ms": 128,
+    "checked_at": "2026-12-30",
     "fail_streak": 0,
     "error": null
    }
@@ -2817,8 +2834,8 @@
    "health": {
     "status": "alive",
     "http_status": 200,
-    "latency_ms": 58,
-    "checked_at": "2026-12-29",
+    "latency_ms": 155,
+    "checked_at": "2026-12-30",
     "fail_streak": 0,
     "error": null
    }
@@ -2834,8 +2851,8 @@
    "health": {
     "status": "alive",
     "http_status": 200,
-    "latency_ms": 57,
-    "checked_at": "2026-12-29",
+    "latency_ms": 141,
+    "checked_at": "2026-12-30",
     "fail_streak": 0,
     "error": null
    }
@@ -2851,8 +2868,8 @@
    "health": {
     "status": "alive",
     "http_status": 200,
-    "latency_ms": 67,
-    "checked_at": "2026-12-29",
+    "latency_ms": 318,
+    "checked_at": "2026-12-30",
     "fail_streak": 0,
     "error": null
    }
@@ -2868,8 +2885,8 @@
    "health": {
     "status": "alive",
     "http_status": 200,
-    "latency_ms": 64,
-    "checked_at": "2026-12-29",
+    "latency_ms": 131,
+    "checked_at": "2026-12-30",
     "fail_streak": 0,
     "error": null
    }
@@ -2885,8 +2902,8 @@
    "health": {
     "status": "alive",
     "http_status": 200,
-    "latency_ms": 86,
-    "checked_at": "2026-12-29",
+    "latency_ms": 327,
+    "checked_at": "2026-12-30",
     "fail_streak": 0,
     "error": null
    }
@@ -2902,8 +2919,8 @@
    "health": {
     "status": "alive",
     "http_status": 200,
-    "latency_ms": 63,
-    "checked_at": "2026-12-29",
+    "latency_ms": 125,
+    "checked_at": "2026-12-30",
     "fail_streak": 0,
     "error": null
    }
@@ -2919,8 +2936,8 @@
    "health": {
     "status": "alive",
     "http_status": 200,
-    "latency_ms": 53,
-    "checked_at": "2026-12-29",
+    "latency_ms": 440,
+    "checked_at": "2026-12-30",
     "fail_streak": 0,
     "error": null
    }
@@ -2936,8 +2953,8 @@
    "health": {
     "status": "alive",
     "http_status": 200,
-    "latency_ms": 82,
-    "checked_at": "2026-12-29",
+    "latency_ms": 283,
+    "checked_at": "2026-12-30",
     "fail_streak": 0,
     "error": null
    }
@@ -2953,8 +2970,8 @@
    "health": {
     "status": "alive",
     "http_status": 200,
-    "latency_ms": 66,
-    "checked_at": "2026-12-29",
+    "latency_ms": 325,
+    "checked_at": "2026-12-30",
     "fail_streak": 0,
     "error": null
    }
@@ -2962,7 +2979,7 @@
   {
    "id": "com.idj.ikanbot",
    "name": "爱看机器人",
-   "version": "1.0.8",
+   "version": "1.0.9",
    "type": "video",
    "adult": false,
    "description": "爱看机器人（ikanbot）全网聚合搜索式影视源，多线路可切换。搜片、分类浏览、m3u8 直链播放。基于 guoapp 开源模块适配。",
@@ -2970,8 +2987,8 @@
    "health": {
     "status": "alive",
     "http_status": 200,
-    "latency_ms": 66,
-    "checked_at": "2026-12-29",
+    "latency_ms": 327,
+    "checked_at": "2026-12-30",
     "fail_streak": 0,
     "error": null
    }
@@ -2987,8 +3004,8 @@
    "health": {
     "status": "alive",
     "http_status": 200,
-    "latency_ms": 47,
-    "checked_at": "2026-12-29",
+    "latency_ms": 132,
+    "checked_at": "2026-12-30",
     "fail_streak": 0,
     "error": null
    }
@@ -3004,8 +3021,8 @@
    "health": {
     "status": "alive",
     "http_status": 200,
-    "latency_ms": 62,
-    "checked_at": "2026-12-29",
+    "latency_ms": 145,
+    "checked_at": "2026-12-30",
     "fail_streak": 0,
     "error": null
    }
@@ -3021,8 +3038,8 @@
    "health": {
     "status": "alive",
     "http_status": 200,
-    "latency_ms": 60,
-    "checked_at": "2026-12-29",
+    "latency_ms": 130,
+    "checked_at": "2026-12-30",
     "fail_streak": 0,
     "error": null
    }
@@ -3038,8 +3055,8 @@
    "health": {
     "status": "alive",
     "http_status": 200,
-    "latency_ms": 54,
-    "checked_at": "2026-12-29",
+    "latency_ms": 143,
+    "checked_at": "2026-12-30",
     "fail_streak": 0,
     "error": null
    }
@@ -3055,8 +3072,8 @@
    "health": {
     "status": "alive",
     "http_status": 200,
-    "latency_ms": 38,
-    "checked_at": "2026-12-29",
+    "latency_ms": 342,
+    "checked_at": "2026-12-30",
     "fail_streak": 0,
     "error": null
    }
@@ -3072,8 +3089,8 @@
    "health": {
     "status": "alive",
     "http_status": 200,
-    "latency_ms": 41,
-    "checked_at": "2026-12-29",
+    "latency_ms": 453,
+    "checked_at": "2026-12-30",
     "fail_streak": 0,
     "error": null
    }
@@ -3089,8 +3106,8 @@
    "health": {
     "status": "alive",
     "http_status": 200,
-    "latency_ms": 59,
-    "checked_at": "2026-12-29",
+    "latency_ms": 339,
+    "checked_at": "2026-12-30",
     "fail_streak": 0,
     "error": null
    }
@@ -3106,8 +3123,8 @@
    "health": {
     "status": "alive",
     "http_status": 200,
-    "latency_ms": 75,
-    "checked_at": "2026-12-29",
+    "latency_ms": 133,
+    "checked_at": "2026-12-30",
     "fail_streak": 0,
     "error": null
    }
@@ -3123,8 +3140,8 @@
    "health": {
     "status": "alive",
     "http_status": 200,
-    "latency_ms": 62,
-    "checked_at": "2026-12-29",
+    "latency_ms": 138,
+    "checked_at": "2026-12-30",
     "fail_streak": 0,
     "error": null
    }
@@ -3140,8 +3157,8 @@
    "health": {
     "status": "alive",
     "http_status": 200,
-    "latency_ms": 66,
-    "checked_at": "2026-12-29",
+    "latency_ms": 310,
+    "checked_at": "2026-12-30",
     "fail_streak": 0,
     "error": null
    }
@@ -3157,8 +3174,8 @@
    "health": {
     "status": "alive",
     "http_status": 200,
-    "latency_ms": 65,
-    "checked_at": "2026-12-29",
+    "latency_ms": 151,
+    "checked_at": "2026-12-30",
     "fail_streak": 0,
     "error": null
    }
@@ -3174,8 +3191,8 @@
    "health": {
     "status": "alive",
     "http_status": 200,
-    "latency_ms": 65,
-    "checked_at": "2026-12-29",
+    "latency_ms": 144,
+    "checked_at": "2026-12-30",
     "fail_streak": 0,
     "error": null
    }
@@ -3191,8 +3208,8 @@
    "health": {
     "status": "alive",
     "http_status": 200,
-    "latency_ms": 57,
-    "checked_at": "2026-12-29",
+    "latency_ms": 314,
+    "checked_at": "2026-12-30",
     "fail_streak": 0,
     "error": null
    }
@@ -3208,8 +3225,8 @@
    "health": {
     "status": "alive",
     "http_status": 200,
-    "latency_ms": 64,
-    "checked_at": "2026-12-29",
+    "latency_ms": 132,
+    "checked_at": "2026-12-30",
     "fail_streak": 0,
     "error": null
    }
@@ -3225,8 +3242,8 @@
    "health": {
     "status": "alive",
     "http_status": 200,
-    "latency_ms": 41,
-    "checked_at": "2026-12-29",
+    "latency_ms": 141,
+    "checked_at": "2026-12-30",
     "fail_streak": 0,
     "error": null
    }
@@ -3242,8 +3259,8 @@
    "health": {
     "status": "alive",
     "http_status": 200,
-    "latency_ms": 71,
-    "checked_at": "2026-12-29",
+    "latency_ms": 326,
+    "checked_at": "2026-12-30",
     "fail_streak": 0,
     "error": null
    }
@@ -3259,8 +3276,8 @@
    "health": {
     "status": "alive",
     "http_status": 200,
-    "latency_ms": 44,
-    "checked_at": "2026-12-29",
+    "latency_ms": 157,
+    "checked_at": "2026-12-30",
     "fail_streak": 0,
     "error": null
    }
@@ -3276,8 +3293,8 @@
    "health": {
     "status": "alive",
     "http_status": 200,
-    "latency_ms": 38,
-    "checked_at": "2026-12-29",
+    "latency_ms": 141,
+    "checked_at": "2026-12-30",
     "fail_streak": 0,
     "error": null
    }
@@ -3293,8 +3310,8 @@
    "health": {
     "status": "alive",
     "http_status": 200,
-    "latency_ms": 61,
-    "checked_at": "2026-12-29",
+    "latency_ms": 148,
+    "checked_at": "2026-12-30",
     "fail_streak": 0,
     "error": null
    }
@@ -3310,8 +3327,8 @@
    "health": {
     "status": "alive",
     "http_status": 200,
-    "latency_ms": 64,
-    "checked_at": "2026-12-29",
+    "latency_ms": 153,
+    "checked_at": "2026-12-30",
     "fail_streak": 0,
     "error": null
    }
@@ -3327,8 +3344,8 @@
    "health": {
     "status": "alive",
     "http_status": 200,
-    "latency_ms": 53,
-    "checked_at": "2026-12-29",
+    "latency_ms": 140,
+    "checked_at": "2026-12-30",
     "fail_streak": 0,
     "error": null
    }
@@ -3344,8 +3361,8 @@
    "health": {
     "status": "alive",
     "http_status": 200,
-    "latency_ms": 65,
-    "checked_at": "2026-12-29",
+    "latency_ms": 144,
+    "checked_at": "2026-12-30",
     "fail_streak": 0,
     "error": null
    }
@@ -3361,8 +3378,8 @@
    "health": {
     "status": "alive",
     "http_status": 200,
-    "latency_ms": 58,
-    "checked_at": "2026-12-29",
+    "latency_ms": 293,
+    "checked_at": "2026-12-30",
     "fail_streak": 0,
     "error": null
    }
@@ -3378,8 +3395,8 @@
    "health": {
     "status": "alive",
     "http_status": 200,
-    "latency_ms": 48,
-    "checked_at": "2026-12-29",
+    "latency_ms": 158,
+    "checked_at": "2026-12-30",
     "fail_streak": 0,
     "error": null
    }
@@ -3395,8 +3412,8 @@
    "health": {
     "status": "alive",
     "http_status": 200,
-    "latency_ms": 81,
-    "checked_at": "2026-12-29",
+    "latency_ms": 323,
+    "checked_at": "2026-12-30",
     "fail_streak": 0,
     "error": null
    }
@@ -3412,8 +3429,8 @@
    "health": {
     "status": "alive",
     "http_status": 200,
-    "latency_ms": 64,
-    "checked_at": "2026-12-29",
+    "latency_ms": 140,
+    "checked_at": "2026-12-30",
     "fail_streak": 0,
     "error": null
    }
@@ -3429,8 +3446,8 @@
    "health": {
     "status": "alive",
     "http_status": 200,
-    "latency_ms": 61,
-    "checked_at": "2026-12-29",
+    "latency_ms": 137,
+    "checked_at": "2026-12-30",
     "fail_streak": 0,
     "error": null
    }
@@ -3446,8 +3463,8 @@
    "health": {
     "status": "alive",
     "http_status": 200,
-    "latency_ms": 57,
-    "checked_at": "2026-12-29",
+    "latency_ms": 138,
+    "checked_at": "2026-12-30",
     "fail_streak": 0,
     "error": null
    }
@@ -3463,8 +3480,8 @@
    "health": {
     "status": "alive",
     "http_status": 200,
-    "latency_ms": 57,
-    "checked_at": "2026-12-29",
+    "latency_ms": 335,
+    "checked_at": "2026-12-30",
     "fail_streak": 0,
     "error": null
    }
@@ -3480,8 +3497,8 @@
    "health": {
     "status": "alive",
     "http_status": 200,
-    "latency_ms": 54,
-    "checked_at": "2026-12-29",
+    "latency_ms": 339,
+    "checked_at": "2026-12-30",
     "fail_streak": 0,
     "error": null
    }
@@ -3497,8 +3514,8 @@
    "health": {
     "status": "alive",
     "http_status": 200,
-    "latency_ms": 67,
-    "checked_at": "2026-12-29",
+    "latency_ms": 144,
+    "checked_at": "2026-12-30",
     "fail_streak": 0,
     "error": null
    }
@@ -3514,8 +3531,8 @@
    "health": {
     "status": "alive",
     "http_status": 200,
-    "latency_ms": 61,
-    "checked_at": "2026-12-29",
+    "latency_ms": 328,
+    "checked_at": "2026-12-30",
     "fail_streak": 0,
     "error": null
    }
@@ -3531,8 +3548,8 @@
    "health": {
     "status": "alive",
     "http_status": 200,
-    "latency_ms": 85,
-    "checked_at": "2026-12-29",
+    "latency_ms": 204,
+    "checked_at": "2026-12-30",
     "fail_streak": 0,
     "error": null
    }
@@ -3548,8 +3565,8 @@
    "health": {
     "status": "alive",
     "http_status": 200,
-    "latency_ms": 72,
-    "checked_at": "2026-12-29",
+    "latency_ms": 151,
+    "checked_at": "2026-12-30",
     "fail_streak": 0,
     "error": null
    }
@@ -3565,8 +3582,8 @@
    "health": {
     "status": "alive",
     "http_status": 200,
-    "latency_ms": 63,
-    "checked_at": "2026-12-29",
+    "latency_ms": 176,
+    "checked_at": "2026-12-30",
     "fail_streak": 0,
     "error": null
    }
@@ -3582,8 +3599,8 @@
    "health": {
     "status": "alive",
     "http_status": 200,
-    "latency_ms": 62,
-    "checked_at": "2026-12-29",
+    "latency_ms": 171,
+    "checked_at": "2026-12-30",
     "fail_streak": 0,
     "error": null
    }
@@ -3591,7 +3608,7 @@
   {
    "id": "com.pianku.muse",
    "name": "片库",
-   "version": "1.0.1",
+   "version": "1.0.2",
    "type": "video",
    "adult": false,
    "description": "片库（pianku.online）：电影/电视剧/动漫/综艺/短剧/漫剧等照网站原始分类，多线路（自营直链+腾讯/奇异/优酷/芒果/B站解析），镜像自动切换",
@@ -3599,8 +3616,8 @@
    "health": {
     "status": "alive",
     "http_status": 200,
-    "latency_ms": 71,
-    "checked_at": "2026-12-29",
+    "latency_ms": 141,
+    "checked_at": "2026-12-30",
     "fail_streak": 0,
     "error": null
    }
@@ -3616,8 +3633,8 @@
    "health": {
     "status": "alive",
     "http_status": 200,
-    "latency_ms": 59,
-    "checked_at": "2026-12-29",
+    "latency_ms": 311,
+    "checked_at": "2026-12-30",
     "fail_streak": 0,
     "error": null
    }
@@ -3633,8 +3650,8 @@
    "health": {
     "status": "alive",
     "http_status": 200,
-    "latency_ms": 67,
-    "checked_at": "2026-12-29",
+    "latency_ms": 157,
+    "checked_at": "2026-12-30",
     "fail_streak": 0,
     "error": null
    }
@@ -3650,8 +3667,8 @@
    "health": {
     "status": "alive",
     "http_status": 200,
-    "latency_ms": 78,
-    "checked_at": "2026-12-29",
+    "latency_ms": 153,
+    "checked_at": "2026-12-30",
     "fail_streak": 0,
     "error": null
    }
@@ -3667,8 +3684,8 @@
    "health": {
     "status": "alive",
     "http_status": 200,
-    "latency_ms": 53,
-    "checked_at": "2026-12-29",
+    "latency_ms": 336,
+    "checked_at": "2026-12-30",
     "fail_streak": 0,
     "error": null
    }
